@@ -14,7 +14,8 @@
   - Podcasts: 172 (proxy variables), 269 (David and Kate, why better data
     matters), 17 (how data lies; transcript only read through a summary).
   - Davies and Douglas is a draft chapter (17 Nov 2020). Only the central idea
-    is used. We read about 40% of it closely.
+    is used. Checked against the whole draft (Nov 2026): the description in
+    the chapter matches the abstract, sections 3 and 7.
   - Practise (STACK) section removed on purpose. Questions go in the exercises.
 -->
 <chapter xml:id="ch-where-does-bias-come-from" xmlns:xi="http://www.w3.org/2001/XInclude">
@@ -538,15 +539,16 @@
             learn a combination of other factors that does the same job.
             They call it a perfect proxy for race.
             If that happens, leaving race out does nothing to weaken the link
-            between a person's race and the risk the tool gives them
+            between race and the risk scores the tool gives out
             (<xref ref="biblio-davies-douglas-2020" text="custom">Davies and Douglas, 2020</xref>).
         </p>
 
         <p>
-            Their paper is mainly about whether this is as wrong as using race
-            directly, which is a hard question in ethics.
-            They don't give a simple answer, and say that it depends on the
-            reason you think discrimination is wrong.
+            Their paper is mainly about whether this is wrong, and whether it's
+            as wrong as using race directly, which is a hard question in ethics.
+            They don't give a simple answer.
+            They say that it depends on the reason you think discrimination is
+            wrong, and that on some of those reasons it could be just as wrong.
             The part we need is the idea.
             Deleting a sensitive variable isn't enough, because other
             variables can carry the same information.
