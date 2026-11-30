@@ -195,13 +195,13 @@
                 The strongest evidence we found isn't from Kenya.
                 Researchers at the University of Pennsylvania and elsewhere ran a
                 field experiment with nearly 1,000 high school maths students in
-                Turkey
-                (<xref ref="biblio-wharton-2024" text="custom">Basiouny, 2024</xref>).
-                The students were in one of three groups.
+                Turkey, in about fifty classes from grade 9 to grade 11
+                (<xref ref="biblio-bastani-2025" text="custom">Bastani and others, 2025</xref>).
+                Each class was in one of three groups.
             </p>
 
             <table xml:id="table-friend-or-foe-turkey">
-                <title>The Turkish maths experiment, as the Wharton write-up reports it</title>
+                <title>The Turkish maths experiment</title>
                 <tabular halign="left">
                     <row header="yes">
                         <cell>Group</cell>
@@ -217,7 +217,7 @@
                     </row>
                     <row>
                         <cell>GPT Base</cell>
-                        <cell>A chat interface like ChatGPT-4</cell>
+                        <cell>A chat interface like ChatGPT, built on GPT-4</cell>
                         <cell>48% better</cell>
                         <cell>17% worse</cell>
                     </row>
@@ -231,26 +231,50 @@
             </table>
 
             <p>
-                The write-up says that the students with the plain chatbot
-                depended on it to solve the problems, and didn't learn the ideas as
-                well.
-                It also says that students who used AI, even the high achievers,
-                were overly optimistic about how much they'd learned.
-                The tutor version, designed to give hints, avoided the drop on the
-                exam
+                The students did the practice in class, and then sat a
+                closed-book exam on paper, with no laptop.
+                Each exam problem matched a practice problem, and both counted
+                towards their grades.
+                The percentages in the table are the authors' own, and the
+                Wharton write-up gave the same ones from the working paper
                 (<xref ref="biblio-wharton-2024" text="custom">Basiouny, 2024</xref>).
-                The full paper appeared in a journal in June 2025
-                (<xref ref="biblio-bastani-2025" text="custom">Bastani and others, 2025</xref>).
-                We've only read the Wharton write-up, so we can't tell you the
-                exact sizes of the effects, or how they were measured.
-                The authors call it a <q>cautionary tale</q>, and note that the
-                tools can still hallucinate.
             </p>
 
             <p>
-                It's also a single study, about maths, in one school, in
-                Turkey, at a time when chatbots were new.
-                But it makes the point well.
+                The authors say that the students with the plain chatbot used it
+                as a <q>crutch</q>.
+                Their most common message just asked for the answer.
+                The authors tested the chatbot on the practice problems, and it
+                gave a correct answer only 51% of the time.
+                But they say that wrong answers weren't the main reason for the
+                drop on the exam.
+                The main reason was that students copied the solutions, and
+                didn't work through them.
+                The students didn't notice.
+                Those with the plain chatbot didn't think they'd learned less,
+                and those with the tutor thought they'd done better on the exam
+                than they had
+                (<xref ref="biblio-bastani-2025" text="custom">Bastani and others, 2025</xref>).
+            </p>
+
+            <p>
+                The tutor version was built with the help of two maths teachers.
+                Its instructions held the worked solution and the common
+                mistakes, and told it to give hints and not answers.
+                The authors say that this largely avoided the drop on the exam,
+                but it didn't improve exam results either.
+                Part of the reason may be that students could ask it to check
+                their answers, and the control group couldn't.
+                The authors call their results a <q>cautionary tale</q>.
+            </p>
+
+            <p>
+                It's also a single study, about maths, in one school in
+                Turkey, in autumn 2023, when chatbots were new.
+                The authors say so themselves, and that models have improved
+                since.
+                They also only looked at short-term learning.
+                But the study makes the point well.
                 <em>Friend or foe</em> isn't a property of the tool.
                 It depends on how the tool is used.
             </p>
@@ -739,7 +763,7 @@
                 <row>
                     <cell>A tutor that gives hints, not answers</cell>
                     <cell>In the Turkish maths trial, the version built to give hints avoided the exam drop that the plain chatbot caused.</cell>
-                    <cell>Wharton, 2024</cell>
+                    <cell>Bastani and others, 2025</cell>
                 </row>
                 <row>
                     <cell>Two kinds of assessment</cell>
@@ -1242,8 +1266,10 @@
             Bastani, H., Bastani, O., Sungu, A., Ge, H., Kabakcı, Ö. and
             Mariman, R. (2025). Generative AI without guardrails can harm
             learning: evidence from high school mathematics. Proceedings of the
-            National Academy of Sciences, 25 June 2025. We have not read the
-            paper itself.
+            National Academy of Sciences, 122(26), 25 June 2025. We read the
+            full text on PubMed Central (PMC12232635). That page says the
+            article was corrected on 20 August 2025, and we haven't seen the
+            correction.
             <url href="https://www.pnas.org/doi/10.1073/pnas.2422633122"/>.
         </biblio>
 
