@@ -754,8 +754,7 @@
         <introduction>
             <p>
                 You don't need any programming for this one.
-                You do need a free AI chat assistant, and about thirty
-                minutes.
+                You do need a free AI chat assistant, and about an hour.
                 We're not trying to work out which assistant is best.
                 We just want you to practise noticing what it does, so you can
                 ask the questions from this chapter about a real system.
@@ -878,6 +877,77 @@
                     Free tools may keep what you type.
                 </p>
             </note>
+        </subsection>
+
+        <subsection xml:id="subsec-intro-responsible-ai-activity-data">
+            <title>A second task: ask it to analyse some data</title>
+
+            <p>
+                Now try the same assistant on some data.
+                Use any data set you like, as long as it has nothing personal in
+                it.
+                A spreadsheet of rainfall, prices or exam marks from a public
+                source will do.
+                Give the assistant the data, or a small part of it, and ask:
+                <q>Please analyse this data.</q>
+                Don't add anything else, and keep the whole conversation.
+                You'll need it again in Chapter 9.
+            </p>
+
+            <p>
+                Before you read the answer closely, count how many questions the
+                assistant asked you, and what they were about.
+                Then use <xref ref="tbl-intro-responsible-ai-data"/> to guide
+                what you write down.
+            </p>
+
+            <table xml:id="tbl-intro-responsible-ai-data">
+                <title>Observations to record for the data task</title>
+                <tabular halign="left">
+                    <row header="yes">
+                        <cell>Question</cell>
+                        <cell>What to look for</cell>
+                    </row>
+
+                    <row>
+                        <cell>Did it ask you anything first?</cell>
+                        <cell>Did it ask what the data is, or what you want to
+                        find out? Or did it start straight away?</cell>
+                    </row>
+
+                    <row>
+                        <cell>Who decided what to do with odd entries?</cell>
+                        <cell>Look for missing values, repeats and entries that
+                        look wrong. Did it tell you what it changed or left out?
+                        Did it ask you?</cell>
+                    </row>
+
+                    <row>
+                        <cell>What did it assume?</cell>
+                        <cell>Did it say what it assumed? Pick one assumption.
+                        Was it right for your data?</cell>
+                    </row>
+
+                    <row>
+                        <cell>Can you check a number?</cell>
+                        <cell>Work one number out yourself, like an average or a
+                        count. Does it match?</cell>
+                    </row>
+
+                    <row>
+                        <cell>Who was in control?</cell>
+                        <cell>Was it telling you what it had done, or asking you
+                        what to do next? What was its last question about?</cell>
+                    </row>
+                </tabular>
+            </table>
+
+            <p>
+                We can't promise what your assistant will do.
+                Some ask questions and some don't, and the same assistant can
+                behave differently on another day.
+                So write down what happened, and not what you expected.
+            </p>
         </subsection>
     </section>
 

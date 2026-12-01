@@ -891,6 +891,78 @@
     </section>
 
     <!-- ============================================================= -->
+    <!-- Try It: what should the tool have asked? (follows Chapter 1)   -->
+    <!-- TODO (Lily): add what Waypoint does at each stop, and how people -->
+    <!-- can get at it. Everything here about Waypoint is from Lily's own -->
+    <!-- description: that it stops, asks, and talks it through.          -->
+    <!-- ============================================================= -->
+    <section xml:id="sec-putting-it-into-practice-asks">
+        <title>Try It: What Should the Tool Have Asked?</title>
+
+        <introduction xml:id="intro-putting-it-into-practice-asks">
+            <p>
+                In Chapter 1 you asked an AI assistant to analyse some data.
+                Find that conversation.
+                This time you're going to read it as someone who has to answer
+                for the result.
+            </p>
+        </introduction>
+
+        <subsection xml:id="subsec-putting-it-into-practice-asks-mark">
+            <title>Mark the decisions</title>
+
+            <p>
+                Go through the conversation and mark every point where the
+                assistant made a choice for you.
+                It might have chosen what to do with missing values, what to
+                leave out, which method to use, or what to show you.
+                For each one, write down the question it could have asked
+                instead, and what you'd have wanted to answer.
+            </p>
+        </subsection>
+
+        <subsection xml:id="subsec-putting-it-into-practice-asks-waypoint">
+            <title>A tool that stops and asks</title>
+
+            <p>
+                We've built a tool called Waypoint, for doing statistical
+                analysis with AI.
+                It's ours, so read this as our own description, and not as an
+                outside review.
+                It works the other way round from the assistant in Chapter 1.
+                It stops at each step, asks you, and talks it through with you
+                before it goes on.
+                The idea is that you stay in control of the analysis, and the AI
+                helps.
+            </p>
+
+            <p>
+                Compare your list of questions with the way Waypoint works.
+                Which of your questions would it ask?
+                Which would it not?
+            </p>
+        </subsection>
+
+        <subsection xml:id="subsec-putting-it-into-practice-asks-reflect">
+            <title>Reflecting</title>
+
+            <p>
+                A tool that asks more takes longer.
+                When is that worth it?
+            </p>
+
+            <p>
+                And does asking protect you?
+                A tool can ask a good question, and a tired person can still
+                click through it without thinking.
+                What else would you want in place, so that the user still does
+                the thinking?
+                It's the question we keep coming back to in this chapter.
+            </p>
+        </subsection>
+    </section>
+
+    <!-- ============================================================= -->
     <!-- Toolkit                                                        -->
     <!-- ============================================================= -->
     <section xml:id="sec-putting-it-into-practice-toolkit">
