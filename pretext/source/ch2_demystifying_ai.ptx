@@ -4,7 +4,6 @@
 <!--  Chapter 2: Demystifying AI                                        -->
 <!-- ================================================================= -->
 <!--
-  PLAN (agreed with Lily):
   - Hook / case study: the Kenyan workers (employed by Sama, in Nairobi) who
     labelled harmful text so that ChatGPT could be made safer. Research notes
     with sources and the disputed points are in notes/ch2-sama-openai-research.md
@@ -21,12 +20,18 @@
 
     <introduction xml:id="intro-demystifying-ai">
         <p>
-            Ask ChatGPT for something truly vile and it'll politely refuse.
+            If you ask Claude or ChatGPT for something truly vile, it'll
+            politely refuse.
             That didn't happen by accident, and it isn't magic.
             Somebody had to teach it what <q>vile</q> looks like.
             According to a TIME investigation, some of those people were in
-            Nairobi, and they were paid less than $2 an hour (about KES 260)
-            to do it.
+            Nairobi, and they were paid less than KES 320
+            ($2<fn>Dollar amounts are
+            converted at 160 KES = $1.
+            TIME's reporting was from 2022, when the rate was about 124 KES to
+            the dollar, so some of our figures differ slightly from
+            TIME's.</fn>)
+            an hour to do it.
         </p>
 
         <p>
@@ -37,41 +42,45 @@
             sound like something to fear.
             Neither helps much.
             If you understand how these systems are made, and how they learn,
-            you can use them more sensibly, and ask better questions about
-            them.
+            you can use them more sensibly, and ask better questions about them.
         </p>
 
         <note>
             <title>Content warning</title>
+
             <p>
-                The case study mentions sexual abuse, violence and self-harm,
-                in general terms.
+                The case study mentions sexual abuse, violence and self-harm, in
+                general terms.
                 We don't describe any of the content itself.
             </p>
         </note>
-
         <!-- Draft objectives: revise once the rest of the chapter is written. -->
         <objectives>
             <title>By the end of this chapter you should be able to</title>
+
             <ol>
                 <li>
                     <p>
-                        Explain how a system like ChatGPT is made safer, and
-                        the part that people play in it.
+                        Explain how a generative AI system like Claude or
+                        ChatGPT is made safer, and the part that people play in
+                        it.
                     </p>
                 </li>
+
                 <li>
                     <p>
                         Describe how a machine learning system improves when
                         humans give it feedback.
                     </p>
                 </li>
+
                 <li>
                     <p>
                         Explain why an AI can sound confident and still be
                         wrong.
                     </p>
                 </li>
+
                 <li>
                     <p>
                         Say why nobody can say for sure where the line between
@@ -81,7 +90,6 @@
             </ol>
         </objectives>
     </introduction>
-
     <!-- ============================================================= -->
     <!-- 1. Case study                                                  -->
     <!-- ============================================================= -->
@@ -95,10 +103,10 @@
                 ChatGPT's predecessor, GPT-3, was trained on hundreds of
                 billions of words taken from the internet.
                 It could write fluent sentences, but it was also prone to
-                producing violent, sexist and racist remarks.
+                producing violent, sexist, and racist remarks.
                 That's not surprising, because the internet is full of all of
-                those, and there was no easy way to take the toxic parts out
-                of what it had learned from
+                those, and there was no easy way to take the toxic parts out of
+                what it had learned from
                 (<xref ref="biblio-time-2023" text="custom">Perrigo, 2023</xref>).
             </p>
 
@@ -114,20 +122,21 @@
             <p>
                 But how do you teach a machine to recognise violence or hate
                 speech?
-                You show it lots of examples that have already been labelled by
-                a person.
+                You show it lots of examples that have already been labelled as
+                hateful by a human.
                 This example is violence, this one is hate speech, and so on.
                 That's the step that needs people.
             </p>
 
             <definition xml:id="def-demystifying-ai-labelling">
                 <title>Data labelling</title>
+
                 <statement>
                     <p>
                         <term>Data labelling</term>, sometimes called
                         <term>annotation</term>, is when people mark examples
-                        with the right answer, so that a machine learning
-                        system has something to learn from.
+                        with the right answer, so that a machine learning system
+                        has something to learn from.
                     </p>
                 </statement>
             </definition>
@@ -137,21 +146,20 @@
             <title>The work</title>
 
             <p>
-                From November 2021, OpenAI sent tens of thousands of snippets
-                of text to a company called Sama.
-                Sama is based in San Francisco, has workers in Kenya, Uganda
-                and India, and describes itself as an <q>ethical AI</q>
-                company.
+                From November 2021, OpenAI sent tens of thousands of snippets of
+                text to a company called Sama.
+                Sama is based in San Francisco, has workers in Kenya, Uganda,
+                and India, and describes itself as an <q>ethical AI</q> company.
                 In Nairobi, about three dozen workers were split into three
-                teams, one each for sexual abuse, hate speech and violence.
-                Their job was to read the text and label it
+                teams, one each for sexual abuse, hate speech, and violence.
+                Their job was to read text and label it
                 (<xref ref="biblio-time-2023" text="custom">Perrigo, 2023</xref>).
             </p>
 
             <p>
                 Much of the text was graphic.
                 TIME reports that it included descriptions of child sexual
-                abuse, murder, suicide, torture and self-harm.
+                abuse, murder, suicide, torture, and self-harm.
                 TIME spoke to four of the workers, who stayed anonymous because
                 they were worried about their jobs.
                 One described having recurring visions after reading a
@@ -162,24 +170,25 @@
                 Some of the numbers are disputed.
                 <xref ref="tbl-demystifying-ai-disputed"/> puts TIME's reporting
                 next to what Sama said in reply.
-                We've converted the dollar amounts at about KES 130 to the
-                dollar, which is the 2026 rate, not the 2022 one.
             </p>
 
             <table xml:id="tbl-demystifying-ai-disputed">
                 <title>What TIME reported, and what Sama said</title>
+
                 <tabular halign="left">
                     <row header="yes">
-                        <cell></cell>
+                        <cell/>
                         <cell>TIME's reporting</cell>
                         <cell>Sama's reply</cell>
                     </row>
 
                     <row>
                         <cell>Pay per hour, after tax</cell>
-                        <cell>About $1.32 to $2 (about KES 170 to KES 260),
-                        depending on seniority and performance</cell>
-                        <cell>$1.46 to $3.74 (about KES 190 to KES 490)</cell>
+                        <cell>
+                            About KES 210 to KES 320 ($1.32 to $2), depending on
+                            seniority and performance
+                        </cell>
+                        <cell>About KES 230 to KES 600 ($1.46 to $3.74)</cell>
                     </row>
 
                     <row>
@@ -190,10 +199,14 @@
 
                     <row>
                         <cell>Counselling</cell>
-                        <cell>All four workers said the <q>wellness</q>
-                        sessions were rare and unhelpful</cell>
-                        <cell>Individual and group sessions with licensed
-                        therapists were available at any time</cell>
+                        <cell>
+                            All four workers said the <q>wellness</q> sessions
+                            were rare and unhelpful
+                        </cell>
+                        <cell>
+                            Individual and group sessions with licensed
+                            therapists were available at any time
+                        </cell>
                     </row>
                 </tabular>
             </table>
@@ -201,8 +214,8 @@
             <p>
                 Even the number of people involved varies.
                 TIME says about three dozen.
-                The workers who petitioned Parliament, and the Guardian, say
-                51, and the Wall Street Journal says about 50.
+                The workers who petitioned Parliament, and the Guardian, say 51,
+                and the Wall Street Journal says about 50.
                 And one of the workers, Mophat, told the Guardian that he read
                 up to 700 passages a day, which is far more than either figure
                 in the table
@@ -212,17 +225,16 @@
 
             <p>
                 Some things aren't in dispute.
-                According to a Sama document, quoted by TIME, OpenAI would pay Sama $12.50 an hour
-                (about KES 1,625) for the work.
+                According to a Sama document, quoted by TIME, OpenAI would pay
+                Sama about KES 2,000 ($12.50) an hour for the work.
                 Sama says that covers all its costs, including salaries,
                 benefits and infrastructure.
-                TIME says that was six to nine times what the workers took
-                home.
+                TIME says that was six to nine times what the workers took home.
                 For the most junior labellers, the basic salary was KES 21,000
-                a month, plus a bonus of about $70 (about KES 9,100) for
+                (about $130) a month, plus a bonus of about KES 11,200 ($70) for
                 working with explicit content.
                 For comparison, TIME gives the minimum wage for a receptionist
-                in Nairobi at the time as $1.52 an hour (about KES 200)
+                in Nairobi at the time as about KES 240 ($1.52) an hour
                 (<xref ref="biblio-time-2023" text="custom">Perrigo, 2023</xref>).
             </p>
 
@@ -231,8 +243,8 @@
                 and that Sama was responsible for pay and for mental health
                 support.
                 It also told the Wall Street Journal that it wasn't aware the
-                workers were getting only a small fraction of the $12.50 an hour
-                (about KES 1,625).
+                workers were getting only a small fraction of the approx.
+                KES 2,000 ($12.50) an hour.
                 Sama told the Journal that its leadership didn't know about the
                 psychological impact of the project, and that as well as
                 counselling it offered prayer and meditation rooms
@@ -244,10 +256,9 @@
         </subsection>
 
         <subsection xml:id="subsec-demystifying-ai-accounts">
-            <title>Their accounts</title>
+            <title>The Workers' Accounts</title>
 
             <p>
-                So far we've mostly had numbers.
                 Here are some of the workers' own accounts, as they told them to
                 journalists at the Guardian and the Wall Street Journal.
                 We've put them in our own words.
@@ -257,6 +268,7 @@
 
             <assemblage xml:id="asm-demystifying-ai-mophat">
                 <title>Mophat Okinyi</title>
+
                 <p>
                     Mophat was on the team reading sexual content.
                     He told the Guardian that he read up to 700 passages a day.
@@ -266,14 +278,16 @@
                     changed man, and left.
                     He told the Guardian that he had lost his family.
                 </p>
+
                 <p>
                     He told the Wall Street Journal that he found he didn't want
                     to be close to his stepdaughter, whom he thinks of as his
                     daughter, because of what he'd read.
-                    He tried the counselling Sama offered, but said the
-                    sessions asked him basic questions, like how his day had
-                    been, after he'd spent eight hours reading those texts.
+                    He tried the counselling Sama offered, but said the sessions
+                    asked him basic questions, like how his day had been, after
+                    he'd spent eight hours reading those texts.
                 </p>
+
                 <p>
                     He says he's proud to have helped make ChatGPT safe, but he
                     asks himself whether what he put in was worth what he got
@@ -288,28 +302,32 @@
 
             <assemblage xml:id="asm-demystifying-ai-alex">
                 <title>Alex Kairu</title>
+
                 <p>
                     Alex was hired by Sama in May 2021.
                     He told the Wall Street Journal that he'd been promised
-                    skills, training and a career.
+                    skills, training, and a career.
                     He ended up on the team reading violent content.
                 </p>
+
                 <p>
                     He had nightmares, and became afraid of people.
-                    He asked his brother to sleep next to him, because he needed someone
-                    to talk to before he went to sleep, and he was afraid that he'd start
-                    screaming.
-                    He told the Guardian that before the project he was
-                    outgoing and loved DJing, at churches and parties.
-                    Afterwards he became introverted, his physical relationship with his
-                    wife suffered, and he moved back in with his parents.
+                    He asked his brother to sleep next to him, because he needed
+                    someone to talk to before he went to sleep, and he was
+                    afraid that he'd start screaming.
+                    He told the Guardian that before the project he was outgoing
+                    and loved DJing at churches and parties.
+                    Afterwards he became introverted, his physical relationship
+                    with his wife suffered, and he moved back in with his
+                    parents.
                 </p>
+
                 <p>
-                    When the OpenAI contract ended, Sama offered him a new role,
+                    When the OpenAI contract ended, Sama offered him a role
                     labelling images of cars, but his mental health was getting
                     worse.
-                    He wishes that someone had asked him what he was going
-                    through.
+                    He says that he wishes someone had asked him what he was
+                    going through.
                     In July 2023, he was unemployed
                     (<xref ref="biblio-guardian-2023" text="custom">The Guardian, 2023</xref>;
                     <xref ref="biblio-wsj-2023" text="custom">Wall Street Journal, 2023</xref>).
@@ -318,6 +336,7 @@
 
             <assemblage xml:id="asm-demystifying-ai-richard">
                 <title>Richard Mathenge</title>
+
                 <p>
                     Richard told the Guardian that for him and his colleagues,
                     this was a first job, and they were desperate for work.
@@ -326,14 +345,16 @@
                     As the project went on, the passages got longer and more
                     disturbing.
                 </p>
+
                 <p>
                     His team ended each day on a group call, swapping stories of
-                    the worst things they'd read, a way of coping.
+                    the worst things they'd read as a way of coping.
                     They worked in a separate part of the office, so no one
                     could see what was on their screens.
                     He says he contacted Sama's wellness department about what
                     the team was going through, and found them non-committal.
                 </p>
+
                 <p>
                     When the contract ended eight months early, he says they
                     were left without an income while dealing with serious
@@ -344,6 +365,7 @@
 
             <assemblage xml:id="asm-demystifying-ai-bill">
                 <title>Bill Mulinya</title>
+
                 <p>
                     Bill saw the team leader job advertised on LinkedIn.
                     He told the Wall Street Journal that his team began by
@@ -352,6 +374,7 @@
                     text, and at first they weren't even told that the client
                     was OpenAI.
                 </p>
+
                 <p>
                     Afterwards, he and Mophat began organising.
                     They had met people at other companies doing content
@@ -364,9 +387,7 @@
                 </p>
             </assemblage>
 
-            <p>
-                
-            </p>
+            <p/>
         </subsection>
 
         <subsection xml:id="subsec-demystifying-ai-ending">
@@ -376,10 +397,10 @@
                 In February 2022, Sama began a pilot for a different OpenAI
                 project, collecting sexual and violent images, some of them
                 illegal.
-                Sama sent a sample of 1,400 images, and OpenAI paid $787.50
-                (about KES 102,000) for them.
-                OpenAI says it never meant to collect the most serious category,
-                child sexual abuse material.
+                Sama sent a sample of 1,400 images, and OpenAI paid about KES
+                126,000 ($787.50) for them.
+                OpenAI says it never meant to collect the most serious category
+                of child sexual abuse material.
                 Sama says that when it saw the instructions, its team raised
                 concerns, and it ended the pilot and cancelled the rest of its
                 OpenAI work
@@ -387,8 +408,8 @@
             </p>
 
             <p>
-                Sama's last batch of labelled text went to OpenAI in March
-                2022, eight months before the contract was due to finish.
+                Sama's last batch of labelled text went to OpenAI in March 2022,
+                eight months before the contract was due to finish.
                 According to TIME, Sama's reason was linked to the images pilot,
                 and to concerns about exposing its staff to that content again.
                 It has given other explanations too.
@@ -403,9 +424,9 @@
                 Most of the workers were moved to lower-paid work, without the
                 bonus, and some lost their jobs.
                 In January 2023, Sama announced it was leaving content
-                moderation altogether, including a $3.9 million Facebook
-                contract (about KES 507 million), which cost around 200 jobs
-                in Nairobi
+                moderation altogether, including a KES 624 million ($3.9
+                million) Facebook contract, which cost around 200 jobs in
+                Nairobi
                 (<xref ref="biblio-time-2023" text="custom">Perrigo, 2023</xref>).
             </p>
         </subsection>
@@ -416,12 +437,12 @@
             <p>
                 In July 2023, workers who had helped remove harmful content from
                 ChatGPT petitioned Kenya's Parliament.
-                They asked it to investigate the work and operations of Big
-                Tech firms that outsource through companies like Sama, and to
-                bring in laws to regulate outsourced, dangerous technology work
+                They asked it to investigate the work and operations of Big Tech
+                firms that outsource through companies like Sama, and to bring
+                in laws to regulate outsourced, dangerous technology work
                 (<xref ref="biblio-techcrunch-2023" text="custom">Njanja, 2023b</xref>).
                 The workers say they had no psychosocial support, and that they
-                developed PTSD, paranoia, depression, anxiety and insomnia.
+                developed PTSD, paranoia, depression, anxiety, and insomnia.
                 Those are the workers' claims, and Sama disputes parts of them.
                 UK non-profit Foxglove backed the petition
                 (<xref ref="biblio-itweb-2023" text="custom">Mungadze, 2023</xref>).
@@ -433,8 +454,8 @@
                 (<xref ref="biblio-techcrunch-2023" text="custom">Njanja, 2023b</xref>).
                 OpenAI said the work was challenging, and that it had shared
                 ethical and wellness standards with the people doing it.
-                ITWeb reported that OpenAI didn't respond to the specific
-                mental health claims
+                ITWeb reported that OpenAI didn't respond to the specific mental
+                health claims
                 (<xref ref="biblio-itweb-2023" text="custom">Mungadze, 2023</xref>).
             </p>
 
@@ -447,17 +468,68 @@
                 (<xref ref="biblio-404media-2026" text="custom">Koebler, 2026</xref>).
             </p>
 
+            <warning>
+                <title>Warning: content warning</title>
+
+                <p>
+                    The documentary and the short film mentioned in the note
+                    below carry content warnings for descriptions of workplace
+                    violence, including sexual violence against women and
+                    children.
+                </p>
+            </warning>
+
+            <note>
+                <title>Watch: the workers in their own words</title>
+
+                <p>
+                    Richard Mathenge worked at Sama in Nairobi as a data
+                    annotator and team lead, and helped to found the African
+                    Content Moderators Union.
+                    His documentary features three former Sama workers, Mophat,
+                    Kings and Maureen, describing the working conditions that
+                    led to the union
+                    (<xref ref="biblio-mathenge-2024" text="custom">Mathenge, 2024</xref>).
+                    It's free to watch, and it's published under a Creative
+                    Commons licence.
+                    Its page carries a content warning for descriptions of
+                    workplace violence, including sexual violence against women
+                    and children.
+                </p>
+
+                <interactive xml:id="int-demystifying-ai-mathenge-film" iframe="https://peertube.dair-institute.org/videos/embed/8070429c-3762-488c-9925-d8f18ca59e50" width="100%" aspect="16:9"/>
+                <p>
+                    The film is by Richard Mathenge, from the Data Workers'
+                    Inquiry, and it's shared under a CC BY 4.0 licence.
+                    If the video doesn't load, you can find it at
+                    <url href="https://data-workers.org/richard">data-workers.org/richard</url>.
+                </p>
+
+                <p>
+                    For a look at what the labelling work itself involves,
+                    there's <em>Their Eyes</em>, a 22-minute short film by
+                    Nicolas Gourault.
+                    It follows workers in Kenya, the Philippines and Venezuela
+                    who label images so that self-driving cars can <q>see</q>,
+                    and shows what they do on their screens, before moving into
+                    their homes
+                    (<xref ref="biblio-gourault-2026" text="custom">Gourault, 2026</xref>).
+                    It's about image labelling for cars, not the text labelling
+                    for ChatGPT that this chapter covers, but the work and the
+                    working conditions will look familiar.
+                </p>
+            </note>
+
             <p>
                 There have also been court cases in Kenya, but they're about a
                 different group.
                 In 2023, 183 former Facebook content moderators, who had been
                 employed by Sama, sued Meta, Sama and another contractor.
-                In April 2023 a Kenyan court ruled, on the question of jurisdiction,
-                that Meta can be sued in Kenya
+                In April 2023 a Kenyan court ruled, on the question of
+                jurisdiction, that Meta can be sued in Kenya
                 (<xref ref="biblio-techcrunch-court-2023" text="custom">Njanja, 2023a</xref>).
-                We couldn't find a court case brought by the ChatGPT labellers
-                themselves.
-                The moderators' case comes up again in Chapter 8.
+                The moderators' case comes up again in Chapter
+                <xref ref="ch-who-is-responsible" text="custom">8</xref>.
             </p>
         </subsection>
 
@@ -470,26 +542,26 @@
                 This story says otherwise.
                 The safety filter works because people read huge amounts of
                 harmful text first, and told the system what it was looking at.
-                This is simply how this kind of AI learns, and it isn't a flaw in how
-                it was built.
+                This is simply how this kind of AI learns, and it isn't a flaw
+                in how it was built.
             </p>
 
             <insight>
                 <p>
-                    When you use an AI tool, ask who taught it, and who paid
-                    for that.
+                    When you use an AI tool, ask who taught it, and who paid for
+                    that.
                 </p>
             </insight>
 
             <p>
                 It also gives the idea of a <q>human in the loop</q> from the
                 last chapter a face.
-                Here, the human in the loop was a few dozen people in Nairobi, reading
-                things most of us would never want to read, for pay that two companies
-                disagree about.
-                If AI is going to be used responsibly, how those people are
-                paid and looked after has to be part of the question, along with
-                what the model does.
+                Here, the human in the loop was a few dozen people in Nairobi,
+                reading things most of us would never want to read, for pay that
+                two companies disagree about.
+                If AI is going to be used responsibly, how those people are paid
+                and looked after has to be part of the question, along with what
+                the model does.
             </p>
 
             <p>
@@ -500,7 +572,6 @@
             </p>
         </subsection>
     </section>
-
     <!-- ============================================================= -->
     <!-- 2. Podcast                                                     -->
     <!-- ============================================================= -->
@@ -511,28 +582,28 @@
             <p>
                 The ideas in this section come from a conversation between me
                 and David Stern, from the IDEMS Podcast
-                (<xref ref="biblio-podcast-072" text="custom">Clements and Stern, n.d.</xref>).
+                (<xref ref="biblio-podcast-072" text="custom">Clements and Stern, 2024.</xref>).
                 It's about half an hour long, and it's part of a series on
                 responsible AI for lecturers.
-                You don't need to listen to it before reading on, but it's
-                worth a listen at some point.
+                You don't need to listen to it before reading on, but it's worth
+                a listen at some point.
                 It's also available at
                 <url href="https://www.idems.international/podcast/072-demystifying-data-science/">idems.international</url>.
             </p>
 
             <figure xml:id="fig-demystifying-ai-podcast">
-                <caption>The IDEMS Podcast, episode 72: Demystifying Data Science</caption>
-                <interactive xml:id="int-demystifying-ai-podcast"
-                             iframe="https://www.idems.international/podcast-player/4202/072-demystifying-data-science.mp3"
-                             width="100%"
-                             aspect="8:1"/>
+                <caption>
+                    The IDEMS Podcast, episode 72: Demystifying Data Science
+                </caption>
+
+                <interactive xml:id="int-demystifying-ai-podcast" iframe="https://www.idems.international/podcast-player/4202/072-demystifying-data-science.mp3" width="100%" aspect="8:1"/>
             </figure>
 
             <p>
                 The case study showed that people are involved in making AI
                 safe.
-                Now we want to look at why, by seeing how AI systems learn and where
-                that learning goes wrong.
+                Now we want to look at why, by seeing how AI systems learn and
+                where that learning goes wrong.
             </p>
         </introduction>
 
@@ -540,12 +611,10 @@
             <title>Learning from mistakes: the Post Office</title>
 
             <p>
-                David starts with an old example, from before the recent
-                advances in generative AI.
                 For a long time, people sorted the post by hand.
                 They read the postcode on each envelope.
-                Then, around the 1990s, machine learning made it possible to
-                do some of that automatically.
+                Then, around the 1990s, machine learning made it possible to do
+                some of that automatically.
             </p>
 
             <p>
@@ -561,26 +630,25 @@
                 David remembers it getting things right about nine times in ten.
                 And to begin with, good human sorters did better than the
                 machines.
-                But when the machine got a letter wrong, the mistake was
-                caught somewhere else, and the letter was sent back to be read
-                again.
-                That correction was then fed back in, so the system learned
-                from it.
+                But when the machine got a letter wrong, the mistake was caught
+                somewhere else, and the letter was sent back to be read again.
+                That correction was then fed back in, so the system learned from
+                it.
                 Over time, the machines got better than the people.
             </p>
 
             <p>
-                David points out one reason.
-                An experienced sorter gets better at the job, but eventually
-                they leave, and their experience goes with them.
+                With humans, an experienced sorter gets better at the job, but
+                eventually they leave, and their experience goes with them.
                 It can't be passed on perfectly to the next person.
                 When a machine learns something, it isn't lost.
             </p>
 
             <insight>
                 <p>
-                    This is a good picture of what AI is doing. It doesn't work things out
-                    for itself. It learns from people who correct it, and the corrections
+                    This is a good picture of what AI is doing.
+                    It doesn't work things out for itself.
+                    It learns from people who correct it, and the corrections
                     don't get lost.
                 </p>
             </insight>
@@ -590,10 +658,9 @@
                 The workers in Nairobi were doing the same sort of job as the
                 people correcting the postcode readers, because they were the
                 ones telling the system what it was looking at.
-                David's point is that this is central to any AI system that's
-                out there at the moment.
-                The system does well when humans are in the loop, mistakes are fed
-                back and the corrections match what's true.
+                This is central to any AI system that's out there at the moment.
+                The system does well when humans are in the loop, mistakes are
+                fed back and the corrections match what's true.
             </p>
 
             <p>
@@ -609,34 +676,32 @@
             <title>When nobody checks: the toad</title>
 
             <p>
-                That brings us to David's other favourite story, which is
-                about birdsong.
+                That brings us to another story, which is about birdsong.
             </p>
 
             <p>
                 There are apps that identify birds from their song, and they're
                 brilliant.
                 You can have one on your phone.
-                What David struggles to see is how humans could be put in the
-                loop so that these apps keep improving, until you could rely
-                on them for something like conservation.
+                But, how can humans be put in the loop so that these apps keep
+                improving, until you could rely on them for something like
+                conservation?
             </p>
 
             <p>
-                He gives a concrete example.
-                A colleague of ours used one of these apps, and it claimed
-                there was a very rare bird nearby.
-                When they tracked it down, the sound was coming from a toad,
-                and the app had got it wrong.
+                A colleague used one of these apps, and it claimed there was a
+                very rare bird nearby.
+                They were excited <ndash/> but, when they tracked it down, the
+                sound was coming from a toad, and the app had got it wrong.
             </p>
 
             <p>
                 That might sound like a bit of fun.
                 But imagine you were counting rare birds on a lake, to decide
-                how much to spend on protecting them, and the app kept
-                mistaking a population of toads for the rare bird.
-                Your count would be wrong, and you might make the wrong
-                decision about a species that really did need help.
+                how much to spend on protecting them, and the app kept mistaking
+                a population of toads for the rare bird.
+                Your count would be wrong, and you might make the wrong decision
+                about a species that really did need help.
                 As David puts it, relying purely on the app could have really
                 negative consequences.
             </p>
@@ -644,13 +709,14 @@
             <insight>
                 <p>
                     An AI doesn't know the truth by default.
-                    It only knows the truth that it's been given, and it can produce things that are simply wrong without anyone noticing.
+                    It only knows the truth that it's been given, and it can
+                    produce things that are wrong without anyone noticing.
                 </p>
             </insight>
 
             <p>
-                So with any AI tool, a useful question is: how would anyone
-                find out if it was wrong?
+                So with any AI tool, a useful question is: how would anyone find
+                out if it was wrong?
                 For postcodes, the answer is easy.
                 For birdsong, it's much harder, because very few people are
                 going to go out and check each bird.
@@ -661,9 +727,7 @@
             <title>Sounding right isn't the same as being right</title>
 
             <p>
-                I make the point in the podcast that this is what's difficult
-                about the limits of AI.
-                ChatGPT sounds so confident, and so do the birdsong apps.
+                Generative AI can sound confident, and so do the birdsong apps.
                 Nothing in the way they speak tells you when they're wrong.
             </p>
 
@@ -672,52 +736,76 @@
                 Sometimes it asks you to rate an answer, or it gives you two
                 answers and asks which you prefer.
                 That feeds back into its training.
-                But, as David says, that helps with preference, not substance.
+                But, that helps with style, not substance.
                 If you pick the answer you like more, you're telling it about
-                style.
+                <em>style</em>.
                 You aren't telling it which one is true.
             </p>
 
             <p>
-                David explains that the advance that has blown people away is
-                really about style.
+                The advance that has blown people away is really about style.
                 Generative AI can now write in a way that's very hard to tell
                 from a person.
-                He says that many of the models are now passing what's called the Turing test, in some circumstances.
+                Many of the models are now passing what's called the Turing
+                test, in some circumstances.
             </p>
 
             <definition xml:id="def-demystifying-ai-turing">
                 <title>The Turing test</title>
+
                 <statement>
                     <p>
-                        In the <term>Turing test</term>, as David describes it, a person
-                        observes conversations between humans, and conversations between
+                        In the <term>Turing test</term>, a person observes
+                        conversations between humans, and conversations between
                         a human and an AI.
-                        If the observer can't tell which are with the AI, the
-                        AI has passed.
+                        If the observer can't tell which are with the AI, the AI
+                        has passed the Turing test.
                     </p>
                 </statement>
             </definition>
 
             <p>
-                David gives an example from education.
-                He describes a case at the University of Reading where, as he tells
-                it, 31 of 33 assignments that were graded slipped through without
-                being identified as AI, and two were identified.
+                Let's take a case at the University of Reading in 2024, where
+                researchers ran a study.
+                They set up 33 fake student accounts and submitted exam answers
+                written entirely by GPT-4, with no editing, to five
+                undergraduate psychology modules, across all three years of the
+                degree.
+                The AI answers were about 5% of the submissions to each module.
+                The markers didn't know the study was happening, and the answers
+                were marked anonymously, like everyone else's
+                (<xref ref="biblio-scarfe-2024" text="custom">Scarfe et al., 2024</xref>).
+            </p>
+
+            <p>
+                Only four of the AI submissions were flagged for poor academic
+                practice or misconduct, meaning that 94% went undetected.
+                If a flag had to mention AI specifically, 97% went undetected.
+                The AI answers also tended to get higher grades than the real
+                students', on average about half a grade boundary higher.
+                It did best in the first and second years, and struggled more in
+                one of the final-year modules
+                (<xref ref="biblio-scarfe-2024" text="custom">Scarfe et al., 2024</xref>;
+                <xref ref="biblio-bbc-reading-2024" text="custom">Andrews and PA Media, 2024</xref>).
+            </p>
+
+            <p>
+                The authors point out that this was the easiest case for the
+                markers to spot, because the answers were left exactly as GPT-4
+                wrote them.
+                A student who edited the output would be harder to catch.
                 There are also stories of students whose own work was wrongly
                 flagged as AI.
-                Telling AI writing from human writing is hard, and David
-                expects it to get harder.
-                (This is David's account of the case, and we haven't checked
-                it.)
+                Telling AI writing from human writing is hard, and it is
+                expected it to get harder.
             </p>
 
             <p>
                 How does it manage this?
-                David's explanation is that it learns from an enormous amount
-                of text from the internet.
+                Generative AI learns from an enormous amount of text from the
+                internet.
                 On top of that data sit advanced mathematical models, which
-                he says aren't yet well understood.
+                aren't yet well understood.
                 Then there's a learning process, in which it works out which
                 styles people like.
                 Often that's a very human process, so you need humans in the
@@ -729,51 +817,10 @@
                 The result is that, for many subjects, AI can do a reasonable
                 job, but it doesn't understand the substance, and it can't
                 reliably give you the correct answer.
-                David's view is that AI won't replace expert knowledge, or the
-                ability to fact check, for quite a while yet.
-                It struggles with nuance, because words that mean very
-                different things can look very close together as data.
+                It struggles with nuance, because words that mean very different
+                things can look very close together as data.
                 And it's hard to train a system to tell the difference between
                 something that's true and something that could have been true.
-            </p>
-        </subsection>
-
-        <subsection xml:id="subsec-demystifying-ai-moving-line">
-            <title>A moving line</title>
-
-            <p>
-                So what can AI do, and what can't it?
-                The honest answer is that nobody knows exactly, and the line
-                keeps moving.
-            </p>
-
-            <p>
-                David's example is Amazon's shops where you could pick up your
-                shopping and walk out without going through a checkout.
-                Amazon eventually pulled back from it, and I'd add that it moved to
-                smart shopping carts.
-                David's account is that the AI models weren't yet good enough,
-                so people in India, paid very little, watched video of shoppers
-                to work out what had gone in each basket.
-                In his words, that wasn't AI at all, it was human intelligence.
-                Amazon has disputed how much human review was involved
-                (<xref ref="biblio-kuow-2024" text="custom">Denkmann and Cowan, 2024</xref>),
-                and the next chapter looks at that story in more detail.
-            </p>
-
-            <p>
-                David's point is that Amazon did have AI models.
-                The problem was just too complicated for them yet.
-                In five or ten years it might be possible.
-                But nobody can say where the boundary is right now, because it
-                keeps changing.
-            </p>
-
-            <p>
-                That matters for anyone who's going to work alongside AI.
-                The next generation will keep updating what's possible and
-                what isn't, so they need to understand how these systems work
-                well enough to judge that for themselves.
             </p>
         </subsection>
 
@@ -787,34 +834,29 @@
                         and the corrections aren't lost.
                     </p>
                 </li>
+
                 <li>
                     <p>
-                        That only works if mistakes can be noticed and fed
-                        back.
+                        That only works if mistakes can be noticed and fed back.
                     </p>
                 </li>
+
                 <li>
                     <p>
                         An AI knows only what it's been given, so it can be
                         confidently wrong without anyone noticing.
                     </p>
                 </li>
+
                 <li>
                     <p>
                         Generative AI has got very good at style, which isn't
                         the same as substance.
                     </p>
                 </li>
-                <li>
-                    <p>
-                        The line between what AI can and can't do keeps moving,
-                        and nobody knows exactly where it will settle.
-                    </p>
-                </li>
             </ul>
         </subsection>
     </section>
-
     <!-- ============================================================= -->
     <!-- 4. Illustrative example                                        -->
     <!-- ============================================================= -->
@@ -824,9 +866,9 @@
         <p>
             You don't need any programming for this one, or any software.
             You need your phone, and about twenty minutes.
-            The aim is to feel what the Kenyan workers did in this chapter,
-            on a much smaller and gentler scale: deciding what a piece of data
-            is, so that a machine can learn from it.
+            The aim is to feel what the Kenyan workers did in this chapter, on a
+            much smaller and gentler scale: deciding what a piece of data is, so
+            that a machine can learn from it.
         </p>
 
         <ol>
@@ -838,18 +880,21 @@
                     personal details to another person.
                 </p>
             </li>
+
             <li>
                 <p>
                     Label each one as <q>spam</q> or <q>not spam</q>.
                     Work quickly, as a labeller would.
                 </p>
             </li>
+
             <li>
                 <p>
                     Mark the ones that you hesitated over.
                     What made them hard?
                 </p>
             </li>
+
             <li>
                 <p>
                     If you can, ask a friend to label the same ten, without
@@ -857,10 +902,11 @@
                     Where do you disagree?
                 </p>
             </li>
+
             <li>
                 <p>
-                    Imagine you had to write instructions for someone
-                    labelling ten thousand messages.
+                    Imagine you had to write instructions for someone labelling
+                    ten thousand messages.
                     What rules would you give them?
                     What would a machine learn from your labels, and who might
                     it get wrong?
@@ -870,83 +916,95 @@
 
         <p>
             The hard cases are where the human in the loop matters.
-            And if your labels are inconsistent, the machine learns that
-            too.
+            And if your labels are inconsistent, the machine learns that too.
         </p>
     </section>
-
     <!-- ============================================================= -->
     <!-- 5. Exercises                                                   -->
     <!-- ============================================================= -->
     <exercises xml:id="exercises-demystifying-ai">
         <title>Exercises</title>
 
-        <exercise xml:id="ex-demystifying-ai-assignment">
-            <title>Assignment: a tool you use</title>
+        <exercise xml:id="ex-demystifying-ai-tool">
+            <title>A tool you use</title>
+
             <statement>
                 <p>
-                    Think of a tool, app or system that uses AI in your life or community.
-                    It could be a WhatsApp spam filter, a translation tool, a voice
-                    assistant or an education platform, or one of the examples from
-                    Chapter 1.
+                    Think of a tool, app or system that uses AI in your life or
+                    community.
+                    It could be a WhatsApp spam filter, a translation tool, a
+                    voice assistant or an education platform, or one of the
+                    examples from Chapter 1.
                     Respond to these questions.
                     <ol>
+                        <li>How do you think it works?</li>
                         <li>
-                            How do you think it works?
+                            What kind of data do you think it uses to make
+                            decisions?
                         </li>
+
+                        <li>Have you seen it make mistakes?</li>
                         <li>
-                            What kind of data do you think it uses to make decisions?
-                        </li>
-                        <li>
-                            Have you seen it make mistakes?
-                        </li>
-                        <li>
-                            What role do humans play, or should they play, in making it more accurate?
+                            What role do humans play, or should they play, in
+                            making it more accurate?
                         </li>
                     </ol>
                 </p>
+
                 <p>
-                    If you're doing this with others, respond to at least two other
-                    people's answers.
+                    If you're doing this with others, respond to at least two
+                    other people's answers.
                 </p>
             </statement>
         </exercise>
 
         <exercise xml:id="ex-demystifying-ai-discussion">
             <title>Three systems compared</title>
+
             <statement>
                 <p>
                     Choose at least two of these questions to answer.
                     <ol>
                         <li>
-                            In the Post Office example, the system worked very well.
-                            What do you think made that task more suitable for automation?
+                            In the Post Office example, the system worked very
+                            well.
+                            What do you think made that task more suitable for
+                            automation?
                         </li>
+
                         <li>
                             How is it different from the birdsong app?
-                            How is it different from the Dutch childcare scandal?
+                            How is it different from the Dutch childcare
+                            scandal?
                         </li>
+
                         <li>
-                            What did the system get right in each of these three examples, and what did it miss?
+                            What did the system get right in each of these three
+                            examples, and what did it miss?
                         </li>
+
                         <li>
-                            Why is human feedback or intervention important in AI systems?
-                            Give one real or imagined example where it might change the outcome.
+                            Why is human feedback or intervention important in
+                            AI systems?
+                            Give one real or imagined example where it might
+                            change the outcome.
                         </li>
                     </ol>
                 </p>
+
                 <p>
                     The Dutch childcare scandal is told in full in Chapter 4.
-                    If you haven't read it yet, the short account in this chapter is
-                    enough.
-                    If you're doing this with others, reply to at least one other
-                    person's answer.
+                    If you haven't read it yet, the short account in this
+                    chapter is enough.
+                    If you're doing this with others, reply to at least one
+                    other person's answer.
                 </p>
             </statement>
         </exercise>
 
         <exercise xml:id="ex-demystifying-ai-1">
             <title>Who is responsible?</title>
+
             <statement>
                 <p>
                     OpenAI says that Sama was responsible for the workers' pay
@@ -960,10 +1018,12 @@
                             Who do you think was responsible for looking after
                             the workers, and why?
                         </li>
+
                         <li>
                             Why does it get harder to say who's responsible when
                             the work is outsourced?
                         </li>
+
                         <li>
                             What could OpenAI have asked for in its contract, to
                             make sure the workers were looked after?
@@ -975,10 +1035,12 @@
 
         <exercise xml:id="ex-demystifying-ai-2">
             <title>Whose figures do you believe?</title>
+
             <statement>
                 <p>
                     TIME, Sama and the workers disagree about how many passages
-                    people had to read in a shift: 150 to 250, 70, and up to 700.
+                    people had to read in a shift: 150 to 250, 70, and up to
+                    700.
                     Suppose you wanted to find out which is right.
                     What evidence would you ask for, and who would have it?
                     What would you do if you couldn't get it?
@@ -988,6 +1050,7 @@
 
         <exercise xml:id="ex-demystifying-ai-3">
             <title>Data labelling</title>
+
             <statement>
                 <p>
                     Explain data labelling to a friend who has never heard of
@@ -1001,21 +1064,21 @@
 
         <exercise xml:id="ex-demystifying-ai-4">
             <title>Learning from mistakes</title>
+
             <statement>
                 <p>
                     The Post Office system got better because its mistakes were
                     caught and fed back.
                     Think about these questions.
                     <ol>
-                        <li>
-                            What had to be true for that to work?
-                        </li>
+                        <li>What had to be true for that to work?</li>
                         <li>
                             Think of another system where mistakes would be
                             caught and fed back in the same way, and one where
                             they wouldn't.
                             Explain the difference.
                         </li>
+
                         <li>
                             Where in your own life do you rely on something
                             automatic, like a map, a translation tool or a spam
@@ -1029,6 +1092,7 @@
 
         <exercise xml:id="ex-demystifying-ai-5">
             <title>The toad</title>
+
             <statement>
                 <p>
                     Imagine you're counting a rare bird at a lake in Kenya, and
@@ -1039,12 +1103,14 @@
                             How could you build a check into the way you use the
                             app?
                         </li>
+
                         <li>
                             What would that check cost, in time and in money?
                         </li>
+
                         <li>
-                            If you couldn't afford the check, what would you
-                            say about the count when you reported it?
+                            If you couldn't afford the check, what would you say
+                            about the count when you reported it?
                         </li>
                     </ol>
                 </p>
@@ -1053,11 +1119,12 @@
 
         <exercise xml:id="ex-demystifying-ai-6">
             <title>Style and substance</title>
+
             <statement>
                 <p>
                     Pick a topic you know really well.
-                    Ask an AI assistant a few questions about it, and write
-                    down what it got right, what it got wrong, and how sure it
+                    Ask an AI assistant a few questions about it, and write down
+                    what it got right, what it got wrong, and how sure it
                     sounded each time.
                     Then ask yourself whether someone who didn't know the topic
                     could have told the difference.
@@ -1069,6 +1136,7 @@
 
         <exercise xml:id="ex-demystifying-ai-7">
             <title>The Turing test</title>
+
             <statement>
                 <p>
                     In your own words, what does it tell us if an AI passes the
@@ -1080,6 +1148,7 @@
 
         <exercise xml:id="ex-demystifying-ai-8">
             <title>A moving line</title>
+
             <statement>
                 <p>
                     Pick something that people say AI can't do yet.
@@ -1091,7 +1160,6 @@
             </statement>
         </exercise>
     </exercises>
-
     <!-- ============================================================= -->
     <!-- Sources                                                        -->
     <!-- ============================================================= -->
@@ -1099,56 +1167,120 @@
         <title>Sources</title>
 
         <biblio type="raw" xml:id="biblio-time-2023">
-            Perrigo, B. (2023). Exclusive: OpenAI used Kenyan workers on less
-            than $2 per hour to make ChatGPT less toxic. TIME, 18 January 2023.
+            Perrigo, B.
+            (2023).
+            Exclusive: OpenAI used Kenyan workers on less than $2 per hour to
+            make ChatGPT less toxic.
+            TIME, 18 January 2023.
             <url href="https://time.com/6247678/openai-chatgpt-kenya-workers/"/>.
         </biblio>
 
         <biblio type="raw" xml:id="biblio-techcrunch-court-2023">
-            Njanja, A. (2023a). Court rules Meta can be sued in Kenya over
-            alleged unlawful sacking and blacklisting of moderators.
+            Njanja, A.
+            (2023a).
+            Court rules Meta can be sued in Kenya over alleged unlawful sacking
+            and blacklisting of moderators.
             TechCrunch, 20 April 2023.
             <url href="https://techcrunch.com/2023/04/20/meta-can-be-sued-in-kenya-over-alleged-unlawful-sacking-and-blacklisting-of-moderators-court-rules"/>.
         </biblio>
 
         <biblio type="raw" xml:id="biblio-techcrunch-2023">
-            Njanja, A. (2023b). Workers that made ChatGPT less harmful ask
-            lawmakers to stem alleged exploitation by Big Tech. TechCrunch, 14
-            July 2023.
+            Njanja, A.
+            (2023b).
+            Workers that made ChatGPT less harmful ask lawmakers to stem alleged
+            exploitation by Big Tech.
+            TechCrunch, 14 July 2023.
             <url href="https://techcrunch.com/2023/07/14/workers-that-made-chatgpt-less-harmful-ask-lawmakers-to-stem-alleged-exploitation-by-big-tech"/>.
         </biblio>
 
         <biblio type="raw" xml:id="biblio-itweb-2023">
-            Mungadze, S. (2023). Exclusive: OpenAI responds to Kenya's
-            <q>toxic work</q> petition. ITWeb Africa, 18 July 2023.
+            Mungadze, S.
+            (2023).
+            Exclusive: OpenAI responds to Kenya's <q>toxic work</q> petition.
+            ITWeb Africa, 18 July 2023.
             <url href="https://itweb.africa/article/exclusive-openai-responds-to-kenyas-toxic-work-petition/lwrKxq3YNky7mg1o"/>.
         </biblio>
 
         <biblio type="raw" xml:id="biblio-404media-2026">
-            Koebler, J. (2026). <q>AI is African intelligence</q>: the workers
-            who train AI are fighting back. 404 Media, 12 March 2026.
+            Koebler, J.
+            (2026).
+            <q>AI is African intelligence</q>: the workers who train AI are
+            fighting back.
+            404 Media, 12 March 2026.
             <url href="https://www.404media.co/ai-is-african-intelligence-the-workers-who-train-ai-are-fighting-back/"/>.
         </biblio>
 
         <biblio type="raw" xml:id="biblio-guardian-2023">
-            Rowe, N. (2023). <q>It's destroyed me completely</q>: Kenyan moderators
-            decry toll of training of AI models. The Guardian, 2 August 2023. Reports
-            the accounts of former Sama moderators in Nairobi.
+            Rowe, N.
+            (2023).
+            <q>It's destroyed me completely</q>: Kenyan moderators decry toll of
+            training of AI models.
+            The Guardian, 2 August 2023.
+            Reports the accounts of former Sama moderators in Nairobi.
             <url href="https://www.theguardian.com/technology/2023/aug/02/ai-chatbot-training-human-toll-content-moderator-meta-openai"/>.
         </biblio>
 
         <biblio type="raw" xml:id="biblio-wsj-2023">
-            Wall Street Journal (2023). The hidden workforce that helped filter
-            violence and abuse out of ChatGPT. The Journal podcast, 11 July
-            2023. Reported by Karen Hao.
+            Wall Street Journal (2023).
+            The hidden workforce that helped filter violence and abuse out of
+            ChatGPT.
+            The Journal podcast, 11 July 2023.
+            Reported by Karen Hao.
             <url href="https://www.wsj.com/podcasts/the-journal/the-hidden-workforce-that-helped-filter-violence-and-abuse-out-of-chatgpt/FFC2427F-BDD8-47B7-9A4B-27E7267CF413"/>.
         </biblio>
 
+        <biblio type="raw" xml:id="biblio-scarfe-2024">
+            Scarfe, P., Watcham, K., Clarke, A.
+            and Roesch, E.
+            (2024).
+            A real-world test of artificial intelligence infiltration of a
+            university examinations system: A <q>Turing Test</q> case study.
+            PLOS ONE, 19(6), e0305354.
+            <url href="https://doi.org/10.1371/journal.pone.0305354"/>.
+        </biblio>
+
+        <biblio type="raw" xml:id="biblio-bbc-reading-2024">
+            Andrews, C.
+            and PA Media (2024).
+            AI exam submissions can go undetected - study.
+            BBC News, 27 June 2024.
+            <url href="https://www.bbc.co.uk/news/articles/cevvw98q7wvo"/>.
+        </biblio>
+
+        <biblio type="raw" xml:id="biblio-gourault-2026">
+            Gourault, N.
+            (2026).
+            Their Eyes (short documentary, 22 minutes).
+            Producers Q.
+            Brayer and Y.
+            Beauquis.
+            Aeon Video, 5 November 2026.
+            <url href="https://aeon.co/videos/meet-the-invisible-workers-who-teach-self-driving-cars-to-see"/>.
+            Also on New York Times Opinion
+            (<url href="https://www.nytimes.com/video/opinion/100000010486246/their-eyes.html"/>),
+            which may need an account.
+        </biblio>
+
+        <biblio type="raw" xml:id="biblio-mathenge-2024">
+            Mathenge, R.
+            (2024).
+            Data Workers Organizing: The African Content Moderators Union.
+            In M.
+            Miceli, A.
+            Dinika, L.
+            Sachenbacher, C.
+            Salim Wagner and K.
+            Kauffman (eds), Data Workers' Inquiry.
+            Creative Commons BY 4.0.
+            <url href="https://data-workers.org/richard"/>.
+        </biblio>
 
         <biblio type="raw" xml:id="biblio-podcast-072">
-            Clements, L. and Stern, D. The IDEMS Podcast, episode 72:
-            Demystifying Data Science (part of the Responsible AI for Lecturers
-            series). Release date to be confirmed.
+            Clements, L.
+            and Stern, D.
+            The IDEMS Podcast, episode 72: Demystifying Data Science (part of
+            the Responsible AI for Lecturers series).
+            2024.
             <url href="https://www.idems.international/podcast/072-demystifying-data-science/"/>.
         </biblio>
     </references>

@@ -1,0 +1,8 @@
+{
+    "xml.fileAssociations": [
+        {
+            "pattern": "**/source/**.ptx",
+            "systemId": "c:\\Users\\Generic.Admin\\.vscode\\extensions\\oscarlevin.pretext-tools-1.6.0\\assets\\schema\\pretext.rng"
+        }
+    ]
+}

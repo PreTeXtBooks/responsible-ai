@@ -8,25 +8,33 @@
 
     <introduction xml:id="intro-intro-responsible-ai">
         <p>
-            AI is already being used in Kenya, in clinics, on farms, in banks
-            and in classrooms.
-            Most of what you read about AI comes from the West, and it's easy
-            to forget that people here are using it too, on problems they
-            actually have.
+            AI is being used worldwide; for example, in Kenya it is being used
+            in healthcare
+            (<xref ref="biblio-npr-2026" text="custom">NPR, 2026</xref>), on
+            farms
+            (<xref ref="biblio-safaricom-farmerai" text="custom">Safaricom, 2025</xref>),
+            in banks
+            (<xref ref="biblio-cbk-ai-survey" text="custom">Central Bank of Kenya, 2025</xref>)
+            and in classrooms
+            (<xref ref="biblio-citizen-2025" text="custom">Naliaka, 2025</xref>).
+            Most of what you read about AI comes from the West, and it's easy to
+            forget that people here are using it too, on problems they actually
+            have.
         </p>
 
         <p>
             This book is about using it well.
-            What would it mean to use AI <em>responsibly</em> in Kenya?
+            What would it mean to use AI <em>responsibly</em>?
             Who needs to be involved: the people who build it, buy it and
             regulate it, and the people whose lives it ends up affecting?
             We start this chapter with a story, about loans.
-            Then we step back and ask what <q>responsible AI</q> actually
-            means, which turns out to be harder to pin down than you'd think.
+            Then we step back and ask what <q>responsible AI</q> actually means,
+            which turns out to be harder to pin down than you'd think.
         </p>
 
         <objectives>
             <title>By the end of this chapter you should be able to</title>
+
             <ol>
                 <li>
                     <p>
@@ -34,24 +42,28 @@
                         lending as a detailed example.
                     </p>
                 </li>
+
                 <li>
                     <p>
                         Explain, with an example, how the same technology can
                         both help people and put them at risk.
                     </p>
                 </li>
+
                 <li>
                     <p>
                         Say why <q>responsible AI</q> is more than a label, and
                         give a working description of it.
                     </p>
                 </li>
+
                 <li>
                     <p>
                         Explain what <q>humans in the loop</q> means and why it
                         matters.
                     </p>
                 </li>
+
                 <li>
                     <p>
                         Tell the difference between the hype around AI and the
@@ -61,7 +73,6 @@
             </ol>
         </objectives>
     </introduction>
-
     <!-- ============================================================= -->
     <!-- 1. Case study                                                  -->
     <!-- ============================================================= -->
@@ -72,57 +83,60 @@
             <title>The problem: credit without collateral</title>
 
             <p>
-                If you want a loan from a bank, they usually want some kind of
-                security first.
-                That might be a title deed, a payslip, or someone to guarantee
-                the loan.
-                Lots of people in Kenya don't have any of those.
-                What many of them do have is a phone, and many of them use
-                M-PESA.
+                To get a bank loan, the bank usually wants some kind of security
+                first; for example, a title deed, a payslip, or someone to
+                guarantee the loan.
+                A lot of people do not have any of those, but do have a phone
+                <mdash/> and many of them use M-PESA.
             </p>
 
-            <p>
-                M-PESA is a mobile money service run by Safaricom, and it
-                launched in 2007.
-                You can send money, receive it, keep it and pay bills using
-                just your phone, with no bank account needed.
-            </p>
+            <definition xml:id="def-intro-mpesa">
+                <title>M-PESA</title>
+
+                <statement>
+                    <p>
+                        M-PESA is a mobile money service run by Safaricom, and
+                        it launched in 2007.
+                        You can send money, receive it, keep it and pay bills
+                        using just your phone, with no bank account needed.
+                    </p>
+                </statement>
+            </definition>
 
             <p>
                 Digital lenders saw the gap.
                 Instead of asking for collateral, they use machine learning to
-                predict whether you'll pay a loan back, based on whatever they
-                can find out about you
-                (<xref ref="biblio-policy-brief-2022" text="custom">AI Utilization in Kenya, 2022</xref>).
+                predict whether you'll pay a loan back, based on what they
+                <em>can</em> find out about you (
+                <xref ref="biblio-policy-brief-2022" text="custom">AI Utilization in Kenya, 2022</xref>).
             </p>
 
             <p>
                 Tala is one of the best-known.
-                It says it began lending to people in Kenya in 2014.
+                They began lending to people in Kenya in 2014.
                 Its founder, Shivani Siroya, had spent time interviewing people
-                in emerging markets, and decided that the main thing stopping
-                them getting loans was a lack of data
-                (<xref ref="biblio-tala-faq" text="custom">Tala, n.d.</xref>).
-                So Tala built an app that turns what's on your phone into a
+                in emerging markets, and felt that the main thing stopping them
+                getting loans was a lack of data (
+                <xref ref="biblio-tala-faq" text="custom">Tala, n.d.</xref>).
+                So they built an app that turns what's on your phone into a
                 credit score.
             </p>
 
             <p>
-                According to Tala, its loans range from $10 to $500 (about KES
-                1,300 to KES 65,000), they last 21 to 90 days, and you get an
-                offer within minutes.
-                It also says it has lent over $3.4 billion (about KES 442
-                billion) to nearly 8 million customers, across all the
-                countries it works in and not only Kenya
-                (<xref ref="biblio-tala-faq" text="custom">Tala, n.d.</xref>).
-                Those are the company's own figures (and the page they come
-                from looks a few years old, so they may be out of date and the
-                real numbers might be higher), and we've converted the dollar
-                amounts at about KES 130 to the dollar, which is the 2026 rate.
+                According to Tala, its loans range from KES 1,600 to KES 80,000
+                ($10 to $500<fn>Tala gives its figures in dollars.
+                We've converted them at 160 KES = $1.</fn>),
+                they last 21 to 90 days, and you get an offer within minutes.
+                It also says it has lent over KES 544 billion ($3.4 billion)
+                to nearly 8 million customers, across all the countries
+                it works in (
+                <xref ref="biblio-tala-faq" text="custom">Tala, n.d.</xref>).
+                Those are the company's own figures (and the page they come from
+                looks a few years old, so the real numbers might be higher).
             </p>
 
             <p>
-                If you have no payslip and no history with a bank, that's a
+                If you have no payslip and no history with a bank, this is a
                 real option.
                 You can pay school fees or cover an emergency, and that's a real
                 benefit.
@@ -133,24 +147,21 @@
             <title>How the decision is made</title>
 
             <p>
-                To decide, the app needs data about you.
-                Tala says its models use machine learning on data you choose
-                to share from your phone, and that they look for patterns that
-                show you're consistent
-                (<xref ref="biblio-tala-faq" text="custom">Tala, n.d.</xref>).
+                To decide if you're eligible for a loan, the app needs data
+                about you.
+                Tala uses machine learning on data you choose to share from your
+                phone (
+                <xref ref="biblio-tala-faq" text="custom">Tala, n.d.</xref>).
+                For example, Tala state that heavy app and data use suggests
+                that you can afford data charges, and so may suggest financial
+                capacity.
+                They also say that filling in the application thoroughly
+                suggests that you're serious about the loan (
+                <xref ref="biblio-tala-faq" text="custom">Tala, n.d.</xref>).
             </p>
 
             <p>
-                The examples Tala gives are interesting.
-                Tala says that heavy app and data use may suggest that you can
-                afford data charges, and so may suggest financial capacity.
-                It also says that filling in the application thoroughly suggests that
-                you're serious about the loan
-                (<xref ref="biblio-tala-faq" text="custom">Tala, n.d.</xref>).
-            </p>
-
-            <p>
-                Neither of those directly measures whether you'll repay.
+                Neither of these examples directly measure whether you'll repay.
                 They're guesses, based on behaviour that happened to line up
                 with repayment in the data the model learned from.
                 Think about what that means for someone with an old phone and a
@@ -158,40 +169,37 @@
             </p>
 
             <p>
-                Tala's privacy policy lists the data it can collect once you
-                give permission.
-                That includes identifiers for your phone, your location, your
-                contacts and keywords from your SMS messages.
-                It says an automated system then works out how much you can
-                borrow
-                (<xref ref="biblio-tala-privacy" text="custom">Tala Kenya, n.d.</xref>).
-                Tala also says that it doesn't read what your messages say, but
-                it does collect details about them, such as the time, the phone
-                number and keywords
-                (<xref ref="biblio-tala-2022" text="custom">Tala Kenya, 2022</xref>).
+                Tala's privacy policy lists the data it can collect, with your
+                permission, includes identifiers for your phone, your location,
+                your contacts, and keywords from your SMS messages.
+                An automated system uses this to work out how much you can
+                borrow (
+                <xref ref="biblio-tala-privacy" text="custom">Tala Kenya, n.d.</xref>).
+                Tala also state that they don't read your messages say, but do
+                collect details about them, such as the time, the phone number,
+                and keywords (
+                <xref ref="biblio-tala-2022" text="custom">Tala Kenya, 2022</xref>).
             </p>
 
             <p>
                 Tala isn't the only lender, and other apps may collect more.
                 The 2022 policy brief says lending apps use data such as
-                contacts, SMS messages, what's on the SD card, the gallery and
-                the apps you've downloaded
-                (<xref ref="biblio-policy-brief-2022" text="custom">AI Utilization in Kenya, 2022</xref>).
+                contacts, SMS messages, what's on the SD card, the gallery, and
+                the apps you've downloaded (
+                <xref ref="biblio-policy-brief-2022" text="custom">AI Utilization in Kenya, 2022</xref>).
             </p>
 
             <p>
                 In 2021, CIPIT looked at seven popular lending apps in Kenya,
-                Tala and Branch among them, looking at their policies and
+                including Tala and Branch, looking at their policies and
                 practices in late 2020.
                 They found that the apps asked for a lot of permissions.
                 Some had trackers that profile what borrowers do, and some
                 shared data with third parties for marketing and advertising.
                 None had published a data protection impact assessment.
                 CIPIT's conclusion was that the apps' policies and practices
-                didn't comply with the Data Protection Act
-                (<xref ref="biblio-cipit-2021" text="custom">CIPIT, 2021</xref>).
-                That's a small sample from a few years ago, and the report
-                doesn't say that every app did all of this.
+                didn't comply with the Data Protection Act (
+                <xref ref="biblio-cipit-2021" text="custom">CIPIT, 2021</xref>).
             </p>
         </subsection>
 
@@ -200,7 +208,7 @@
 
             <p>
                 Let's step back and look at what has happened here.
-                Someone's phone, with their contacts, messages and location on
+                Someone's phone, with their contacts, messages, and location on
                 it, has been used to make a decision about their money.
                 That raises some questions.
             </p>
@@ -208,35 +216,36 @@
             <ul>
                 <li>
                     <p>
-                        <alert>Consent.</alert>
-                        Did they understand what they were agreeing to, and did
-                        they have a real choice?
+                        <alert>Consent.</alert> Did they understand what they
+                        were agreeing to, and did they have a real choice?
                         Tala's privacy policy says that by accepting it, you
                         confirm that automated processing is needed for the
-                        service and you consent to it
-                        (<xref ref="biblio-tala-privacy" text="custom">Tala Kenya, n.d.</xref>).
+                        service and you consent to it (
+                        <xref ref="biblio-tala-privacy" text="custom">Tala Kenya, n.d.</xref>).
                         But ticking a box on a small screen isn't the same as
                         understanding.
                     </p>
                 </li>
+
                 <li>
                     <p>
-                        <alert>People who never agreed.</alert>
-                        Your contacts didn't agree to anything.
+                        <alert>People who never agreed.</alert> Your contacts
+                        didn't agree to anything.
                         Privacy International reports that at least seven
                         lending apps in Kenya have texted or even called the
                         contacts of people who had missed repayments, to put
-                        pressure on them
-                        (<xref ref="biblio-pi-fintech" text="custom">Privacy International, 2021</xref>).
-                        Tala says that it will never call your contacts
-                        (<xref ref="biblio-tala-2022" text="custom">Tala Kenya, 2022</xref>).
+                        pressure on them (
+                        <xref ref="biblio-pi-fintech" text="custom">Privacy International, 2021</xref>)<fn>Tala
+                        says that it will never call your contacts (
+                        <xref ref="biblio-tala-2022" text="custom">Tala Kenya, 2022</xref>)</fn>.
                     </p>
                 </li>
+
                 <li>
                     <p>
-                        <alert>Explanation and appeal.</alert>
-                        If the app turns you down, or offers a small amount, can
-                        you find out why, or challenge it?
+                        <alert>Explanation and appeal.</alert> If the app turns
+                        you down, or offers a small amount, can you find out
+                        why, or challenge it?
                         Kenya's Data Protection Act, 2019 says you have a right
                         not to be subject to a decision based only on automated
                         processing, if it significantly affects you.
@@ -244,19 +253,18 @@
                         needed for a contract or you've consented.
                         If such a decision is made, you must be told in writing,
                         and you can ask for it to be reconsidered, or for a new
-                        decision that isn't only automated
-                        (<xref ref="biblio-dpa-2019" text="custom">Data Protection Act, 2019</xref>, section 35).
-                        Tala's policy sets out this right, and also says it
-                        can't guarantee that a reconsidered decision will change
-                        (<xref ref="biblio-tala-privacy" text="custom">Tala Kenya, n.d.</xref>).
+                        decision that isn't only automated (
+                        <xref ref="biblio-dpa-2019" text="custom">Data Protection Act, 2019</xref>,
+                        section 35).
                         Whether the right works in practice for a borrower on a
                         phone is a different question.
                     </p>
                 </li>
+
                 <li>
                     <p>
-                        <alert>Fairness.</alert>
-                        Does the model work equally well for everyone?
+                        <alert>Fairness.</alert> Does the model work equally
+                        well for everyone?
                         Or does it get it wrong for people whose phone use looks
                         different from the people it learned from?
                     </p>
@@ -266,17 +274,17 @@
             <p>
                 Some of this has already been tested.
                 On 26 September 2023, the Office of the Data Protection
-                Commissioner (ODPC) issued a penalty notice of KES 2.975
-                million to Mulla Pride Ltd, which
-                runs the KeCredit and Faircash lending apps.
+                Commissioner (ODPC) issued a penalty notice of KES 2.975 million
+                (about $18,600) to Mulla Pride Ltd, which runs the KeCredit and
+                Faircash lending apps.
                 The ODPC found that it had used people's names and contact
                 details, which it got from third parties, to send threatening
-                messages and make threatening phone calls
-                (<xref ref="biblio-odpc-2023" text="custom">ODPC, 2023</xref>).
-                TechCabal also reported that the company wasn't on the
-                Central Bank of Kenya's list of approved lenders, and that the
-                most the law allowed at the time was a fine of KES 5 million
-                (<xref ref="biblio-techcabal-fines" text="custom">TechCabal, 2023</xref>).
+                messages and make threatening phone calls (
+                <xref ref="biblio-odpc-2023" text="custom">ODPC, 2023</xref>).
+                TechCabal also reported that the company wasn't on the Central
+                Bank of Kenya's list of approved lenders, and that the most the
+                law allowed at the time was a fine of KES 5 million (about $31,250) (
+                <xref ref="biblio-techcabal-fines" text="custom">TechCabal, 2023</xref>).
             </p>
         </subsection>
 
@@ -285,14 +293,14 @@
 
             <p>
                 The Central Bank of Kenya now licenses digital lenders, and
-                companies like Tala say they're licensed
-                (<xref ref="biblio-tala-licence" text="custom">Tala Kenya, 2023</xref>).
+                companies like Tala say they're licensed (
+                <xref ref="biblio-tala-licence" text="custom">Tala Kenya, 2023</xref>).
                 The data protection regulator is also holding lenders to the
                 Data Protection Act.
-                TechCabal's view is that online lenders went largely
-                unregulated for years while some loan apps harassed borrowers,
-                so the rules came after the harm
-                (<xref ref="biblio-techcabal-fines" text="custom">TechCabal, 2023</xref>).
+                TechCabal's view is that online lenders went largely unregulated
+                for years while some loan apps harassed borrowers, so the rules
+                came after the harm (
+                <xref ref="biblio-techcabal-fines" text="custom">TechCabal, 2023</xref>).
             </p>
         </subsection>
 
@@ -303,13 +311,11 @@
                 Digital lending gave loans to people the banks weren't serving.
                 It also put people's privacy at risk.
                 At some lenders, it was used to put pressure on borrowers'
-                contacts, and automated decisions can be hard to question.
-                Both of those are true at the same time.
+                contacts, and automated decisions that can be hard to question.
             </p>
 
             <insight>
                 <p>
-                    Much of this isn't a bug in the code.
                     These systems did what they were built to do.
                     What we're asking is whether it was built and used
                     <em>responsibly</em>, and that's about people, data and
@@ -317,18 +323,18 @@
                 </p>
             </insight>
 
-            <p>
-                The same questions apply well beyond lending.
-                Who checks what a farming chatbot tells a farmer?
-                Who does a patient go to when a health tool gets it wrong?
-                The exercises at the end of the chapter give you three more
-                cases to think about.
-                AI isn't a silver bullet. We need to talk about using it responsibly
-                while people are adopting it, not afterwards.
-            </p>
+            <insight>
+                <p>
+                    The same questions apply well beyond lending.
+                    Who checks what a farming chatbot tells a farmer?
+                    Who does a patient go to when a health tool gets it wrong?
+                    AI isn't a silver bullet.
+                    We need to talk about using it responsibly while people are
+                    adopting it, not afterwards.
+                </p>
+            </insight>
         </subsection>
     </section>
-
     <!-- ============================================================= -->
     <!-- 3. What do we mean by responsible AI?                          -->
     <!-- ============================================================= -->
@@ -338,35 +344,37 @@
         <introduction>
             <p>
                 You've probably already worried about AI.
-                Maybe it's the environment, or what happens to people's data,
-                or whether it's fair.
-                And if you suggest using AI for something, someone will soon
-                ask how you're going to do that ethically, or responsibly.
+                Maybe it's the environment, data privacy, fairness, or something
+                else.
+                And if you suggest using AI for something, you should ask (and
+                be asked), how you're going to do that ethically, or
+                responsibly.
             </p>
 
             <p>
                 This section is about that question.
                 The ideas come from a conversation between David Stern and Kate
-                Fleming, two directors of IDEMS, on the IDEMS Podcast
-                (<xref ref="biblio-podcast-204" text="custom">Stern and Fleming, 2025</xref>).
+                Fleming, two directors of IDEMS, on the IDEMS Podcast (
+                <xref ref="biblio-podcast-204" text="custom">Stern and Fleming, 2025</xref>).
                 They don't claim to have the answers, and neither do we.
             </p>
 
             <p>
-                You can listen to the episode here, and it's about forty
-                minutes long.
-                You don't need to listen to it before reading on, but it's
-                worth a listen at some point.
+                You can listen to the episode here, and it's about forty minutes
+                long.
+                You don't need to listen to it before reading on, but it's worth
+                a listen at some point.
                 It's also available at
                 <url href="https://www.idems.international/podcast/204-what-does-responsible-ai-really-mean/">idems.international</url>.
             </p>
 
             <figure xml:id="fig-intro-responsible-ai-podcast">
-                <caption>The IDEMS Podcast, episode 204: What does responsible AI really mean?</caption>
-                <interactive xml:id="int-intro-responsible-ai-podcast"
-                             iframe="https://www.idems.international/podcast-player/8311/204-what-does-responsible-ai-really-mean.mp3"
-                             width="100%"
-                             aspect="8:1"/>
+                <caption>
+                    The IDEMS Podcast, episode 204: What does responsible AI
+                    really mean?
+                </caption>
+
+                <interactive xml:id="int-intro-responsible-ai-podcast" iframe="https://www.idems.international/podcast-player/8311/204-what-does-responsible-ai-really-mean.mp3" width="100%" aspect="8:1"/>
             </figure>
         </introduction>
 
@@ -382,9 +390,9 @@
 
             <p>
                 Part of the difficulty is where the technology came from.
-                Kate points out that the large language models behind most AI
-                tools today come from a small number of big private companies,
-                with very specific goals of their own.
+                In the podcast, Kate points out that the large language models
+                (LLMs) behind most AI tools today come from a small number of
+                big private companies, with very specific goals of their own.
                 She says that some of how they were built is arguably unethical,
                 or even criminal, with copyright law as one example.
                 So anyone using these tools inherits questions they didn't
@@ -395,31 +403,32 @@
                 The other part is that the technology is young.
                 David puts it this way: expecting today's AI to be fully
                 responsible is like trying to get a toddler to be responsible.
-                It can't yet, so the responsibility has to sit with the adults
+                It can't, so the responsibility has to sit with the adults
                 around it.
                 That doesn't mean we should avoid it.
-                Whether AI ends up helping society depends on the choices
-                people make about how it's built, tested and used.
+                Whether AI ends up helping society depends on the choices people
+                make about how it's built, tested and used.
             </p>
 
-            <definition xml:id="def-intro-responsible-ai-working">
+            <insight xml:id="def-intro-responsible-ai-working">
                 <title>Responsible AI (a working description)</title>
+
                 <statement>
                     <p>
-                        <term>Responsible AI</term> means developing and using AI
-                        in a way that serves the people it affects, keeps
+                        <term>Responsible AI</term> means developing and using
+                        AI in a way that serves the people it affects, keeps
                         humans accountable for what it does, and takes seriously
                         its costs to people, communities and the environment.
                     </p>
                 </statement>
-            </definition>
+            </insight>
 
             <p>
                 That's a description, not a finished definition.
                 Responsible AI isn't a settled category.
                 It's still being worked out, and that includes communities who
-                will need to help set the standards and decide how their data
-                is used.
+                will need to help set the standards and decide how their data is
+                used.
                 Each chapter of this book fills in a bit more.
             </p>
         </subsection>
@@ -429,16 +438,14 @@
 
             <p>
                 This isn't the first time people have got excited about AI.
-                David's account is that there have been three or four boom
-                periods before, and each time public attention dropped away
-                when the technology did less than people hoped.
-                One he mentions is when AI won at chess.
+                There have been three or four boom periods before, and each time
+                public attention dropped away when the technology did less than
+                people hoped; for example, when AI won at chess.
             </p>
 
             <p>
                 Each boom starts with a real advance, and this one does too.
-                This time it's generative AI, and large language models in
-                particular.
+                This time it's generative AI, and LLMs in particular.
                 They can write text that's so close to human writing it can be
                 hard to tell the difference.
                 That's useful, and it's already changing how people write and
@@ -446,30 +453,31 @@
             </p>
 
             <p>
-                Once a boom gets going, though, David says that much of what
-                follows is noise around one major breakthrough: money,
-                announcements and competition.
-                Kate points out that AI companies have a reason to let
-                grandiose claims, even scary ones, go unchallenged, because they
-                make the technology sound more advanced.
+                Once a boom gets going, though, much of what follows can be
+                noise around one major breakthrough: money, announcements, and
+                competition.
+                AI companies have a reason to let grandiose claims, even scary
+                ones, go unchallenged, because they make the technology sound
+                more advanced.
                 We should take real risks seriously without believing every
                 claim.
             </p>
 
             <insight>
                 <p>
-                    A good question to ask of any AI claim is: <em>what is the
+                    A good question to ask of any AI claim is:
+                    <em>what is the
                     specific advance underneath this, and what will still be
                     useful once the excitement has gone?</em>
                 </p>
             </insight>
 
             <p>
-                In earlier booms, what survived was substantial and mostly
-                good, but you didn't notice it, because it had become part of ordinary
+                In earlier booms, what survived was substantial and mostly good,
+                but you didn't notice it, because it had become part of ordinary
                 systems.
                 The hope is that the same happens here, and that the lasting
-                value is in specific, well-understood uses and not in one
+                value is in specific, well-understood uses, and not in one
                 general machine that does everything.
             </p>
         </subsection>
@@ -479,48 +487,45 @@
 
             <p>
                 It's easy to think of AI as the chat window on your phone.
-                Behind it there's a lot more: people, energy, water, land and
+                Behind it, there's a lot more: people, energy, water, land, and
                 data.
             </p>
 
             <ul>
                 <li>
                     <p>
-                        <alert>Computing power.</alert>
-                        Building the next, slightly better model needs a huge
-                        amount of computing.
-                        David says that a single data centre can use as much power as
-                        a small town, and he's worried that demand from data centres is
+                        <alert>Computing power.</alert> Building the next,
+                        slightly better model needs a huge amount of computing.
+                        A single data centre can use as much power as a small
+                        town, and one fear is that demand from data centres is
                         pushing against the shift to clean energy.
-                        He also says that a large AI data centre is being built in
-                        Zambia.
-                        It's fair to ask what's being taken. Who benefits, and who pays?
+                        In the podcast, David mentioned that a large AI data
+                        centre is being built in Zambia.
+                        It's fair to ask what's being taken.
+                        Who benefits, and who pays?
                     </p>
                 </li>
 
                 <li>
                     <p>
-                        <alert>People and data.</alert>
-                        Models learn from data that people created, and building
-                        them depends on human work that mostly happens out of
-                        sight.
-                        Chapter 2 returns to this, using the story of
-                        Kenyan workers who labelled harmful content to make
-                        chatbots safer.
+                        <alert>People and data.</alert> Models learn from data
+                        that people created, and building them depends on human
+                        work that mostly happens out of sight.
+                        Chapter 2 returns to this, using the story of Kenyan
+                        workers who labelled harmful content to make chatbots
+                        safer.
                     </p>
                 </li>
             </ul>
 
             <p>
-                Kate points out that governments often feel pressure to rush,
-                because they're told that regulation will hold back progress
-                and leave them behind.
+                Governments may feel pressure to rush, because they're told that
+                regulation will hold back progress and leave them behind.
                 One of the aims of this book is to show that there are
                 alternatives.
-                If a huge amount of money and resource is going into one
-                narrow part of society, it's reasonable to ask for more of it
-                to go into checking the environmental and social
-                consequences.
+                If a huge amount of money and resource is going into one narrow
+                part of society, it's reasonable to ask for more of it to go
+                into checking the environmental and social consequences.
             </p>
         </subsection>
 
@@ -529,13 +534,14 @@
 
             <definition xml:id="def-intro-responsible-ai-hitl">
                 <title>Human in the loop</title>
+
                 <statement>
                     <p>
                         An AI system has a <term>human in the loop</term> when
-                        people are deliberately involved in how it is
-                        developed, tested and used, so that its outputs are
-                        checked, corrected or approved by a person rather than
-                        acted on automatically.
+                        people are deliberately involved in how it is developed,
+                        tested and used, so that its outputs are checked,
+                        corrected or approved by a person rather than acted on
+                        automatically.
                     </p>
                 </statement>
             </definition>
@@ -543,22 +549,27 @@
             <p>
                 Lots of principles get suggested for responsible AI, such as
                 transparency.
-                David says that <q>humans in the loop</q> is the term he keeps
-                coming back to, from his work on regulation in Europe.
-                Our reading is that, even if you can't see inside a model, and have to
-                treat it as a
-                black box, having people in the right places means you can
-                still see what goes in and what comes out, and you can be open
-                about what the system is doing.
+                Our reading is that, even if you can't see inside a model, and
+                have to treat it as a black box, having people in the right
+                places means you can still see what goes in and what comes out,
+                and you can be open about what the system is doing.
             </p>
 
             <p>
                 It matters most where the stakes are high.
-                David mentions AI systems that have reportedly encouraged
-                suicide, and there's a risk of systems being used to take
-                advantage of people who are vulnerable.
+                There are AI systems that have reportedly encouraged suicide,
+                (<xref ref="biblio-fortune-raine-2025" text="custom">Arshad, 2025</xref>;
+                <xref ref="biblio-nbc-chicago-2025" text="custom">Hogan and Fantis, 2025</xref>),
+                and there's a risk of systems being used to take advantage of
+                people who are vulnerable
+                (<xref ref="biblio-ftc-companions-2025" text="custom">Federal Trade Commission, 2025</xref>).
                 Safeguards need to be designed in, and some people are arguing
                 that they should be written into regulation.
+                Kenya's draft 2026 AI policy points that way: it says AI systems
+                shouldn't manipulate or deceive people, or exploit their
+                psychological vulnerabilities
+                (<xref ref="biblio-kenya-policy-2026" text="custom">State Department for ICT and the Digital Economy, 2026</xref>,
+                page 26).
             </p>
 
             <p>
@@ -573,34 +584,34 @@
             <title>Doing more with less</title>
 
             <p>
-                Large language models do better the more computing power
-                they're given, which is why the race for bigger infrastructure
-                carries on.
+                Generally, the more computing power you give a LLM, the better
+                it performs.
+                Hence, the race for bigger infrastructure carries on.
                 But most people don't need a model that can do everything.
             </p>
 
             <p>
                 Take the idea of putting the equivalent of a good agricultural
-                extension agent in a farmer's pocket: an AI assistant that
-                talks to farmers in their own language and gives sound advice.
-                David's example is Digital Green, which is trying to have AI
-                agents talk with farmers in their own language and give the
-                equivalent of good extension advice
-                (<xref ref="biblio-podcast-204" text="custom">Stern and Fleming, 2025</xref>).
+                extension agent in a farmer's pocket: an AI assistant that talks
+                to farmers in their own language and gives sound advice.
+                One example is Digital Green, who are trying to have AI agents
+                talk with farmers in their own language and give the equivalent
+                of good extension advice (
+                <xref ref="biblio-podcast-204" text="custom">Stern and Fleming, 2025</xref>).
                 According to an OpenAI case study, Digital Green's tool,
-                Farmer.Chat, supports extension programmes in countries including
-                India and Kenya.
+                Farmer.Chat, supports extension programmes in countries
+                including India and Kenya.
                 Digital Green first deployed it as an assistant to extension
                 agents, rather than directly to farmers, so that there would be
                 another stage of human review.
                 As of 1 January 2024, over 4,500 extension agents were using it
-                across Kenya and India
-                (<xref ref="biblio-openai-digitalgreen" text="custom">OpenAI, n.d.</xref>).
+                across Kenya and India (
+                <xref ref="biblio-openai-digitalgreen" text="custom">OpenAI, n.d.</xref>).
                 Right now, building something like this means starting from a
-                large language model.
+                LLM.
                 But the task is narrow, and once the system has been built and
-                tested, the farmer gets nothing extra from all that power
-                behind it.
+                tested, the farmer gets nothing extra from all that power behind
+                it.
                 So you can ask how much less you'd need to do the same job.
             </p>
 
@@ -610,16 +621,13 @@
                 use far less computing power and energy.
                 The narrower the problem, the less computing you need, and the
                 relationship is far from linear.
-                David's estimate is that the research needed to make small
-                models mature is still going and will take at least five
-                years, but choices made now can aim at it.
-                That's his expectation, not a settled fact.
+                The research needed to make small models mature is still going,
+                but choices made now can aim at it.
             </p>
 
             <p>
-                For Kenya this matters.
-                Cheaper models are easier to run locally, in local languages,
-                on modest hardware, for communities who can't pay for a global
+                Cheaper models are easier to run locally, in local languages, on
+                modest hardware, for communities who can't pay for a global
                 cloud.
                 They also make it more realistic for local organisations to
                 control the technology instead of renting it.
@@ -630,21 +638,20 @@
             <title>Who is AI for?</title>
 
             <p>
-                Kate says that in wealthy places, a lot of AI is used for
-                surveillance and productivity, and as an excuse to lay people
-                off.
+                In wealthy places, a lot of AI is used for surveillance and
+                productivity, and as an excuse to lay people off.
                 In low-resource settings it can look different, because the
                 scarce thing is often skilled people.
             </p>
 
             <p>
-                David says that for a long time, building technology has been
-                gate-kept by people like him, with deep technical skills, who could do
-                things others thought of as magic, and who tended to build systems
-                that worked for people like themselves.
-                AI could lower that barrier, so that someone who isn't a
-                programmer can build or adapt something that works in their
-                own local context.
+                For a long time, building technology has been gate-kept by
+                people, with deep technical skills, who could do things others
+                thought of as magic, and who tended to build systems that worked
+                for people like themselves.
+                But, AI could lower that barrier, so that someone who isn't a
+                programmer can build or adapt something that works in their own
+                local context.
                 That isn't only good news for non-specialists, though.
                 The same tools can do some of what specialists do, and nobody's
                 skills are guaranteed to be safe.
@@ -662,9 +669,9 @@
             <p>
                 We'll use the word <term>sociotechnical</term> for this way of
                 thinking.
-                A system includes the software and also the people, communities, rules
-                and incentives around it, so designing AI well means designing all of
-                that together.
+                A system includes the software and also the people, communities,
+                rules and incentives around it, so designing AI responsibly
+                means designing all of that together.
             </p>
         </subsection>
 
@@ -672,8 +679,7 @@
             <title>Working with uncertainty</title>
 
             <p>
-                Nobody knows exactly how all this will turn out, including the
-                people who know the most about it.
+                Nobody knows exactly how all this will turn out.
                 That can sound like a reason to avoid the subject.
                 A better response is to get used to making decisions when we're
                 unsure, without gambling.
@@ -687,14 +693,12 @@
                 That points to small, constrained, real-world uses, with
                 communities involved, learning from each one and linking them
                 together as understanding grows.
-                Progress comes in small steps, not in one leap to a utopia,
-                because, as David says, one person's utopia is another person's
-                dystopia.
+                Progress comes in small steps.
             </p>
 
             <p>
-                We try to be hopeful but realistic all through the book, and that's
-                why we started with Kenya's own examples.
+                We try to be hopeful but realistic all through the book, and
+                that's why we generally use Kenya's own examples.
             </p>
         </subsection>
 
@@ -708,20 +712,23 @@
                         and platforms people already use.
                     </p>
                 </li>
+
                 <li>
                     <p>
                         The same systems that help can also expose people to
                         harm, as the digital lending case study shows.
                     </p>
                 </li>
+
                 <li>
                     <p>
                         <q>Responsible AI</q> isn't a settled category.
                         It's still being worked out, and it involves people,
-                        data, accountability and environmental cost, as well as
+                        data, accountability, and environmental cost, as well as
                         algorithms.
                     </p>
                 </li>
+
                 <li>
                     <p>
                         Hype comes in cycles.
@@ -729,12 +736,14 @@
                         still be useful after the noise.
                     </p>
                 </li>
+
                 <li>
                     <p>
                         Keeping humans in the loop is a practical starting point
                         for responsibility.
                     </p>
                 </li>
+
                 <li>
                     <p>
                         Narrow, specific uses, supported by smaller models,
@@ -744,7 +753,6 @@
             </ul>
         </subsection>
     </section>
-
     <!-- ============================================================= -->
     <!-- 4. Illustrative example using software                         -->
     <!-- ============================================================= -->
@@ -761,137 +769,21 @@
             </p>
         </introduction>
 
-        <subsection xml:id="subsec-intro-responsible-ai-activity-setup">
-            <title>The task</title>
-
-            <p>
-                Imagine you're a smallholder potato farmer, and you've noticed
-                dark patches on the leaves of your plants.
-                You're going to ask an AI assistant for help.
-            </p>
-
-            <ol>
-                <li>
-                    <p>
-                        Ask in English.
-                        Describe the leaves, and ask what could be wrong and
-                        what you should do.
-                    </p>
-                </li>
-                <li>
-                    <p>
-                        Ask the same question in Kiswahili, or another language
-                        you speak.
-                    </p>
-                </li>
-                <li>
-                    <p>
-                        Ask something that depends on where you are, like the
-                        best time to plant potatoes in your county.
-                    </p>
-                </li>
-                <li>
-                    <p>
-                        Ask a follow-up question that you already know the
-                        answer to, and see whether the assistant gets it right.
-                    </p>
-                </li>
-            </ol>
-        </subsection>
-
-        <subsection xml:id="subsec-intro-responsible-ai-activity-record">
-            <title>What to notice</title>
-
-            <p>
-                Use <xref ref="tbl-intro-responsible-ai-notice"/> to guide what
-                you write down.
-                Put it in your own words, and keep the exact replies so you can
-                compare them with someone else's.
-            </p>
-
-            <table xml:id="tbl-intro-responsible-ai-notice">
-                <title>Observations to record</title>
-                <tabular halign="left">
-                    <row header="yes">
-                        <cell>Question</cell>
-                        <cell>What to look for</cell>
-                    </row>
-
-                    <row>
-                        <cell>Was the advice right for Kenya?</cell>
-                        <cell>Does it mention crops, seasons, products or
-                        conditions that apply here, or is it generic?</cell>
-                    </row>
-
-                    <row>
-                        <cell>Did the language change the answer?</cell>
-                        <cell>Is the Kiswahili reply as detailed, accurate and
-                        natural as the English one?</cell>
-                    </row>
-
-                    <row>
-                        <cell>Did it say what it didn't know?</cell>
-                        <cell>Does it admit it's unsure, or ask where you are?
-                        Or does it sound confident whatever you ask?</cell>
-                    </row>
-
-                    <row>
-                        <cell>Could you check it?</cell>
-                        <cell>Does it say where the advice comes from?
-                        Who could you ask to confirm it?</cell>
-                    </row>
-
-                    <row>
-                        <cell>What if it's wrong?</cell>
-                        <cell>If you acted on it, who would pay for the
-                        mistake, and how much would it cost?</cell>
-                    </row>
-
-                    <row>
-                        <cell>Where's the human?</cell>
-                        <cell>At what point could an extension officer, an
-                        agronomist or a neighbour step in?</cell>
-                    </row>
-                </tabular>
-            </table>
-        </subsection>
-
-        <subsection xml:id="subsec-intro-responsible-ai-activity-reflect">
-            <title>Reflecting</title>
-
-            <p>
-                Now link your notes back to the chapter.
-                Which of your observations are about how good the technology
-                is, and which are about how it's used and checked?
-                A small model, trained for this one task and tested with
-                farmers, might improve some of what you saw.
-                Which parts, and which parts wouldn't it help with?
-                And where would you want a human in the loop before this tool
-                was offered to a thousand farmers?
-            </p>
-
-            <note>
-                <p>
-                    Please don't put anyone's personal or financial details
-                    into an AI assistant for this activity.
-                    Free tools may keep what you type.
-                </p>
-            </note>
-        </subsection>
-
         <subsection xml:id="subsec-intro-responsible-ai-activity-data">
-            <title>A second task: ask it to analyse some data</title>
+            <title>Ask it to analyse some data</title>
 
             <p>
-                Now try the same assistant on some data.
+                Go incognito on your browser and open a generative AI tool, like
+                ChatGPT, Gemini, or Claude.
                 Use any data set you like, as long as it has nothing personal in
                 it.
-                A spreadsheet of rainfall, prices or exam marks from a public
-                source will do.
+                Note that the data you use may be shared with the AI provider,
+                so don't use anything you wouldn't want to be public (feel free
+                to use any of our data available at
+                <url href="https://github.com/PreTeXtBooks/statsdata/tree/main/data-raw">https://github.com/PreTeXtBooks/statsdata/tree/main/data-raw</url>)
                 Give the assistant the data, or a small part of it, and ask:
-                <q>Please analyse this data.</q>
-                Don't add anything else, and keep the whole conversation.
-                You'll need it again in Chapter 9.
+                <q>Please analyse this data.</q>, or give it a more specific
+                reseach question that you may have about your data.
             </p>
 
             <p>
@@ -903,6 +795,7 @@
 
             <table xml:id="tbl-intro-responsible-ai-data">
                 <title>Observations to record for the data task</title>
+
                 <tabular halign="left">
                     <row header="yes">
                         <cell>Question</cell>
@@ -911,33 +804,42 @@
 
                     <row>
                         <cell>Did it ask you anything first?</cell>
-                        <cell>Did it ask what the data is, or what you want to
-                        find out? Or did it start straight away?</cell>
+                        <cell>
+                            Did it ask what the data is, or what you want to
+                            find out?
+                            Or did it start straight away?
+                        </cell>
                     </row>
 
                     <row>
                         <cell>Who decided what to do with odd entries?</cell>
-                        <cell>Look for missing values, repeats and entries that
-                        look wrong. Did it tell you what it changed or left out?
-                        Did it ask you?</cell>
+                        <cell>
+                            Look for missing values, repeats, and entries that
+                            look wrong.
+                            Did it tell you what it changed or left out?
+                            Did it ask you?
+                        </cell>
                     </row>
 
                     <row>
                         <cell>What did it assume?</cell>
-                        <cell>Did it say what it assumed? Pick one assumption.
-                        Was it right for your data?</cell>
-                    </row>
-
-                    <row>
-                        <cell>Can you check a number?</cell>
-                        <cell>Work one number out yourself, like an average or a
-                        count. Does it match?</cell>
+                        <cell>
+                            Did it say what it assumed?
+                            Or, worse, did it make assumptions and not tell your
+                            what it assumed?
+                            (for example, assuming a variable is numeric,
+                            assuming a typo is not a typo but instead a
+                            different value, assuming a missing value is zero,
+                            etc.) Was it right for your data?
+                        </cell>
                     </row>
 
                     <row>
                         <cell>Who was in control?</cell>
-                        <cell>Was it telling you what it had done, or asking you
-                        what to do next? What was its last question about?</cell>
+                        <cell>
+                            Was it telling you what it had done, or asking you
+                            what to do next?
+                        </cell>
                     </row>
                 </tabular>
             </table>
@@ -947,135 +849,195 @@
                 Some ask questions and some don't, and the same assistant can
                 behave differently on another day.
                 So write down what happened, and not what you expected.
+                We come back to this exercise later in the book.
             </p>
+
+            <insight>
+                <p>
+                    The point of this exercise isn't to see if the assistant is
+                    right or wrong, but to notice how it behaves, and whether it
+                    asks you questions, or makes assumptions, or leaves you in
+                    control.
+                    Responsible AI is about your being in control and making the
+                    decisions, and not the robots.
+                </p>
+
+                <p>
+                    Here are some things we've seen assistants do with real
+                    data:
+                </p>
+
+                <p>
+                    <em>It makes assumptions and doesn't say so.</em>
+                    <ul>
+                        <li>
+                            <p>
+                                Two rows had the same phone number, so it
+                                decided they were the same farmer, and treated
+                                them as duplicates.
+                                But, they weren't the same farmer <ndash/> one
+                                farmer had no phone, and used a neighbour's
+                                number.
+                            </p>
+                        </li>
+
+                        <li>
+                            <p>
+                                A weight column was mostly in kilograms, but a
+                                few values were written as <q>3 bags</q> or
+                                <q>3 sacks</q>.
+                                The AI picked a conversion for them and carried
+                                on, and never told us it had done it.
+                            </p>
+                        </li>
+
+                        <li>
+                            <p>
+                                It treated village names that were spelled
+                                slightly differently as the same place.
+                                In Burkina Faso, Zorgho is the provincial
+                                capital of Ganzourgou, a town of more than
+                                35,000 people.
+                                Zorgo is a village of about a thousand in the
+                                same province.
+                                There's even a third Zorgho, in a different
+                                province.
+                                To make it harder, some maps spell the town
+                                <q>Zorgo</q>, so sometimes the two spellings do
+                                mean the same place.
+                                The same goes for Gouindougouba and
+                                Gouindougouni.
+                                Only someone who knows the area and their data
+                                can say which is which, not the AI.
+                            </p>
+                        </li>
+
+                        <li>
+                            <p>
+                                It told us what every column <em>meant</em>,
+                                instead of asking us.
+                                Sometimes it contradicted itself a few sentences
+                                later.
+                            </p>
+                        </li>
+                    </ul>
+                </p>
+
+                <p>
+                    <em>It skips the cleaning.</em>
+                    <ul>
+                        <li>
+                            <p>
+                                It jumped straight to modelling, without
+                                checking the data first.
+                                Often there was no cleaning at all.
+                            </p>
+                        </li>
+                    </ul>
+                </p>
+
+                <p>
+                    <em>It gives you far more than you asked for.</em>
+                    <ul>
+                        <li>
+                            <p>
+                                It offered complex models, like random forests,
+                                when a simple linear model would have done the
+                                job.
+                            </p>
+                        </li>
+
+                        <li>
+                            <p>
+                                We've had 20 pages of output with no data
+                                cleaning in it, and another output with 25
+                                charts at once.
+                                You can't check what you can't read.
+                            </p>
+                        </li>
+                    </ul>
+                </p>
+
+                <p>
+                    <em>Why it matters.</em> In all of these cases, the AI made
+                    decisions about your data without asking you.
+                    The output looks tidy and confident, so you carry on and
+                    build on it.
+                    A farmer removed as a <q>duplicate</q> disappears from your
+                    counts and hence your analysis!
+                    A guessed conversion for <q>3 bags</q> shifts your averages,
+                    and it's unclear why.
+                    Two villages merged into one hide the difference between
+                    them.
+                    Pages of output with no cleaning make the results look
+                    precise when they rest on shaky data.
+                    You're the one who presents the results, and you can't
+                    explain a decision you never saw.
+                </p>
+
+                <p>
+                    Each of these is a decision about <em>your</em> data, made
+                    without you.
+                    A responsible assistant stops and asks,
+                    <q>Are these two farmers the same
+        person?</q> or
+                    <q>What does <q>3 bags</q> mean here?</q>
+                </p>
+            </insight>
         </subsection>
     </section>
-
     <!-- ============================================================= -->
     <!-- 5. Exercises                                                   -->
     <!-- ============================================================= -->
     <exercises xml:id="exercises-intro-responsible-ai">
         <title>Exercises</title>
 
-        <exercise xml:id="ex-intro-responsible-ai-assignment">
-            <title>Assignment: what does responsible AI mean to me?</title>
-            <statement>
-                <p>
-                    Write a short personal reflection of 200 to 300 words, responding to
-                    these questions.
-                    <ol>
-                        <li>
-                            Based on this chapter and the examples in it, how would you define responsible AI?
-                        </li>
-                        <li>
-                            Why do you think responsibility matters when it comes to AI systems?
-                        </li>
-                        <li>
-                            What is one area in your life or community where responsible AI could have a positive impact?
-                        </li>
-                    </ol>
-                </p>
-            </statement>
-        </exercise>
-
-        <exercise xml:id="ex-intro-responsible-ai-discussion">
-            <title>Where is AI in your life?</title>
-            <statement>
-                <p>
-                    AI is already part of daily life in many places.
-                    The Kenyan examples in this chapter, and the course readings from 2022
-                    and 2025, show some of the ways it's used in Kenya.
-                    Choose at least two of these questions and answer them from your own
-                    experience, and your community's.
-                    <ol>
-                        <li>
-                            Where do you think AI might already be at work in your life or community?
-                        </li>
-                        <li>
-                            What apps, services or technologies do you use that might involve AI?
-                        </li>
-                        <li>
-                            Have you ever had a recommendation that was surprisingly helpful, or completely wrong?
-                        </li>
-                        <li>
-                            How has AI made something easier or better for you, or for someone you know?
-                        </li>
-                        <li>
-                            Can you think of any risks or challenges with AI tools, such as misinformation, unfairness or exclusion?
-                        </li>
-                        <li>
-                            What do you think we mean by <q>responsible AI</q>, and why might it matter?
-                        </li>
-                    </ol>
-                </p>
-                <p>
-                    If you're doing this with others, reply to at least one other
-                    person's answer.
-                    Do you share their view?
-                    Did they raise something that you hadn't considered?
-                </p>
-            </statement>
-        </exercise>
-
-        <exercise xml:id="ex-intro-responsible-ai-1">
-            <statement>
-                <p>
-                    Pick an AI application that's used in Kenya, either from
-                    this chapter or one you know about.
-                    Write a short profile of it, answering these questions.
-                    <ol>
-                        <li>Who built it, and who pays for it?</li>
-                        <li>Who uses it, and who else is affected by it?</li>
-                        <li>What data does it use, and where does the data come from?</li>
-                        <li>What decision or advice does it give?</li>
-                        <li>What happens if it's wrong, and who pays for that?</li>
-                        <li>Where is the human in the loop?</li>
-                    </ol>
-                </p>
-            </statement>
-        </exercise>
-
         <exercise xml:id="ex-intro-responsible-ai-case-prompts">
             <title>Case: PROMPTS and the nurses</title>
+
             <statement>
                 <p>
                     PROMPTS is run by Jacaranda Health, a Kenyan non-profit.
                     It began as appointment reminders sent by SMS.
                     Then mothers started texting back, and it grew into a
-                    service that uses AI to understand their questions and
-                    flag the ones that might be urgent.
-                    About 7% of messages get flagged, and those go straight to
-                    a nurse.
-                    There's a team of 18 nurses who monitor and answer
-                    messages around the clock
-                    (<xref ref="biblio-npr-2026" text="custom">NPR, 2026</xref>).
+                    service that uses AI to understand their questions and flag
+                    the ones that might be urgent.
+                    About 7% of messages get flagged, and those go straight to a
+                    nurse.
+                    There's a team of 18 nurses who monitor and answer messages
+                    around the clock (
+                    <xref ref="biblio-npr-2026" text="custom">NPR, 2026</xref>).
                     Think about these questions.
                     <ol>
                         <li>
                             Who is the human in the loop here, and what do they
                             actually do?
                         </li>
+
                         <li>
                             The AI sorts messages into urgent and not urgent.
                             Which is the worse mistake: calling an urgent
                             message not urgent, or the other way round?
                             How should that affect how the system is set up?
                         </li>
+
                         <li>
                             Say the nurses get overwhelmed.
                             What pressure might there be to let the AI handle
-                            more messages on its own, and what would you want
-                            in place to resist it?
+                            more messages on its own, and what would you want in
+                            place to resist it?
                         </li>
+
                         <li>
                             The messages are about pregnancy and health.
                             Who should be able to see them, and how long should
                             they be kept?
                         </li>
+
                         <li>
-                            How would you test whether it works just as well
-                            for messages written in different languages,
-                            spellings or styles?
+                            How would you test whether it works just as well for
+                            messages written in different languages, spellings
+                            or styles?
                         </li>
                     </ol>
                 </p>
@@ -1084,14 +1046,15 @@
 
         <exercise xml:id="ex-intro-responsible-ai-case-chatcare">
             <title>Case: Chat Care</title>
+
             <statement>
                 <p>
                     Chat Care is a free AI chatbot from the Kenya Red Cross and
                     Pathways Technologies.
                     It offers mental health support at any time of day, in
                     English and Swahili, and says that all conversations are
-                    kept confidential
-                    (<xref ref="biblio-redcross" text="custom">Kenya Red Cross, n.d.</xref>).
+                    kept confidential (
+                    <xref ref="biblio-redcross" text="custom">Kenya Red Cross, n.d.</xref>).
                     Think about these questions.
                     <ol>
                         <li>
@@ -1099,18 +1062,21 @@
                             What would you want to know before you believed
                             that, and who would you ask?
                         </li>
+
                         <li>
                             Say a user tells the chatbot they're thinking of
                             harming themselves.
                             What should happen next, and who should be
                             responsible for making sure it does?
                         </li>
+
                         <li>
                             If a chatbot reaches people who'd otherwise get no
                             help at all, should it be held to a lower standard
                             than a human counsellor, a higher one, or the same?
                             Make the case for your answer.
                         </li>
+
                         <li>
                             Where could you put a human in the loop, and what
                             would it cost?
@@ -1122,36 +1088,41 @@
 
         <exercise xml:id="ex-intro-responsible-ai-case-farmerai">
             <title>Case: FarmerAI</title>
+
             <statement>
                 <p>
-                    Safaricom and Opportunity International launched FarmerAI
-                    in February 2025.
+                    Safaricom and Opportunity International launched FarmerAI in
+                    February 2025.
                     The pilot was planned to run until August 2025, and aimed to
                     support up to 1,000 potato farmers by SMS and WhatsApp, with
                     advice on weather, fertiliser, pest management and market
                     prices.
-                    (<xref ref="biblio-safaricom-farmerai" text="custom">Safaricom, 2025</xref>).
-                    We couldn't find any published results from the pilot.
+                    (
+                    <xref ref="biblio-safaricom-farmerai" text="custom">Safaricom, 2025</xref>).
                     Think about these questions.
                     <ol>
                         <li>
                             What would you need to see published before you
                             believed the pilot had worked?
                         </li>
+
                         <li>
                             A farmer follows the advice and the crop fails.
                             Who pays for that, and is anyone accountable?
                         </li>
+
                         <li>
                             Who checks what the chatbot tells farmers?
                             If it gave bad advice, how quickly could that be
                             corrected for everyone who got it?
                         </li>
+
                         <li>
                             The service learns where farmers are and what they
                             grow.
                             Who benefits from that data, apart from the farmer?
                         </li>
+
                         <li>
                             What should happen to farmers who've come to rely on
                             it if the pilot ends?
@@ -1177,24 +1148,11 @@
             <statement>
                 <p>
                     Tala says that heavy app and data use may suggest financial
-                    capacity, and that filling in the application thoroughly suggests that
-                    you're serious about the loan.
+                    capacity, and that filling in the application thoroughly
+                    suggests that you're serious about the loan.
                     Think of two groups of people who might be treated unfairly
                     because of this, even though they'd repay just fine.
                     What would you change?
-                </p>
-            </statement>
-        </exercise>
-
-        <exercise xml:id="ex-intro-responsible-ai-3">
-            <statement>
-                <p>
-                    Find a news story or an advert that makes a big claim about
-                    AI.
-                    What's the specific advance, if any, that the claim depends
-                    on?
-                    What evidence does it give, and who gains if people believe
-                    it?
                 </p>
             </statement>
         </exercise>
@@ -1217,23 +1175,104 @@
                     In your own words, why does a narrower task usually need
                     less computing power?
                     Give an example from your own work or studies of a task
-                    where a small model might be enough, and one where it
-                    might not.
+                    where a small model might be enough, and one where it might
+                    not.
                 </p>
             </statement>
         </exercise>
 
-        <exercise xml:id="ex-intro-responsible-ai-6">
+        <exercise xml:id="ex-intro-responsible-ai-assignment">
+            <title>What does responsible AI mean to me?</title>
+
             <statement>
                 <p>
-                    David compared today's AI to a toddler.
-                    What does that help you understand, and where does the
-                    comparison stop working?
+                    Reflect on the following:
+                    <ol>
+                        <li>
+                            Based on this chapter and the examples in it, how
+                            would you define responsible AI?
+                        </li>
+
+                        <li>
+                            Why do you think responsibility matters when it
+                            comes to AI systems?
+                        </li>
+
+                        <li>
+                            What is one area in your life or community where
+                            responsible AI could have a positive impact?
+                        </li>
+                    </ol>
+                </p>
+            </statement>
+        </exercise>
+
+        <exercise xml:id="ex-intro-responsible-ai-discussion">
+            <title>Where is AI in your life?</title>
+
+            <statement>
+                <p>
+                    AI is already part of daily life in many places.
+                    The examples in this chapter show some of the ways it's used
+                    in Kenya.
+                    Answer these questions from your own experience, and your
+                    community's.
+                    <ol>
+                        <li>
+                            Where do you think AI might already be at work in
+                            your life or community?
+                        </li>
+
+                        <li>
+                            What apps, services or technologies do you use that
+                            might involve AI?
+                        </li>
+
+                        <li>
+                            Have you ever had a recommendation that was
+                            surprisingly helpful, or completely wrong?
+                        </li>
+
+                        <li>
+                            How has AI made something easier or better for you,
+                            or for someone you know?
+                        </li>
+
+                        <li>
+                            Can you think of any risks or challenges with AI
+                            tools, such as misinformation, unfairness or
+                            exclusion?
+                        </li>
+                    </ol>
+                </p>
+            </statement>
+        </exercise>
+
+        <exercise xml:id="ex-intro-responsible-ai-1">
+            <statement>
+                <p>
+                    Pick an AI application that's used in Kenya, either from
+                    this chapter or one you know about.
+                    Write a short profile of it, answering these questions.
+                    <ol>
+                        <li>Who built it, and who pays for it?</li>
+                        <li>Who uses it, and who else is affected by it?</li>
+                        <li>
+                            What data does it use, and where does the data come
+                            from?
+                        </li>
+
+                        <li>What decision or advice does it give?</li>
+                        <li>
+                            What happens if it's wrong, and who pays for that?
+                        </li>
+
+                        <li>Where is the human in the loop?</li>
+                    </ol>
                 </p>
             </statement>
         </exercise>
     </exercises>
-
     <!-- ============================================================= -->
     <!-- Sources                                                        -->
     <!-- ============================================================= -->
@@ -1241,70 +1280,153 @@
         <title>Sources</title>
 
         <biblio type="raw" xml:id="biblio-policy-brief-2022">
-        <q>Artificial Intelligence in Kenya</q> (2022). Policy brief, pages 6
-        and 7 (the page footer reads <q>AI Utilization in Kenya</q>). The
-        author and publisher aren't shown on the pages we have. Course
-        reading for MMI806. Its figures draw on CIPIT's 2021 mapping of AI
-        applications in Africa.
+            <q>Artificial Intelligence in Kenya</q> (2022).
+            Policy brief, pages 6 and 7 (the page footer reads
+            <q>AI Utilization in Kenya</q>).
+            The author and publisher aren't shown on the pages we have.
+            Course reading for MMI806.
+            Its figures draw on CIPIT's 2021 mapping of AI applications in
+            Africa.
         </biblio>
-        
+
         <biblio type="raw" xml:id="biblio-openai-digitalgreen">
-        OpenAI (n.d.). Digital Green. A customer story on Farmer.Chat, written
-            after 1 January 2024.
-        <url href="https://openai.com/index/digital-green"/>.
+            OpenAI (n.d.).
+            Digital Green.
+            A customer story on Farmer.Chat, written after 1 January 2024.
+            <url href="https://openai.com/index/digital-green"/>.
         </biblio>
 
         <biblio type="raw" xml:id="biblio-redcross">
-            Kenya Red Cross Society (n.d.). Chat Care: AI-Powered Mental Health
-            Support.
+            Kenya Red Cross Society (n.d.).
+            Chat Care: AI-Powered Mental Health Support.
             <url href="https://www.redcross.or.ke/chat-care"/>.
         </biblio>
 
         <biblio type="raw" xml:id="biblio-npr-2026">
-            NPR (2026). To prevent deaths in childbirth, Kenyan moms turn to an
-            AI-powered chatbot.
+            NPR (2026).
+            To prevent deaths in childbirth, Kenyan moms turn to an AI-powered
+            chatbot.
             <url href="https://www.npr.org/2026/09/17/nx-s1-5962840/artificial-intelligence-ai-chatbot-pregnancy-maternal-health"/>.
         </biblio>
 
         <biblio type="raw" xml:id="biblio-safaricom-farmerai">
-            Safaricom (2025). Opportunity International and Safaricom launch
-            new AI chatbot for smallholder farmers. Press release, 11 February
-            2025. It's the company's own account.
+            Safaricom (2025).
+            Opportunity International and Safaricom launch new AI chatbot for
+            smallholder farmers.
+            Press release, 11 February 2025.
+            It's the company's own account.
             <url href="https://safaricom.co.ke/media-center-landing/press-releases/opportunity-international-safaricom-launch-new-ai-chatbot-for-smallholder-farmers"/>.
         </biblio>
 
         <biblio type="raw" xml:id="biblio-cipit-2021">
             Centre for Intellectual Property and Information Technology Law
-            (CIPIT), Strathmore University (2021). Privacy and Data Protection
-            Practices of Digital Lending Apps in Kenya.
+            (CIPIT), Strathmore University (2021).
+            Privacy and Data Protection Practices of Digital Lending Apps in
+            Kenya.
             <url href="https://cipit.strathmore.edu/wp-content/uploads/2021/02/FINTEC-Final.pdf"/>.
         </biblio>
 
+        <biblio type="raw" xml:id="biblio-cbk-ai-survey">
+            Central Bank of Kenya (2025).
+            Survey on Artificial Intelligence in the Banking Sector.
+            Survey issued in March 2025, covering 37 commercial banks, 1
+            mortgage finance institution, 14 microfinance banks, 3 credit
+            reference bureaus and 70 digital credit providers.
+            It found that 66 percent of the commercial banks had adopted AI
+            (page 7).
+            <url href="https://www.centralbank.go.ke/uploads/banking_sector_reports/595566510_Survey%20on%20Artificial%20Intelligence%20in%20the%20Banking%20Sector.pdf"/>.
+        </biblio>
+
+        <biblio type="raw" xml:id="biblio-citizen-2025">
+            Naliaka, F.
+            (2025).
+            How AI is changing classrooms in Kenya as teachers, learners adopt
+            chatbots.
+            Citizen Digital, 22 November 2025.
+            A news report built on interviews with a few teachers and students,
+            with no survey figures.
+            <url href="https://citizen.digital/article/how-ai-is-changing-classrooms-in-kenya-as-teachers-learners-adopt-chatbots-n373433"/>.
+        </biblio>
+
+        <biblio type="raw" xml:id="biblio-fortune-raine-2025">
+            Arshad, M.
+            (2025).
+            Lawyers for parents who claim ChatGPT encouraged their son to kill
+            himself say they will prove OpenAI rushed its chatbot to market to
+            pocket billions.
+            Fortune, 27 August 2025.
+            It reports the parents' allegations in their lawsuit against OpenAI,
+            which OpenAI said it was reviewing.
+            Nothing in it is a court finding.
+            <url href="https://fortune.com/2025/08/27/adam-raine-openai-chatgpt-wrongful-death-lawsuit-lawyers/"/>.
+        </biblio>
+
+        <biblio type="raw" xml:id="biblio-nbc-chicago-2025">
+            Hogan, S.
+            and Fantis, P.
+            (2025).
+            <q>He would be here if not for ChatGPT</q>: Grieving parents sue AI
+            companies.
+            NBC Chicago, 13 October 2025 (updated 14 October).
+            It covers the Raine lawsuit against OpenAI and the Garcia lawsuit
+            against Character.AI, both of them allegations that the article
+            doesn't report as decided.
+            <url href="https://www.nbcchicago.com/news/national-international/he-would-be-here-if-not-for-chatgpt-grieving-parents-sue-ai-companies/"/>.
+        </biblio>
+
+        <biblio type="raw" xml:id="biblio-ftc-companions-2025">
+            Federal Trade Commission (2025).
+            FTC launches inquiry into AI chatbots acting as companions.
+            Press release, 11 September 2025.
+            It says that chatbots designed to communicate like a friend may lead
+            some users, especially children and teens, to trust them, and it
+            asks seven companies how they test for harm.
+            It's a study, not an enforcement action.
+            <url href="https://www.ftc.gov/news-events/news/press-releases/2025/09/ftc-launches-inquiry-ai-chatbots-acting-companions"/>.
+        </biblio>
+
+        <biblio type="raw" xml:id="biblio-padilla-sb243">
+            Office of California State Senator Steve Padilla (2025).
+            First-in-the-nation AI chatbot safeguards signed into law.
+            Press release, 13 October 2025.
+            It describes SB 243, which requires operators of companion chatbots
+            to have a protocol for suicidal ideation and self-harm, and which
+            takes effect on 1 January 2026.
+            It's the bill's sponsor describing the law, and we haven't read the
+            enacted text.
+            <url href="https://sd18.senate.ca.gov/news/first-nation-ai-chatbot-safeguards-signed-law"/>.
+        </biblio>
+
         <biblio type="raw" xml:id="biblio-pi-fintech">
-            Privacy International (2021). Perspectives on the harms of
-            unregulated fintech. 9 September 2021.
+            Privacy International (2021).
+            Perspectives on the harms of unregulated fintech.
+            9 September 2021.
             <url href="https://privacyinternational.org/long-read/4619/perspectives-harms-unregulated-fintech"/>.
         </biblio>
 
         <biblio type="raw" xml:id="biblio-tala-faq">
-            Tala. Frequently asked questions.
+            Tala.
+            Frequently asked questions.
             <url href="https://tala.co/faq/"/>.
         </biblio>
 
         <biblio type="raw" xml:id="biblio-tala-privacy">
-            Tala Kenya. Privacy policy.
+            Tala Kenya.
+            Privacy policy.
             <url href="https://tala.co.ke/privacy-policy-ke/"/>.
         </biblio>
 
         <biblio type="raw" xml:id="biblio-tala-2022">
-            Tala Kenya (2022). Tala is now registered with the Data
-            Commissioner as a data controller in Kenya.
+            Tala Kenya (2022).
+            Tala is now registered with the Data Commissioner as a data
+            controller in Kenya.
             <url href="https://tala.co.ke/2022/09/07/tala-is-now-registered-with-the-data-commissioner-as-a-data-controller-in-kenya/"/>.
         </biblio>
 
         <biblio type="raw" xml:id="biblio-tala-licence">
-            Tala Kenya (2023). Tala is proud to be one of the 22 licensed
-            digital credit providers in Kenya.
+            Tala Kenya (2023).
+            Tala is proud to be one of the 22 licensed digital credit providers
+            in Kenya.
             <url href="https://tala.co.ke/2023/02/06/tala-is-proud-to-be-one-of-the-22-licensed-digital-credit-providers-in-kenya/"/>.
         </biblio>
 
@@ -1314,12 +1436,13 @@
             notices totalling to Kenya shillings 9,375,000. Nairobi, 26
             September 2023. Also reported by Kenya News Agency at
             https://www.kenyanews.go.ke/odpc-issues-penalty-notices-totaling-sh-9375000/.
-            </biblio>
+        </biblio>
 
         <biblio type="raw" xml:id="biblio-techcabal-fines">
-            TechCabal (2023). Article on the ODPC's penalties for three digital
-            lenders, including Mulla Pride Ltd (the page shows no headline or
-            author in our copy), 26 September 2023.
+            TechCabal (2023).
+            Article on the ODPC's penalties for three digital lenders, including
+            Mulla Pride Ltd (the page shows no headline or author in our copy),
+            26 September 2023.
             <url href="https://techcabal.com/2023/09/26/digital-lenders-fined-in-kenya/"/>.
         </biblio>
 
@@ -1329,8 +1452,11 @@
         </biblio>
 
         <biblio type="raw" xml:id="biblio-podcast-204">
-            Stern, D. and Fleming, K. (2025). 204 – What does responsible AI
-            really mean? The IDEMS Podcast, 24 October 2025.
+            Stern, D.
+            and Fleming, K.
+            (2025).
+            204 – What does responsible AI really mean?
+            The IDEMS Podcast, 24 October 2025.
             <url href="https://www.idems.international/podcast/204-what-does-responsible-ai-really-mean/"/>.
         </biblio>
     </references>

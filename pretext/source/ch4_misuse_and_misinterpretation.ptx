@@ -25,15 +25,16 @@
             Peris Nduta used to do other people's washing in Dandora, a
             neighbourhood in Nairobi.
             One day she fell and broke her leg.
-            At the public hospital she was told she needed to pay KES 7,800.
+            At the public hospital she was told she needed to pay KES 7,800 (about $49<fn>Dollar
+            amounts are converted at 160 KES = $1.</fn>).
             Her friends raised less than half of it.
             She was sent home, and was brought back a week later for the operation
             (<xref ref="biblio-au-2026" text="custom">Africa Uncensored, 2026</xref>).
         </p>
 
         <p>
-            KES 7,800 is a year of health insurance premiums, at KES 650 a
-            month.
+            KES 7,800 is a year of health insurance premiums, at KES 650 (about
+            $4) a month.
             The monthly figure came from a formula.
             The formula doesn't ask what she earns.
             It looks at her home and her household, and estimates what
@@ -104,7 +105,7 @@
 
             <p>
                 Everyone else is meant to pay 2.75% of their household income,
-                with a minimum of KES 300 a month
+                with a minimum of KES 300 (about $2) a month
                 (<xref ref="biblio-kenyans-2024" text="custom">Mito, 2024</xref>).
                 That's most people.
                 In 2025, about 18.1 million of the 21.6 million people in
@@ -378,7 +379,7 @@
                     Until last year, Peris made a living doing other people's
                     washing.
                     After she broke her leg, she was told she needed to pay KES
-                    7,800.
+                    7,800 (about $49).
                     Friends raised less than half.
                     She was sent home, and brought back a week later for the
                     operation.
@@ -407,7 +408,7 @@
                     Grace works in Embakasi, in Nairobi, and her name has been
                     changed.
                     She says most of the people she helps have been assigned KES
-                    650 a month.
+                    650 (about $4) a month.
                     For people below the poverty line, she says, that can be a
                     tenth of their income or more, and for people the statistics
                     bureau counts as food poor it is nearer a fifth.
@@ -515,8 +516,8 @@
                 will keep improving the tool as more household data comes in.
                 It also gave figures.
                 For households in the informal sector, it says, 92% are
-                assessed at KES 850 a month or less, and 45% at between KES 300
-                and KES 500
+                assessed at KES 850 (about $5) a month or less, and 45% at between
+                KES 300 and KES 500 (about $2 and $3)
                 (<xref ref="biblio-citizen-2026" text="custom">Nyambura, 2026</xref>).
             </p>
 
@@ -547,11 +548,11 @@
 
                     <row>
                         <cell>What households are charged</cell>
-                        <cell>For people below the poverty line, KES 650 a
+                        <cell>For people below the poverty line, KES 650 (about $4) a
                         month can be a tenth of income or more (Grace's
                         account)</cell>
                         <cell>92% of informal households are assessed at KES 850
-                        or less a month</cell>
+                        (about $5) or less a month</cell>
                     </row>
 
                     <row>
@@ -600,7 +601,8 @@
                 with SHA.
                 He told the story of a mother of three, a small-scale farmer,
                 who had a kidney transplant.
-                She paid KES 840 a month, and SHA paid her bill of KES 966,000,
+                She paid KES 840 (about $5) a month, and SHA paid her bill of KES
+                966,000 (about $6,040),
                 not counting dialysis
                 (<xref ref="biblio-africacheck-2026" text="custom">Africa Check, 2026</xref>).
             </p>
@@ -807,10 +809,14 @@
                 The episode starts with the Dutch childcare benefits
                 scandal.
                 In the Netherlands, an algorithm was used to decide whether
-                people might be claiming childcare benefits fraudulently.
+                people might be claiming childcare benefits fraudulently
+                (<xref ref="biblio-amnesty-2021" text="custom">Amnesty International, 2021</xref>).
                 As we say in the episode, the consequences were horrific.
-                Children were taken away and put into care, families had
-                serious money problems, and there were suicides and divorces.
+                Children were taken away and put into care
+                (<xref ref="biblio-dutchnews-2024" text="custom">DutchNews, 2024</xref>),
+                families had serious money problems, and there were suicides
+                and divorces
+                (<xref ref="biblio-amnesty-2021" text="custom">Amnesty International, 2021</xref>).
                 David is clear that he doesn't believe anybody meant any harm.
             </p>
 
@@ -899,8 +905,7 @@
                 They gave two examples.
                 Brisha Borden, who was 18 and Black, and Vernon Prater, who was
                 41 and white, were each arrested for a small theft.
-                Hers was a bike and a scooter worth about $80 (about KES 10,400
-                at the 2026 rate).
+                Hers was a bike and a scooter worth about KES 12,800 ($80).
                 Borden was rated high risk, and Prater low risk.
                 Prater had already been convicted of armed robbery before.
                 Borden had only minor offences as a juvenile.
@@ -1410,11 +1415,11 @@
         </exercise>
 
         <exercise xml:id="ex-misuse-and-misinterpretation-4">
-            <title>Is KES 650 a lot?</title>
+            <title>Is KES 650 ($4) a lot?</title>
             <statement>
                 <p>
                     SHA says that 92% of informal households are assessed at
-                    KES 850 a month or less.
+                    KES 850 ($5) a month or less.
                     Grace, the community health promoter, says that KES 650
                     can be a tenth of income or more for people below the
                     poverty line.
@@ -1602,6 +1607,26 @@
             Muthoni, D. (2026). Judiciary moves to regulate AI in courts over
             AI-generated filings. Nairobi Law Monthly, 28 May 2026.
             <url href="https://nairobilawmonthly.com/judiciary-moves-to-regulate-ai-in-courts-over-ai-generated-filings/"/>.
+        </biblio>
+
+        <biblio type="raw" xml:id="biblio-amnesty-2021">
+            Amnesty International (2021). Xenophobic machines: Discrimination
+            through unregulated use of algorithms in the Dutch childcare
+            benefits scandal. 25 October 2021 (EUR 35/4686/2021). It describes
+            the tax authority's risk classification model, which used
+            nationality as a risk factor, and says families were left with
+            debt, unemployment, evictions, divorces and broken homes (pages 6
+            and 13). We did not find suicides reported in it.
+            <url href="https://www.amnesty.org/en/documents/eur35/4686/2021/en/"/>.
+        </biblio>
+
+        <biblio type="raw" xml:id="biblio-dutchnews-2024">
+            DutchNews.nl (2024). Childcare benefit report slams failings which
+            ruined lives. 26 February 2024. On the parliamentary inquiry
+            report Blind voor mens en recht. It says over 1,600 children of
+            affected parents were removed from their homes, and that marriages
+            broke up. No byline is shown.
+            <url href="https://www.dutchnews.nl/2024/02/childcare-benefit-report-slams-failings-which-ruined-lives"/>.
         </biblio>
 
         <biblio type="raw" xml:id="biblio-podcast-021">
