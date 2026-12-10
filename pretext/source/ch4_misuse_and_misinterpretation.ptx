@@ -25,10 +25,13 @@
             Peris Nduta used to do other people's washing in Dandora, a
             neighbourhood in Nairobi.
             One day she fell and broke her leg.
-            At the public hospital she was told she needed to pay KES 7,800 (about $49<fn>Dollar
+            At the public hospital she was told she needed to pay KES 7,800
+            (about
+            $49<fn>Dollar
             amounts are converted at 160 KES = $1.</fn>).
             Her friends raised less than half of it.
-            She was sent home, and was brought back a week later for the operation
+            She was sent home, and was brought back a week later for the
+            operation
             (<xref ref="biblio-au-2026" text="custom">Africa Uncensored, 2026</xref>).
         </p>
 
@@ -37,22 +40,22 @@
             $4) a month.
             The monthly figure came from a formula.
             The formula doesn't ask what she earns.
-            It looks at her home and her household, and estimates what
-            she can afford.
+            It looks at her home and her household, and estimates what she can
+            afford.
         </p>
 
         <p>
-            This chapter is about what happens when an AI tool, or any
-            algorithm that makes predictions, is used without care, or when
-            its answer is read as something it isn't.
+            This chapter is about what happens when an AI tool, or any algorithm
+            that makes predictions, is used without care, or when its answer is
+            read as something it isn't.
             The tool can work as designed, and still do harm.
             A score is an estimate, and the trouble starts when people treat it
             as a fact.
         </p>
-
         <!-- Draft objectives: revise once the rest of the chapter is written. -->
         <objectives>
             <title>By the end of this chapter you should be able to</title>
+
             <ol>
                 <li>
                     <p>
@@ -60,29 +63,31 @@
                         or misread in a real system.
                     </p>
                 </li>
+
                 <li>
                     <p>
-                        Pick out what led to harm in cases like Kenya's
-                        health insurance means test, COMPAS and the Dutch
-                        childcare benefits scandal.
+                        Pick out what led to harm in cases like Kenya's health
+                        insurance means test, COMPAS and the Dutch childcare
+                        benefits scandal.
                     </p>
                 </li>
+
                 <li>
                     <p>
                         Explain the part played by human judgment,
-                        accountability and the data behind a system.
+                        accountability, and the data behind a system.
                     </p>
                 </li>
+
                 <li>
                     <p>
                         Suggest ways to reduce the risk of misuse in your own
-                        sector, community or context.
+                        sector, community, or context.
                     </p>
                 </li>
             </ol>
         </objectives>
     </introduction>
-
     <!-- ============================================================= -->
     <!-- 1. Case study                                                  -->
     <!-- ============================================================= -->
@@ -90,7 +95,9 @@
         <title>Case Study: A Score for Every Household</title>
 
         <subsection xml:id="subsec-misuse-and-misinterpretation-problem">
-            <title>How do you price insurance for people with no payslip?</title>
+            <title>
+                How do you price insurance for people with no payslip?
+            </title>
 
             <p>
                 In October 2024, Kenya started a new public health insurance
@@ -99,6 +106,75 @@
                 (<xref ref="biblio-capital-2026" text="custom">Wakaya, 2026</xref>).
                 It replaced the old National Hospital Insurance Fund (NHIF)
                 (<xref ref="biblio-lighthouse-2026" text="custom">Lighthouse Reports, 2026</xref>).
+            </p>
+
+            <assemblage xml:id="box-misuse-and-misinterpretation-sha">
+                <title>What is the money for?</title>
+
+                <p>
+                    Think of it as a shared pot.
+                    Nobody knows who'll fall ill this year, so everyone pays a
+                    little, and the pot pays the hospital bills of whoever does.
+                    The aim is that nobody is pushed into poverty, or turned
+                    away, because they can't afford treatment.
+                </p>
+
+                <p>
+                    SHA runs three funds from it
+                    (<xref ref="biblio-africacheck-2026" text="custom">Africa Check, 2026</xref>).
+                </p>
+
+                <ul>
+                    <li>
+                        <p>
+                            <em>SHIF</em> is the fund people pay into.
+                            It covers most hospital care, including staying in
+                            hospital.
+                        </p>
+                    </li>
+
+                    <li>
+                        <p>
+                            <em>The Primary Healthcare Fund</em> pays for basic
+                            care at dispensaries and health centres.
+                            Everyone living in Kenya can use it, whether or not
+                            they've paid.
+                        </p>
+                    </li>
+
+                    <li>
+                        <p>
+                            <em>The Emergency, Chronic and Critical Illness
+                            Fund</em>
+                            pays for emergency treatment.
+                            Stabilising you and getting you to hospital is
+                            covered whether or not you've paid, but only for up
+                            to 24 hours.
+                        </p>
+                    </li>
+                </ul>
+
+                <p>
+                    Everyone has to register, but not everyone pays.
+                    If you have a salary, 2.75% comes out of it automatically.
+                    If you don't, the means test works out what your household
+                    can afford.
+                    A household judged unable to pay can have its contribution
+                    paid by the government or by a sponsor.
+                    One person's contribution can also cover their family, such
+                    as a spouse and children under 21
+                    (<xref ref="biblio-africacheck-2026" text="custom">Africa Check, 2026</xref>).
+                </p>
+
+                <p>
+                    It's called a contribution, not a tax.
+                    But it's compulsory, so in practice it feels a lot like one.
+                    The difference is that your cover depends on keeping it up
+                    to date.
+                </p>
+            </assemblage>
+
+            <p>
                 People with a salary pay 2.75% of it, taken by their employer
                 (<xref ref="biblio-kenyans-2026" text="custom">Amunga, 2026</xref>).
             </p>
@@ -118,112 +194,52 @@
                 So how does SHA know what to charge them?
             </p>
 
-            <assemblage xml:id="box-misuse-and-misinterpretation-sha">
-                <title>What is the money for?</title>
-                <p>
-                    Think of it as a shared pot.
-                    Nobody knows who'll fall ill this year, so everyone pays a
-                    little, and the pot pays the hospital bills of whoever
-                    does.
-                    The aim is that nobody is pushed into poverty, or turned
-                    away, because they can't afford treatment.
-                </p>
-                <p>
-                    SHA runs three funds from it
-                    (<xref ref="biblio-africacheck-2026" text="custom">Africa Check, 2026</xref>).
-                </p>
-                <ul>
-                    <li>
-                        <p>
-                            <em>SHIF</em> is the fund people pay into.
-                            It covers most hospital care, including staying
-                            in hospital.
-                        </p>
-                    </li>
-                    <li>
-                        <p>
-                            <em>The Primary Healthcare Fund</em> pays for
-                            basic care at dispensaries and health centres.
-                            Everyone living in Kenya can use it, whether or
-                            not they've paid.
-                        </p>
-                    </li>
-                    <li>
-                        <p>
-                            <em>The Emergency, Chronic and Critical Illness
-                            Fund</em> pays for emergency treatment.
-                            Stabilising you and getting you to hospital is
-                            covered whether or not you've paid, but only for
-                            up to 24 hours.
-                        </p>
-                    </li>
-                </ul>
-                <p>
-                    Does everyone pay?
-                    Everyone has to register.
-                    Not everyone pays.
-                    If you have a salary, 2.75% comes out of it automatically.
-                    If you don't, the means test works out what your household
-                    can afford.
-                    A household judged unable to pay can have its
-                    contribution paid by the government or by a sponsor.
-                    One person's contribution can also cover their family, such
-                    as a spouse and children under 21
-                    (<xref ref="biblio-africacheck-2026" text="custom">Africa Check, 2026</xref>).
-                </p>
-                <p>
-                    It's called a contribution, not a tax.
-                    But it's compulsory, so in practice it feels a lot like
-                    one.
-                    The difference is that your cover depends on keeping it
-                    up to date.
-                </p>
-            </assemblage>
-
             <p>
                 Its answer is a <term>proxy means test</term>.
             </p>
 
             <definition xml:id="def-misuse-and-misinterpretation-pmt">
                 <title>Proxy means test</title>
+
                 <statement>
                     <p>
                         A proxy means test estimates how much a household can
                         afford without asking about its income.
-                        Instead it asks about things that are easy to see,
-                        like the roof, the toilet and the water supply, and
-                        uses a formula to turn the answers into an estimate of
-                        how well off the household is.
+                        Instead it asks about things that are easy to see, like
+                        the roof, the toilet, and the water supply, and uses a
+                        formula to turn the answers into an estimate of how well
+                        off the household is.
+                    </p>
+
+                    <p>
+                        For example, a graphic designer in western Kenya, who
+                        was registering online, was asked on a form about the
+                        walls of his house and where his drinking water came
+                        from.
+                        His answers went into a formula that worked out what he
+                        would pay
+                        (<xref ref="biblio-lighthouse-2026" text="custom">Lighthouse Reports, 2026</xref>).
                     </p>
                 </statement>
             </definition>
 
             <p>
                 The idea isn't silly.
-                One account we read says that it was formalised at the World Bank in
-                the mid-1990s, and that versions of it have been used in countries
-                including Egypt, Indonesia and Rwanda.
-                People who support it say it's an imperfect but practical way
-                of getting help to the people who need it most.
+                One account we read says that it was formalised at the World
+                Bank in the mid-1990s, and that versions of it have been used in
+                countries including Egypt, Indonesia and Rwanda.
+                People who support it say it's an imperfect but practical way of
+                getting help to the people who need it most.
                 Critics say it's only moderately good at telling who's poor.
                 One report for the Australian aid agency found that in four
-                countries, between 44% and 71% of poor households were
-                predicted not to be poor
+                countries, between 44% and 71% of poor households were predicted
+                not to be poor
                 (<xref ref="biblio-lighthouse-2026" text="custom">Lighthouse Reports, 2026</xref>).
             </p>
         </subsection>
 
         <subsection xml:id="subsec-misuse-and-misinterpretation-how">
             <title>How the score works</title>
-
-            <p>
-                One graphic designer in western Kenya, who was registering
-                online, couldn't see why the form asked about the walls of his
-                house and where his drinking water came from.
-                His answers went into a formula that worked out what he would
-                pay
-                (<xref ref="biblio-lighthouse-2026" text="custom">Lighthouse Reports, 2026</xref>).
-            </p>
 
             <p>
                 SHA hasn't published the full details of how its test works.
@@ -239,13 +255,13 @@
             <p>
                 The model uses 43 pieces of information about a household.
                 They cover the household (its size, the mix of men, women,
-                children and older people, and the county it lives in), the
-                head of the household (their gender, marital status,
-                education and work), and the home.
-                For the home, the form asks about the roof, walls and floor,
-                the toilet and water supply, what you cook and light your
-                home with, the number of rooms, and whether you have
-                electricity or own the place
+                children and older people, and the county it lives in), the head
+                of the household (their gender, marital status, education and
+                work), and the home.
+                For the home, the form asks about the roof, walls and floor, the
+                toilet and water supply, what you cook and light your home with,
+                the number of rooms, and whether you have electricity or own the
+                place
                 (<xref ref="biblio-lighthouse-2026" text="custom">Lighthouse Reports, 2026</xref>).
                 Urban and rural households are scored with different weights.
             </p>
@@ -253,9 +269,9 @@
             <p>
                 The formula adds it all up into an estimate of how much the
                 household spends per person, and the premium is 2.75% of that.
-                Lighthouse says that spending is easier to measure than
-                income, because people tend to report what they spend more
-                accurately than what they earn.
+                Lighthouse says that spending is easier to measure than income,
+                because people tend to report what they spend more accurately
+                than what they earn.
                 The weights were set using the 2021 Kenya Continuous Household
                 Survey, which has about 17,000 households in it
                 (<xref ref="biblio-lighthouse-2026" text="custom">Lighthouse Reports, 2026</xref>).
@@ -264,12 +280,10 @@
             <p>
                 Is that AI?
                 Lighthouse calls it machine learning, but a simple kind.
-                It's a linear regression, which finds the best straight-line
-                link between the answers and the outcome.
-                That's much closer to a line drawn through survey data than to
-                ChatGPT.
+                It's a linear model, which finds the best straight-line link
+                between the answers and the outcome.
                 The reporters and many people in Kenya call it AI.
-                For this chapter that doesn't matter much, because a system that
+                For this chapter that doesn't matter much <ndash/> a system that
                 turns data into a score about a person can be misread in the
                 same ways whatever we call it.
             </p>
@@ -292,8 +306,8 @@
                 The first result is that the model is moderately good.
                 It explains about two thirds of the differences in spending
                 between urban households, and less than half in rural areas.
-                Lighthouse says that's about what proxy means tests achieve
-                in other countries.
+                Lighthouse says that's about what proxy means tests achieve in
+                other countries.
                 So the model does pick up something real.
             </p>
 
@@ -301,32 +315,58 @@
                 The second result is where it goes wrong.
                 Lighthouse counted a prediction as correct if it was within
                 about a fifth of the true figure.
-                Among the poorest tenth of households, only 16% were predicted
-                correctly, and about 80% were predicted to be spending more than
-                they really do.
-                That means a bigger premium.
-                Of the households in the poorest 40%, 39% were predicted to
-                be above that line.
+                Among the poorest tenth of households, 81% were predicted to be
+                spending more than they really do.
+                That means a bigger premium, and hence they would be
+                overcharged.
+                Of the households in the poorest 40%, 39% were predicted to be
+                above that line.
                 In the rural test set, 400 of the 929 households below the
                 poverty line, about 43%, were predicted to be above it.
-                At the other end, the richest households tended to be
-                predicted as spending less than they do.
+                At the other end, the richest households tended to be predicted
+                as spending less than they do.
             </p>
 
             <figure xml:id="fig-misuse-and-misinterpretation-deciles">
-                <caption>How the rebuilt model's predictions compare with actual spending, by tenth of households. Data: Lighthouse Reports (2026), published results. Chart redrawn.</caption>
+                <caption>
+                    How the rebuilt model's predictions compare with actual
+                    spending, by tenth of households.
+                    Data: Lighthouse Reports (2026), published results.
+                    Chart redrawn.
+                </caption>
+
                 <image source="images/ch4_accuracy_by_decile.svg" width="90%">
                     <description>
-                        Stacked bar chart for ten groups of households from poorest to richest. In the poorest tenth, 81 percent are predicted to spend more than they do and 16 percent are accurate. The over-predicted share falls steadily to 8 percent in the richest tenth, where 60 percent are predicted to spend less than they do.
+                        <p>
+                            Stacked bar chart for ten groups of households from
+                            poorest to richest.
+                            In the poorest tenth, 81 percent are predicted to
+                            spend more than they do and 16 percent are accurate.
+                            The over-predicted share falls steadily to 8 percent
+                            in the richest tenth, where 60 percent are predicted
+                            to spend less than they do.
+                        </p>
                     </description>
                 </image>
             </figure>
 
             <figure xml:id="fig-misuse-and-misinterpretation-exclusion">
-                <caption>Poor households the rebuilt model placed above the poverty line. Data: Lighthouse Reports (2026), published results. Chart redrawn.</caption>
+                <caption>
+                    Poor households the rebuilt model placed above the poverty
+                    line.
+                    Data: Lighthouse Reports (2026), published results.
+                    Chart redrawn.
+                </caption>
+
                 <image source="images/ch4_exclusion_errors.svg" width="90%">
                     <description>
-                        Bar chart. Of households below the poverty line in the test set, 30 percent of urban households, 43 percent of rural households and 39 percent overall were predicted to be above it.
+                        <p>
+                            Bar chart.
+                            Of households below the poverty line in the test
+                            set, 30 percent of urban households, 43 percent of
+                            rural households and 39 percent overall were
+                            predicted to be above it.
+                        </p>
                     </description>
                 </image>
             </figure>
@@ -342,10 +382,23 @@
             </p>
 
             <figure xml:id="fig-misuse-and-misinterpretation-regression">
-                <caption>A made-up illustration of why a model like this pulls towards the centre. These are not SHA or Lighthouse figures.</caption>
+                <caption>
+                    A made-up illustration of why a model like this pulls
+                    towards the centre.
+                    These are not SHA or Lighthouse figures.
+                </caption>
+
                 <image source="images/ch4_regression_illustration.svg" width="90%">
                     <description>
-                        Scatter plot of 240 made-up households. Actual spending is along the bottom and predicted spending up the side. The predictions are bunched more closely than the actual figures, and every household in the poorest tenth, shown in orange, sits above the dashed line, so is predicted to spend more than it does.
+                        <p>
+                            Scatter plot of 240 made-up households.
+                            Actual spending is along the bottom and predicted
+                            spending up the side.
+                            The predictions are bunched more closely than the
+                            actual figures, and every household in the poorest
+                            tenth, shown in orange, sits above the dashed line,
+                            so is predicted to spend more than it does.
+                        </p>
                     </description>
                 </image>
             </figure>
@@ -355,8 +408,8 @@
                 Its rebuild may not match SHA's real system, because SHA may
                 have cleaned or adjusted the data in ways it didn't disclose.
                 The survey answers were collected by interviewers, while the
-                real form is filled in online by households themselves, and
-                that could change the results.
+                real form is filled in online by households themselves, and that
+                could change the results.
                 SHA says it tries to pull some answers from government
                 databases, to avoid people entering them by hand.
                 SHA also didn't respond to the detailed questions that
@@ -368,13 +421,13 @@
             <title>Households behind the numbers</title>
 
             <p>
-                The investigation spoke to people who had been given a
-                premium.
+                The investigation spoke to people who had been given a premium.
                 These are their accounts, as the reporters give them.
             </p>
 
             <assemblage>
                 <title>Peris Nduta, Dandora, Nairobi</title>
+
                 <p>
                     Until last year, Peris made a living doing other people's
                     washing.
@@ -393,51 +446,53 @@
 
             <assemblage>
                 <title>Florence Atieno, Huruma, Nairobi</title>
+
                 <p>
                     Florence found the premium hard to pay while she was
                     pregnant.
-                    She tried to appeal through an automated line, and the appeal
-                    was turned down without a reason
+                    She tried to appeal through an automated line, and the
+                    appeal was turned down without a reason
                     (<xref ref="biblio-lighthouse-2026" text="custom">Lighthouse Reports, 2026</xref>).
                 </p>
             </assemblage>
 
             <assemblage>
                 <title>Grace, a community health promoter in Nairobi</title>
+
                 <p>
                     Grace works in Embakasi, in Nairobi, and her name has been
                     changed.
                     She says most of the people she helps have been assigned KES
                     650 (about $4) a month.
-                    For people below the poverty line, she says, that can be a
-                    tenth of their income or more, and for people the statistics
-                    bureau counts as food poor it is nearer a fifth.
-                    She says that people are dying at home, and that many haven't
-                    been able to go to hospital.
-                    The reporters add that she has seen critically ill people who
-                    couldn't get treatment because they couldn't pay.
-                    Those are her accounts, and the reporting doesn't give a
-                    hospital record for them
+                    She says that this could be a tenth of their income, or
+                    more, for people below the poverty line.
+                    It is closer to a fifth of the monthly income for people
+                    that the statistics bureau counts as food poor.
+                    She says that people are dying at home, and that many
+                    haven't been able to go to hospital.
+                    The reporters add that she has seen critically ill people
+                    who couldn't get treatment because they couldn't pay.
                     (<xref ref="biblio-au-2026" text="custom">Africa Uncensored, 2026</xref>).
                 </p>
             </assemblage>
 
             <p>
-                Lighthouse also looked at individual households in the survey
-                it used.
+                Lighthouse also looked at individual households in the survey it
+                used.
                 These aren't SHA bills.
                 They show what the rebuilt model would do.
             </p>
 
             <assemblage>
                 <title>An elderly farming couple in Murang'a</title>
+
                 <p>
                     They live in a modest home made of brick and iron sheets,
                     and drink rainwater.
                     They told the survey team that they sometimes skip meals.
-                    The model puts their income higher, partly because they
-                    have a covered toilet and a radio, and the head of the
-                    household did a year at a vocational school.
+                    The model puts their income higher, partly because they have
+                    a covered toilet and a radio, and the head of the household
+                    did a year at a vocational school.
                     They live far below the poverty line, but the model would
                     charge them more than two and a half times what it should
                     (<xref ref="biblio-lighthouse-2026" text="custom">Lighthouse Reports, 2026</xref>).
@@ -446,13 +501,14 @@
 
             <assemblage>
                 <title>A young woman in Meru</title>
+
                 <p>
                     She lives alone in a rented home and works as a farmhand,
                     walking about four kilometres to get to her job.
                     She said she eats less than she would like.
-                    The model puts her income at nearly twice what it is,
-                    partly because her home has wooden walls and electricity,
-                    she finished high school, and she lives in Meru
+                    The model puts her income at nearly twice what it is, partly
+                    because her home has wooden walls and electricity, she
+                    finished high school, and she lives in Meru
                     (<xref ref="biblio-lighthouse-2026" text="custom">Lighthouse Reports, 2026</xref>).
                 </p>
             </assemblage>
@@ -462,20 +518,20 @@
             <title>Was anyone warned?</title>
 
             <p>
-                Before the launch, SHA had the model checked by IDinsight,
-                an international data consultancy.
+                Before the launch, SHA had the model checked by IDinsight, an
+                international data consultancy.
                 Its report came just before the launch.
-                It said the model was unfair to low-income households, and
-                that the survey behind it was out of date.
+                It said
+                <term>the model was unfair to low-income households, and that
+                the survey behind it was out of date</term>.
                 Unless the model was retrained on new data, it said, the model
                 was highly likely to get contributions wrong, especially for
                 low-income households
                 (<xref ref="biblio-lighthouse-2026" text="custom">Lighthouse Reports, 2026</xref>).
                 According to the reporters, it also said the survey had too many
-                middle-income households and not enough very poor ones. It recommended
-                that SHA manage the risk carefully at first,
-                and that people be able to contest the prediction made about
-                them
+                middle-income households and not enough very poor ones.
+                It recommended that SHA manage the risk carefully at first, and
+                that people be able to contest the prediction made about them
                 (<xref ref="biblio-au-2026" text="custom">Africa Uncensored, 2026</xref>).
             </p>
 
@@ -485,24 +541,27 @@
                 Lighthouse tested it on the same survey, and found that it
                 placed households in the right income band less often.
                 The original model got 54% right, and the new design got 47%.
-                Under both, nearly half of low-income households were
-                predicted to have more income than they do
+                Under both, nearly half of low-income households were predicted
+                to have more income than they do
                 (<xref ref="biblio-lighthouse-2026" text="custom">Lighthouse Reports, 2026</xref>).
             </p>
 
             <p>
-                The reporters also spoke to David Khaoya, a health economist
-                who helped to build the tool when it was being designed.
+                The reporters also spoke to David Khaoya, a health economist who
+                helped to build the tool when it was being designed.
                 According to the reporters, he said that the government decided
-                to prioritise assessing the wealthy correctly, even if that meant
-                overcharging the poor, and that poor households classed wrongly
-                would be able to appeal
+                to prioritise assessing the wealthy correctly, even if that
+                meant overcharging the poor, and that poor households classed
+                wrongly would be able to appeal
                 (<xref ref="biblio-au-2026" text="custom">Africa Uncensored, 2026</xref>).
             </p>
 
             <p>
-                Someone decided who bears the errors. Every model makes mistakes, and
-                in this telling the people who live with them are the poorest.
+                Every model makes mistakes.
+                Here, the mistakes tend to impact the people who are the
+                poorest.
+                This was an active decision made by a human on how the model
+                should handle errors.
             </p>
         </subsection>
 
@@ -512,54 +571,67 @@
             <p>
                 SHA replied a few days after the documentary came out.
                 It said that the model is equitable and protects low-income
-                households, that replacing the NHIF was needed, and that it
-                will keep improving the tool as more household data comes in.
+                households, that replacing the NHIF was needed, and that it will
+                keep improving the tool as more household data comes in.
                 It also gave figures.
-                For households in the informal sector, it says, 92% are
-                assessed at KES 850 (about $5) a month or less, and 45% at between
-                KES 300 and KES 500 (about $2 and $3)
+                For households in the informal sector, it says, 92% are assessed
+                at KES 850 (about $5) a month or less.
+                Further, 45% are assessed at between KES 300 and KES 500 (about
+                $2 and $3)
                 (<xref ref="biblio-citizen-2026" text="custom">Nyambura, 2026</xref>).
             </p>
 
             <p>
                 Africa Uncensored says nothing in the reply answers its
-                questions about how fair the model is to low-income
-                households, or about the design choices behind it
+                questions about how fair the model is to low-income households,
+                or about the design choices behind it
                 (<xref ref="biblio-ev-2026" text="custom">Eastleigh Voice, 2026</xref>).
             </p>
 
             <table xml:id="tbl-misuse-and-misinterpretation-disputed">
                 <title>Two accounts of the same system</title>
+
                 <tabular>
                     <row header="yes">
-                        <cell></cell>
+                        <cell/>
                         <cell>The investigation</cell>
                         <cell>SHA</cell>
                     </row>
 
                     <row>
                         <cell>How well the formula sorts households</cell>
-                        <cell>In the rebuilt model, 16% of the poorest tenth of
-                        households were predicted correctly, and about 80% were
-                        overcharged</cell>
-                        <cell>The model is equitable and protects low-income
-                        households</cell>
+                        <cell>
+                            In the rebuilt model, 16% of the poorest tenth of
+                            households were predicted correctly, and about 80%
+                            were overcharged
+                        </cell>
+                        <cell>
+                            The model is equitable and protects low-income
+                            households
+                        </cell>
                     </row>
 
                     <row>
                         <cell>What households are charged</cell>
-                        <cell>For people below the poverty line, KES 650 (about $4) a
-                        month can be a tenth of income or more (Grace's
-                        account)</cell>
-                        <cell>92% of informal households are assessed at KES 850
-                        (about $5) or less a month</cell>
+                        <cell>
+                            For people below the poverty line, KES 650 (about
+                            $4) a month can be a tenth of income or more
+                            (Grace's account)
+                        </cell>
+                        <cell>
+                            92% of informal households are assessed at KES 850
+                            (about $5) or less a month
+                        </cell>
                     </row>
 
                     <row>
                         <cell>The way forward</cell>
-                        <cell>Answer questions about fairness and design
-                        choices</cell>
-                        <cell>Keep refining the tool as more data comes in</cell>
+                        <cell>
+                            Answer questions about fairness and design choices
+                        </cell>
+                        <cell>
+                            Keep refining the tool as more data comes in
+                        </cell>
                     </row>
                 </tabular>
             </table>
@@ -575,15 +647,15 @@
             </p>
 
             <p>
-                In March 2026, the High Court looked at the way SHIF was
-                rolled out.
+                In March 2026, the High Court looked at the way SHIF was rolled
+                out.
                 It found the launch had been premature and unreasonable, and
                 that it had denied patients critical care, including dialysis
                 and cancer treatment.
-                It decided not to cancel the scheme, because millions of
-                people were already signed up.
-                As far as we can tell, the ruling was about the rollout as a whole,
-                and it didn't judge the means-test model itself.
+                It decided not to cancel the scheme, because millions of people
+                were already signed up.
+                As far as we can tell, the ruling was about the rollout as a
+                whole, and it didn't judge the means-test model itself.
                 But it ordered fair means-testing for informal workers, a clear
                 and accessible complaints mechanism, and regular progress
                 reports to the court
@@ -597,13 +669,12 @@
             <p>
                 There's a second way that numbers get misread in this story.
                 On 18 November 2026, in his state of the nation address, the
-                President said that 33.7 million Kenyans are now registered
-                with SHA.
+                President said that 33.7 million Kenyans are now registered with
+                SHA.
                 He told the story of a mother of three, a small-scale farmer,
                 who had a kidney transplant.
-                She paid KES 840 (about $5) a month, and SHA paid her bill of KES
-                966,000 (about $6,040),
-                not counting dialysis
+                She paid KES 840 (about $5) a month, and SHA paid her bill of
+                KES 966,000 (about $6,040), not counting dialysis
                 (<xref ref="biblio-africacheck-2026" text="custom">Africa Check, 2026</xref>).
             </p>
 
@@ -611,25 +682,38 @@
                 Africa Check looked at the figure.
                 Being registered isn't the same as paying, and paying isn't the
                 same as being covered.
+                If you fall behind on payments, you have to clear what you owe
+                before you can use most hospital care again.
                 SHA's own report for the period to 31 March 2026 shows 30.13
                 million registered beneficiaries, and about 4.78 million active
                 contributors.
-                Divide the second number by the first, and it's about one in
-                six registered people.
-                That sum is ours.
+                Divide the second number by the first, and it's about one in six
+                registered people.
                 It doesn't mean that only one in six has cover, because one
                 contributor can cover a whole family.
                 But SHA hasn't published how many registered people have active
-                cover, and Africa Check says it asked and hadn't had an
-                answer when it published
+                cover, and Africa Check says it asked and hadn't had an answer
+                when it published
                 (<xref ref="biblio-africacheck-2026" text="custom">Africa Check, 2026</xref>).
             </p>
 
             <figure xml:id="fig-misuse-and-misinterpretation-registered">
-                <caption>Registered is not the same as paying. Data: Africa Check (2026), citing the President's address and SHA's impact report. Chart redrawn.</caption>
+                <caption>
+                    Registered is not the same as paying.
+                    Data: Africa Check (2026), citing the President's address
+                    and SHA's impact report.
+                    Chart redrawn.
+                </caption>
+
                 <image source="images/ch4_registered_vs_paying.svg" width="90%">
                     <description>
-                        Bar chart in millions of people. 33.7 million are registered, as the President said. SHA's report to 31 March 2026 shows 30.13 million registered beneficiaries and 4.78 million active contributors.
+                        <p>
+                            Bar chart in millions of people.
+                            33.7 million are registered, as the President said.
+                            SHA's report to 31 March 2026 shows 30.13 million
+                            registered beneficiaries and 4.78 million active
+                            contributors.
+                        </p>
                     </description>
                 </image>
             </figure>
@@ -648,21 +732,33 @@
             </p>
 
             <figure xml:id="fig-misuse-and-misinterpretation-wealth-gap">
-                <caption>Cover and payment by household wealth. Data: Africa Check (2026), citing the 2025 to 2026 Kenya Mini Demographic and Health Survey. Chart redrawn.</caption>
+                <caption>
+                    Cover and payment by household wealth.
+                    Data: Africa Check (2026), citing the 2025 to 2026 Kenya
+                    Mini Demographic and Health Survey.
+                    Chart redrawn.
+                </caption>
+
                 <image source="images/ch4_wealth_gap.svg" width="90%">
                     <description>
-                        Grouped bar chart. In the poorest fifth of households, 24 percent report having SHA cover and 17.9 percent of contributing members are paid up. In the richest fifth, 49.2 percent report cover and 65.9 percent are paid up.
+                        <p>
+                            Grouped bar chart.
+                            In the poorest fifth of households, 24 percent
+                            report having SHA cover and 17.9 percent of
+                            contributing members are paid up.
+                            In the richest fifth, 49.2 percent report cover and
+                            65.9 percent are paid up.
+                        </p>
                     </description>
                 </image>
             </figure>
 
             <p>
-                The rules matter too.
                 Unpaid contributions attract a 2% monthly penalty, and arrears
                 must be cleared before someone can use SHIF-funded services
                 again.
-                Emergency stabilisation is available whether or not you've
-                paid, but for up to 24 hours
+                Emergency stabilisation is available whether or not you've paid,
+                but for up to 24 hours
                 (<xref ref="biblio-africacheck-2026" text="custom">Africa Check, 2026</xref>).
                 So someone who is registered and behind on payments isn't left
                 with no care at all, because primary care is still open to
@@ -673,36 +769,26 @@
 
             <p>
                 The President also compared SHA with the old scheme.
-                He said that 33.7 million people were registered with SHA,
-                compared with about eight million registered with NHIF in 2022.
-                That, he said, was 25.7 million more people brought in.
+                He said that 33.7 million people were registered with SHA, up
+                from about eight million with NHIF in 2022 (a gain of 25.7
+                million).
                 The Treasury minister, John Mbadi, gave the same eight million
                 in his June 2026 budget statement.
-                Africa Check says that official records don't support it.
-                A Treasury health sector report recorded 15.5 million NHIF
-                members at 30 June 2022, and 6.7 million of them were active.
-                Parliament, the statistics bureau and NHIF itself have each put
-                the membership at more than 16 million at different points.
-                So eight million is neither the total nor the number of active
-                members
-                (<xref ref="biblio-africacheck-2026" text="custom">Africa Check, 2026</xref>).
-            </p>
-
-            <p>
-                Take the 15.5 million, and the difference is about 18.2
-                million, not 25.7 million.
-                Even that isn't a fair measure, because the two schemes counted
-                people differently.
-                NHIF's figures mostly counted the person who paid.
-                SHA's registration total counts members and their dependants.
-                So the two numbers describe different groups of people, and the
-                gap between them can't tell us how many more Kenyans now have
-                health insurance.
-                When SHA started in October 2024, NHIF members were moved across,
-                12 million of them according to the official in charge of the
-                transition.
-                But being moved across didn't mean being able to get care.
-                They still had to finish registering and pay
+                But, there are two problems with this sum.
+                First, a Treasury report recorded 15.5 million NHIF members in
+                June 2022, not eight million, of whom 6.7 million were active.
+                Africa Check also found that official records don't support
+                eight million, either as the total or as the number of active
+                members.
+                Using 15.5 million, the gap shrinks from 25.7 million to 18.2
+                million.
+                Second, even 18.2 million compares different things.
+                NHIF mostly counted the person who paid, whereas SHA counts that
+                person and their dependants.
+                A family of five might have been one NHIF member, but five SHA
+                registrations.
+                So the gap can't tell us how many more Kenyans now have health
+                insurance.
                 (<xref ref="biblio-africacheck-2026" text="custom">Africa Check, 2026</xref>).
             </p>
         </subsection>
@@ -711,7 +797,6 @@
             <title>What the case shows</title>
 
             <p>
-                Nobody in this story needed to be a villain.
                 SHA had a real problem to solve, and a proxy means test is a
                 reasonable idea.
                 The harm came from how the score was used.
@@ -720,62 +805,66 @@
             <ul>
                 <li>
                     <p>
-                        <em>An estimate was treated as a bill.</em>
-                        The formula says what a household is likely to be able to
+                        <em>An estimate was treated as a bill.</em> The formula
+                        says what a household is <em>likely</em> to be able to
                         pay, but it was used to decide what a household
-                        owes.
+                        <em>owes</em>.
                     </p>
                 </li>
+
                 <li>
                     <p>
-                        <em>The data didn't match the people.</em>
-                        The survey behind the model had few very poor
-                        households in it, so the model knew least about the
-                        people it could hurt most.
+                        <em>The data didn't match the people.</em> The data used
+                        to train the model had very poor households, so the
+                        model was biased against the people that a wrong answer
+                        would hurt most.
                     </p>
                 </li>
+
                 <li>
                     <p>
-                        <em>The errors weren't spread evenly.</em>
-                        They fell on the poorest households, and that was a
-                        choice, even if it wasn't made in public.
+                        <em>The errors weren't spread evenly.</em> They fell on
+                        the poorest households, and that was a choice, even if
+                        it wasn't made in public.
                     </p>
                 </li>
+
                 <li>
                     <p>
-                        <em>A warning arrived and wasn't enough.</em>
-                        Someone checked the model before it went live.
+                        <em>A warning arrived and wasn't enough.</em> Someone
+                        checked the model before it went live.
                         What they found didn't change the launch.
                     </p>
                 </li>
+
                 <li>
                     <p>
-                        <em>A headline number can hide who's missing.</em>
-                        33.7 million people were registered, but far fewer
-                        were paying, and the poorest were the least likely to
-                        be up to date.
+                        <em>A headline number can hide who's missing.</em> 33.7
+                        million people were registered, but far fewer were
+                        paying, and the poorest were the least likely to be up
+                        to date.
                     </p>
                 </li>
+
                 <li>
                     <p>
-                        <em>A way to challenge it has to work.</em>
-                        An appeal that gets an automatic refusal, with no reason, isn't much
-                        of an appeal.
+                        <em>A way to challenge it has to work.</em> An appeal
+                        that gets an automatic refusal, with no reason, is an
+                        appeal in name only and doesn't actually help anyone
                     </p>
                 </li>
             </ul>
 
             <insight>
                 <p>
-                    A tool can be accurate on average and still harm the
-                    people it knows least about.
-                    So we should ask whether the model works, and also who it works for
-                    and who pays when it doesn't.
+                    A tool can be accurate on average and still harm the people
+                    it knows least about.
+                    So we should ask whether the model works, and also who it
+                    works for and who pays when it doesn't.
                 </p>
             </insight>
         </subsection>
     </section>
-
     <!-- ============================================================= -->
     <!-- 2. Podcast: risk is not reality                                -->
     <!-- ============================================================= -->
@@ -787,18 +876,19 @@
                 SHA is not the first time this has happened.
                 The ideas in this section come from a conversation between me
                 and David Stern, from the IDEMS Podcast
-                (<xref ref="biblio-podcast-021" text="custom">Clements and Stern, episode 21, n.d.</xref>).
+                (<xref ref="biblio-podcast-021" text="custom">Clements and Stern, episode 21, 2023.</xref>).
                 It's about twenty-four minutes long.
                 It's also available at
                 <url href="https://www.idems.international/podcast/021-where-things-have-gone-wrong-with-ai/">idems.international</url>.
             </p>
 
             <figure xml:id="fig-misuse-and-misinterpretation-podcast-021">
-                <caption>The IDEMS Podcast, episode 21: Where Things Have Gone Wrong with AI</caption>
-                <interactive xml:id="int-misuse-and-misinterpretation-podcast-021"
-                             iframe="https://www.idems.international/podcast-player/3360/021-where-things-have-gone-wrong-with-ai.mp3"
-                             width="100%"
-                             aspect="8:1"/>
+                <caption>
+                    The IDEMS Podcast, episode 21: Where Things Have Gone Wrong
+                    with AI
+                </caption>
+
+                <interactive xml:id="int-misuse-and-misinterpretation-podcast-021" iframe="https://www.idems.international/podcast-player/3360/021-where-things-have-gone-wrong-with-ai.mp3" width="100%" aspect="8:1"/>
             </figure>
         </introduction>
 
@@ -806,38 +896,34 @@
             <title>The Dutch childcare scandal</title>
 
             <p>
-                The episode starts with the Dutch childcare benefits
-                scandal.
+                The episode starts with the Dutch childcare benefits scandal.
                 In the Netherlands, an algorithm was used to decide whether
                 people might be claiming childcare benefits fraudulently
                 (<xref ref="biblio-amnesty-2021" text="custom">Amnesty International, 2021</xref>).
-                As we say in the episode, the consequences were horrific.
+                The consequences were horrific.
                 Children were taken away and put into care
                 (<xref ref="biblio-dutchnews-2024" text="custom">DutchNews, 2024</xref>),
-                families had serious money problems, and there were suicides
-                and divorces
+                families had serious money problems, and there were suicides and
+                divorces
                 (<xref ref="biblio-amnesty-2021" text="custom">Amnesty International, 2021</xref>).
-                David is clear that he doesn't believe anybody meant any harm.
             </p>
 
             <p>
                 The first point is about the word <q>determine</q>.
-                In the episode I say that the algorithm was used to determine whether
-                someone was committing fraud. Then I correct myself, because it should
-                only ever have said who was at risk of it.
-                David agrees, and goes further.
-                An algorithm can raise a red flag.
-                It can't know what's actually going on in a household.
-                In his view, treating a risk as if it were reality is a
-                <q>cardinal sin</q>.
+                The algorithm was
+                <term>meant to indicate whether someone was at risk of commiting fraud</term>
+                An algorithm can raise a red flag, but it can't know what's
+                actually going on in a household.
+                We cannot treat a risk as if it were reality, because a risk is
+                just a prediction.
+                That is where the harm can come in.
             </p>
 
             <p>
-                He gave an example.
-                A system that predicts who's likely to commit a crime might
-                be a reason to keep an eye on someone.
-                But it could never be a reason to put them in jail, because
-                they haven't done anything, and they could still choose not to.
+                A system that predicts who's likely to commit a crime might be a
+                reason to keep an eye on someone.
+                But it could never be a reason to put them in jail, because they
+                haven't done anything, and they could still choose not to.
             </p>
         </subsection>
 
@@ -845,8 +931,7 @@
             <title>What do you do with a red flag?</title>
 
             <p>
-                David's second point is that a risk score doesn't tell you
-                what to do next.
+                A risk score doesn't tell you what to do next.
                 A family flagged as being at risk of fraud could be sent an
                 investigator.
                 They could also be sent a care worker, because the risk might
@@ -855,29 +940,39 @@
 
             <p>
                 That matters a lot when the data has biases in it.
-                If you send an investigator, and the system flags some
-                minority groups more often, those groups get over-checked,
-                and that's not acceptable.
-                If you send a care worker, the same bias might mean those
-                groups get more support than they need.
-                David says that's a much smaller cost, and could even help to
-                correct for past under-support.
-                He's careful to say that he doesn't have the answers, and that
-                each case needs deep thought.
+                <ul>
+                    <li>
+                        <p>
+                            If you send an investigator, and the system flags
+                            some minority groups more often, those groups get
+                            over-checked, and that's not acceptable.
+                        </p>
+                    </li>
+
+                    <li>
+                        <p>
+                            If you send a care worker, the same bias might mean
+                            those groups get more support than they need.That's
+                            a much smaller cost, and could even help to correct
+                            for past under-support.
+                        </p>
+                    </li>
+                </ul>
+                We don't have the answers, and each case needs deep thought.
             </p>
 
             <insight>
                 <p>
                     The same score can lead to very different outcomes,
-                    depending on what the people using it do next.
+                    depending on what the people using it do with it.
                 </p>
             </insight>
 
             <p>
                 You can see the same thing in SHA.
                 A household was given a score, and the next step was a bill.
-                If the next step had been a conversation, the same score
-                could have done far less harm.
+                If the next step had been a conversation, the same score could
+                have done far less harm.
             </p>
         </subsection>
 
@@ -885,72 +980,466 @@
             <title>COMPAS</title>
 
             <p>
-                We also talk about COMPAS, which comes up in the US courts.
+                Another system of interest is COMPAS, which comes up in the US
+                courts.
                 COMPAS is a risk score, made by a company called Northpointe,
                 that estimates how likely a person is to commit a crime in
                 future.
-                ProPublica measured that as being arrested again within two
-                years.
                 It's based on a questionnaire of 137 items.
-                Race isn't one of the questions
-                (<xref ref="biblio-propublica-method-2016" text="custom">Angwin et al., 2016</xref>).
             </p>
 
             <p>
-                In 2016, the journalists at ProPublica looked at what happened to
-                more than 7,000 people who'd been scored in Broward County,
-                Florida.
-                They compared the scores to who was arrested again over the
-                next two years.
-                They gave two examples.
-                Brisha Borden, who was 18 and Black, and Vernon Prater, who was
-                41 and white, were each arrested for a small theft.
-                Hers was a bike and a scooter worth about KES 12,800 ($80).
-                Borden was rated high risk, and Prater low risk.
-                Prater had already been convicted of armed robbery before.
-                Borden had only minor offences as a juvenile.
-                Two years later, Borden hadn't been charged with anything new,
-                and Prater was in prison for breaking into a warehouse
+                Here are four pairs of people who were scored by COMPAS, and all
+                four pairs are from a study by ProPublica
+                (<xref ref="biblio-propublica-2016" text="custom">Angwin et al., 2016</xref>).
+                You'll only see their earlier offences.
+                The tool had other information too, such as answers to a
+                questionnaire.
+            </p>
+
+            <exercise xml:id="ex-misuse-and-misinterpretation-compas-pair-one">
+                <title>Who scores higher? Pair one</title>
+
+                <statement>
+                    <p>
+                        Person A and B were both arrested small theft, of goods
+                        worth less than KES 16,000 ($100).
+                        When they were booked into jail, COMPAS gave each a
+                        score from 1 to 10, estimating how likely they were to
+                        commit another crime (a higher score indicates a higher
+                        risk of reoffending).
+                        Judges could use the score to help decide whether to
+                        release them on bail while they waited for trial.
+                        Previous offences:
+                        <ul>
+                            <li>
+                                <p>
+                                    <em>Person A:</em> 4 juvenile misdemeanours
+                                </p>
+                            </li>
+
+                            <li>
+                                <p>
+                                    <em>Person B:</em> 2 armed robberies, 1
+                                    attempted armed robbery
+                                </p>
+                            </li>
+                        </ul>
+                        Who would you give the higher risk score?
+                        Decide, then pick the person you think COMPAS scored
+                        higher.
+                    </p>
+                </statement>
+
+                <choices>
+                    <choice correct="yes">
+                        <statement>
+                            <p>
+                                Person A
+                            </p>
+                        </statement>
+
+                        <feedback>
+                            <p>
+                                Yes, the tool scored this person higher.
+                            </p>
+                        </feedback>
+                    </choice>
+
+                    <choice>
+                        <statement>
+                            <p>
+                                Person B
+                            </p>
+                        </statement>
+
+                        <feedback>
+                            <p>
+                                No, the tool scored the other person higher.
+                            </p>
+                        </feedback>
+                    </choice>
+                </choices>
+
+                <solution>
+                    <p>
+                        Person A is Brisha Borden, an 18-year-old Black woman.
+                        She and a friend took a child's bike and scooter when
+                        running late to pick up her god-sister from school.
+                        The bike and scooter were worth about KES 12,800 ($80),
+                        and dropped them when the owner's mother came after
+                        them.
+                        COMPAS rated her high risk: 8 out of 10.
+                    </p>
+
+                    <p>
+                        Person B is Vernon Prater, a 41-year-old white man.
+                        He was arrested for shoplifting tools worth about KES
+                        13,800 ($86), and had already served five years in
+                        prison for armed robbery and attempted armed robbery
+                        COMPAS rated him low risk: 3 out of 10.
+                    </p>
+
+                    <p>
+                        Two years later, Borden hadn't been charged with
+                        anything new.
+                        Prater was in prison again after being given an
+                        eight-year prison term for grand theft.
+                        He had broken into a warehouse and stolen thousands of
+                        dollars' worth of electronics
+                        (<xref ref="biblio-propublica-2016" text="custom">Angwin et al., 2016</xref>).
+                    </p>
+                </solution>
+            </exercise>
+
+            <exercise xml:id="ex-misuse-and-misinterpretation-compas-pair-two">
+                <title>Who scores higher? Pair two</title>
+
+                <statement>
+                    <p>
+                        Person A and B were both arrested, and both for
+                        possession of drugs.
+                        When they were booked into jail, COMPAS gave each a
+                        score from 1 to 10, estimating how likely they were to
+                        commit another crime (a higher score indicates a higher
+                        risk of reoffending).
+                        Judges could use the score to help decide whether to
+                        release them on bail while they waited for trial.
+                        Previous offences:
+                    </p>
+
+                    <ul>
+                        <li>
+                            <p>
+                                <em>Person A:</em> 1 attempted burglary (And
+                                their arrest was for possession of cocaine).
+                            </p>
+                        </li>
+
+                        <li>
+                            <p>
+                                <em>Person B:</em> 1 resisting arrest without
+                                violence (And their arrest was for possession of
+                                cannabis).
+                            </p>
+                        </li>
+                    </ul>
+
+                    <p>
+                        Who would you give the higher risk score?
+                        Decide, then pick the person you think COMPAS scored
+                        higher.
+                    </p>
+                </statement>
+
+                <choices>
+                    <choice>
+                        <statement>
+                            <p>
+                                Person A
+                            </p>
+                        </statement>
+
+                        <feedback>
+                            <p>
+                                No, the tool scored the other person higher.
+                            </p>
+                        </feedback>
+                    </choice>
+
+                    <choice correct="yes">
+                        <statement>
+                            <p>
+                                Person B
+                            </p>
+                        </statement>
+
+                        <feedback>
+                            <p>
+                                Yes, the tool scored this person higher.
+                            </p>
+                        </feedback>
+                    </choice>
+                </choices>
+
+                <solution>
+                    <p>
+                        Person A is Dylan Fugett, a white man.
+                        He was arrested for possession of cocaine.
+                        He had one earlier offence, an attempted burglary.
+                        COMPAS rated him low risk: 3 out of 10.
+                    </p>
+
+                    <p>
+                        Person B is Bernard Parker, a Black man.
+                        He was arrested for possession of cannabis.
+                        He had one earlier offence, resisting arrest without
+                        violence.
+                        COMPAS rated him high risk: 10 out of 10.
+                    </p>
+
+                    <p>
+                        Over the next three years, Fugett was arrested three
+                        more times on drug charges.
+                        Parker had no later offences
+                        (<xref ref="biblio-propublica-2016" text="custom">Angwin et al., 2016</xref>;
+                        <xref ref="biblio-propublica-data-2016" text="custom">ProPublica, 2016</xref>)
+                    </p>
+                </solution>
+            </exercise>
+
+            <exercise xml:id="ex-misuse-and-misinterpretation-compas-pair-three">
+                <title>Who scores higher? Pair three</title>
+
+                <statement>
+                    <p>
+                        Person A and B were both arrested for car-related
+                        offences.
+                        Person A, for hitting an unattended vehicle and leaving
+                        the scene.
+                        Person B, for crashing his car into another car while
+                        drunk.
+                        When they were booked into jail, COMPAS gave each a
+                        score from 1 to 10, estimating how likely they were to
+                        commit another crime (a higher score indicates a higher
+                        risk of reoffending).
+                        Judges could use the score to help decide whether to
+                        release them on bail while they waited for trial.
+                        Previous offences:
+                    </p>
+
+                    <ul>
+                        <li>
+                            <p>
+                                <em>Person A:</em> 2 misdemeanours
+                            </p>
+                        </li>
+
+                        <li>
+                            <p>
+                                <em>Person B:</em> 3 drink-driving offences, 1
+                                battery.
+                                Note that their current arrest was for
+                                drink-driving.
+                            </p>
+                        </li>
+                    </ul>
+
+                    <p>
+                        Who would you give the higher risk score?
+                        Decide, then pick the person you think COMPAS scored
+                        higher.
+                    </p>
+                </statement>
+
+                <choices>
+                    <choice correct="yes">
+                        <statement>
+                            <p>
+                                Person A
+                            </p>
+                        </statement>
+
+                        <feedback>
+                            <p>
+                                Yes, the tool scored this person higher.
+                            </p>
+                        </feedback>
+                    </choice>
+
+                    <choice>
+                        <statement>
+                            <p>
+                                Person B
+                            </p>
+                        </statement>
+
+                        <feedback>
+                            <p>
+                                No, the tool scored the other person higher.
+                            </p>
+                        </feedback>
+                    </choice>
+                </choices>
+
+                <solution>
+                    <p>
+                        Person A is Mallory Williams.
+                        Williams was arrested for hitting an unattended vehicle
+                        and leaving the scene.
+                        Williams had two earlier misdemeanours.
+                        COMPAS rated Williams medium risk: 6 out of 10.
+                    </p>
+
+                    <p>
+                        Person B is Gregory Lugo.
+                        He crashed his car into another car while drunk, and was
+                        arrested for felony drink-driving.
+                        He also had three earlier drink-driving offences and one
+                        for battery.
+                        COMPAS rated him low risk: 1 out of 10.
+                    </p>
+
+                    <p>
+                        Later, Williams had no further offences.
+                        Lugo went on to be charged with domestic violence
+                        battery
+                        (<xref ref="biblio-propublica-2016" text="custom">Angwin et al., 2016</xref>;
+                        <xref ref="biblio-propublica-data-2016" text="custom">ProPublica, 2016</xref>)
+                    </p>
+                </solution>
+            </exercise>
+
+            <exercise xml:id="ex-misuse-and-misinterpretation-compas-pair-four">
+                <title>Who scores higher? Pair four</title>
+
+                <statement>
+                    <p>
+                        Person A and B were both arrested for theft.
+                        Person A was also found in possession of heroin.
+                        When they were booked into jail, COMPAS gave each a
+                        score from 1 to 10, estimating how likely they were to
+                        commit another crime (a higher score indicates a higher
+                        risk of reoffending).
+                        Judges could use the score to help decide whether to
+                        release them on bail while they waited for trial.
+                        Previous offences:
+                    </p>
+
+                    <ul>
+                        <li>
+                            <p>
+                                <em>Person A:</em> 1 domestic violence
+                                aggravated assault, 1 grand theft, 1 petty
+                                theft, 1 drug trafficking
+                            </p>
+                        </li>
+
+                        <li>
+                            <p>
+                                <em>Person B:</em> 1 petty theft
+                            </p>
+                        </li>
+                    </ul>
+
+                    <p>
+                        Who would you give the higher risk score?
+                        Decide, then pick the person you think COMPAS scored
+                        higher.
+                    </p>
+                </statement>
+
+                <choices>
+                    <choice>
+                        <statement>
+                            <p>
+                                Person A
+                            </p>
+                        </statement>
+
+                        <feedback>
+                            <p>
+                                No, the tool scored the other person higher.
+                            </p>
+                        </feedback>
+                    </choice>
+
+                    <choice correct="yes">
+                        <statement>
+                            <p>
+                                Person B
+                            </p>
+                        </statement>
+
+                        <feedback>
+                            <p>
+                                Yes, the tool scored this person higher.
+                            </p>
+                        </feedback>
+                    </choice>
+                </choices>
+
+                <solution>
+                    <p>
+                        Person A is James Rivelli.
+                        He was arrested for theft, after shoplifting from a CVS
+                        pharmacy.
+                        Heroin was also then found in his car.
+                        He had earlier offences of aggravated assault (domestic
+                        violence), grand theft, petty theft, and drug
+                        trafficking.
+                        COMPAS rated him low risk: 3 out of 10.
+                    </p>
+
+                    <p>
+                        Person B is Robert Cannon.
+                        Cannon was arrested for petty theft.
+                        Cannon had one earlier petty theft.
+                        COMPAS rated Cannon medium risk: 6 out of 10.
+                    </p>
+
+                    <p>
+                        Later, Rivelli was charged after shoplifting about KES
+                        160,000 ($1,000) worth of tools from a Home Depot store.
+                        Cannon had no later offences
+                        (<xref ref="biblio-propublica-2016" text="custom">Angwin et al., 2016</xref>).
+                    </p>
+                </solution>
+            </exercise>
+
+            <p>
+                Four pairs can't show that a tool is unfair.
+                So in 2016, the journalists at ProPublica looked at what
+                happened to more than 7,000 people who'd been scored in Broward
+                County, Florida.
+                They compared the scores to who was arrested again over the next
+                two years, and counted that as reoffending
                 (<xref ref="biblio-propublica-2016" text="custom">Angwin et al., 2016</xref>).
             </p>
 
             <p>
-                ProPublica's main finding was that the score was wrong in
-                different ways for different people.
-                Among Black defendants who didn't go on to be arrested again,
-                45% had been labelled higher risk.
-                Among white defendants it was 23%.
-                White defendants who did go on to reoffend were more likely to
-                have been labelled low risk
-                (<xref ref="biblio-propublica-method-2016" text="custom">Angwin et al., 2016</xref>).
-                Of the people the score flagged as likely to reoffend, 61% were
-                arrested again, and for violent crime it was only 20%
-                (<xref ref="biblio-propublica-2016" text="custom">Angwin et al., 2016</xref>).
+                ProPublica's main finding was that the score made different
+                mistakes for Black and white defendants.
+                <ul>
+                    <li>
+                        <p>
+                            <em>Wrongly rated risky.</em> Of the people who were
+                            not arrested again, 45% of Black defendants had been
+                            rated medium or high risk, compared with 23% of
+                            white defendants.
+                        </p>
+                    </li>
+
+                    <li>
+                        <p>
+                            <em>Wrongly rated safe.</em> Of the people who were
+                            arrested again, 48% of white defendants had been
+                            rated low risk, compared with 28% of Black
+                            defendants
+                            (<xref ref="biblio-propublica-method-2016" text="custom">Angwin et al., 2016</xref>).
+                        </p>
+                    </li>
+                </ul>
+                So the mistakes tended to count against Black defendants, and in
+                favour of white defendants.
+            </p>
+
+            <p>
                 Northpointe said it didn't agree that ProPublica's results were
-                correct.
-                It didn't share its calculations, which it said are
-                proprietary.
+                correct, but haven't shared their calculations, which it said
+                are proprietary.
             </p>
 
             <p>
                 The article is also a story about how scores get used.
-                In Wisconsin, a judge threw out a plea deal and gave a man
-                called Paul Zilly a longer sentence, after seeing a high risk
-                score.
-                The score's own creator, Tim Brennan, then told the court
-                that it shouldn't be the only basis for a decision, and
-                the sentence was cut
+                In Wisconsin, a judge threw out a plea deal and gave a man, Paul
+                Zilliny, a longer sentence after seeing a high risk score.
+                The score's own creator, Tim Brennan, then told the court that
+                it shouldn't be the only basis for a decision, and the sentence
+                was cut
                 (<xref ref="biblio-propublica-2016" text="custom">Angwin et al., 2016</xref>).
-                That's the same point David makes about the Dutch case.
-                The score was meant to be one piece of information.
-            </p>
-
-            <p>
-                David points out that COMPAS is a different case.
-                The people being scored have already been arrested, so the
-                question is about how lenient to be.
-                He says that whether it should be used for that at all is a
-                separate question, and one for another episode.
+                That's the same point David in the Dutch case <ndash/> the score
+                is only meant to indicate a risk.
             </p>
         </subsection>
 
@@ -959,455 +1448,100 @@
 
             <p>
                 What should you do instead?
-                In the episode, David goes back to the post office example from
-                our earlier episode on demystifying data science.
-                If getting the post to the right place were a matter of life
-                or death, you wouldn't replace the human sorters with a
-                machine that's right 90% of the time.
+                Let's go back to the post office example from our earlier
+                episode on demystifying data science.
+                If getting the post to the right place were a matter of life or
+                death, you wouldn't replace the human sorters with a machine
+                that's right 90% of the time.
                 You'd keep the people, and put the machine on top.
                 It costs more, but it's much safer.
-                It might even make the sorters' job easier, because most of
-                the work has already been done.
+                It might even make the sorters' job easier, because most of the
+                work has already been done.
             </p>
 
             <p>
-                He mentions a study where people seemed to check another
-                person's work more carefully than they checked an AI's.
-                He hasn't looked into it properly, and nor have I, so treat it
-                as something to look up.
-                The point he makes from it is that the way you fit AI into a
-                system changes how people behave in that system.
-            </p>
-
-            <p>
-                The part of the conversation that stays with me is at the end.
-                David says there are two sides to <q>do no harm</q>.
-                One is not harming people on purpose, which is in your
-                control.
+                There are two sides to <q>do no harm</q>.
+                One is not harming people on purpose, which is in your control.
+                In these case studies, I've no doubt that the people building
+                the systems were trying to do the right thing.
                 The other is that even when you're trying to do things right,
                 the consequences of what you build can be out of your hands.
-                He says we need AI literacy at every level, from the people who
-                build these systems to their managers and the people who use
-                them.
-                He's honest that he doesn't think the tools exist yet to
-                stop this happening again.
+                We need AI literacy at every level, from the people who build
+                these systems to their managers and the people who use them.
+                The scary question is whether the tools exist yet to stop this
+                happening again.
             </p>
         </subsection>
 
         <subsection xml:id="subsec-misuse-and-misinterpretation-risk-summary">
             <title>Summary</title>
 
-            <ul>
-                <li>
-                    <p>
-                        A score is an estimate of risk, and it isn't a fact about
-                        a person.
-                    </p>
-                </li>
-                <li>
-                    <p>
-                        What matters just as much is what people do next with
-                        the score.
-                    </p>
-                </li>
-                <li>
-                    <p>
-                        Bias in the data can lead to harm that is spread
-                        unevenly.
-                    </p>
-                </li>
-                <li>
-                    <p>
-                        Keeping people in the process, as a second layer, is
-                        safer than handing the decision over.
-                    </p>
-                </li>
-            </ul>
+            <p>
+                <ul>
+                    <li>
+                        <p>
+                            A score is an estimate of risk, and it isn't a fact
+                            about a person.
+                        </p>
+                    </li>
+
+                    <li>
+                        <p>
+                            What matters just as much is what people do next
+                            with the score.
+                        </p>
+                    </li>
+
+                    <li>
+                        <p>
+                            Bias in the data can lead to harm that is spread
+                            unevenly.
+                        </p>
+                    </li>
+
+                    <li>
+                        <p>
+                            Keeping people in the process, as a second layer, is
+                            safer than handing the decision over.
+                        </p>
+                    </li>
+                </ul>
+            </p>
         </subsection>
     </section>
-
     <!-- ============================================================= -->
-    <!-- 3. Podcast: made-up citations                                  -->
-    <!-- ============================================================= -->
-    <section xml:id="sec-misuse-and-misinterpretation-citations">
-        <title>Made-Up Citations</title>
-
-        <introduction xml:id="intro-misuse-and-misinterpretation-citations">
-            <p>
-                Misuse isn't only about scores.
-                It's also about trusting a tool to do something it wasn't built
-                to do.
-                This section comes from another conversation between me and
-                David
-                (<xref ref="biblio-podcast-065" text="custom">Clements and Stern, episode 65, n.d.</xref>).
-                It's about twenty-six minutes long.
-                It's also available at
-                <url href="https://www.idems.international/podcast/065-hallucitations/">idems.international</url>.
-            </p>
-
-            <figure xml:id="fig-misuse-and-misinterpretation-podcast-065">
-                <caption>The IDEMS Podcast, episode 65: Hallucitations</caption>
-                <interactive xml:id="int-misuse-and-misinterpretation-podcast-065"
-                             iframe="https://www.idems.international/podcast-player/3971/065-hallucitations.mp3"
-                             width="100%"
-                             aspect="8:1"/>
-            </figure>
-        </introduction>
-
-        <subsection xml:id="subsec-misuse-and-misinterpretation-hallucitations">
-            <title>Hallucitations</title>
-
-            <p>
-                A hallucitation is what you get when an AI chat tool, such as
-                ChatGPT, is asked for citations and makes them up.
-                It gives you an author's name and the title of a paper, and it
-                all looks right.
-                Then you search for the paper, and it doesn't exist.
-                I've been surprised by how often that happens.
-            </p>
-
-            <p>
-                It has also hurt real people.
-                In the episode I mention a law professor who found that an AI
-                tool had named him in a story about professors who'd abused
-                their students.
-                He'd never been to that school or on that trip.
-                He found it funny at first, and then he realised it was
-                defamation.
-            </p>
-        </subsection>
-
-        <subsection xml:id="subsec-misuse-and-misinterpretation-why-citations">
-            <title>Why does it do this?</title>
-
-            <p>
-                David's explanation is that a tool like ChatGPT is trying to
-                write something that looks like what you want to read.
-                It doesn't understand what it's saying.
-                When you ask for a citation, it puts one together from pieces
-                of text from all over the internet.
-                It isn't searching a list of real cases.
-                Sometimes the pieces make a real citation, and sometimes they
-                don't.
-            </p>
-
-            <p>
-                He thinks the problem can be solved, but not by making the
-                same model bigger.
-                You'd need a design with two layers, where a separate part of
-                the system looks up real sources and doesn't make anything
-                up.
-                He gives another example of two layers working well, where
-                people building an AI maths tutor got better results by
-                first getting the AI to work out the answer, and then using
-                that answer to explain it.
-                David describes it as thinking before you speak.
-            </p>
-
-            <p>
-                So why hasn't it been fixed?
-                David thinks it's about money.
-                Building a more reliable system would be expensive, and the
-                companies don't have a strong reason to do it, unless the
-                cost of the lawsuits gets very large.
-                He says clearly that he isn't arguing for that.
-                He's just describing the incentives.
-            </p>
-        </subsection>
-
-        <subsection xml:id="subsec-misuse-and-misinterpretation-powerless">
-            <title>What about people who can't fight back?</title>
-
-            <p>
-                The people in the stories I mentioned were well known, or
-                had the means to complain.
-                David asks about everyone else.
-                If a made-up statement about you appears, and you don't have
-                a lawyer or a platform, how do you show it's false?
-                And would anyone ever notice?
-                He says he's more worried about this than he is about the
-                robots that people talk about at AI safety summits.
-            </p>
-
-            <p>
-                His answer for now is that people should stay in the role of
-                the critic.
-                You can use the tool, but you should check what comes out, and
-                you're the one who's responsible for it.
-            </p>
-        </subsection>
-
-        <subsection xml:id="subsec-misuse-and-misinterpretation-kenya-courts">
-            <title>Closer to home: Kenya's courts</title>
-
-            <p>
-                Kenya's courts are dealing with the same problem.
-                In 2026, Nairobi Law Monthly reported that several judges had
-                struck out pleadings containing AI-generated text and cases
-                that don't exist.
-                It also reported that the Judiciary is drafting an AI policy
-                and practice directions.
-                The draft was sent to advocates for public participation, and
-                the Law Society of Kenya has invited feedback from its members.
-                It says that advocates who use AI to prepare court documents
-                must say so when they file.
-                They must check every authority they cite, and they mustn't
-                file anything written wholly by an AI tool without proper
-                human review.
-                Judicial officers must treat what an AI gives them as
-                information only
-                (<xref ref="biblio-nlm-2026" text="custom">Muthoni, 2026</xref>).
-            </p>
-
-            <p>
-                That's close to David's advice in the episode. The tool can help, but
-                the person using it is still responsible.
-            </p>
-        </subsection>
-
-        <subsection xml:id="subsec-misuse-and-misinterpretation-citations-summary">
-            <title>Summary</title>
-
-            <ul>
-                <li>
-                    <p>
-                        A tool that writes something that looks right isn't
-                        checking that it is right.
-                    </p>
-                </li>
-                <li>
-                    <p>
-                        Made-up citations have caused real harm, including
-                        defamation, and in Kenya the courts are now writing rules
-                        about them.
-                    </p>
-                </li>
-                <li>
-                    <p>
-                        Better design is possible, but it costs money, so the
-                        incentives matter.
-                    </p>
-                </li>
-                <li>
-                    <p>
-                        For now, the person using the tool is the one who has to
-                        check it.
-                    </p>
-                </li>
-            </ul>
-        </subsection>
-    </section>
-
-    <!-- ============================================================= -->
-    <!-- 4. Illustrative example                                        -->
-    <!-- ============================================================= -->
-    <section xml:id="sec-misuse-and-misinterpretation-worked-example">
-        <title>Try It: Checking an AI's Citations</title>
-
-        <p>
-            Let's try this for ourselves.
-            You'll need an AI assistant, and a way to search for articles,
-            like Google Scholar.
-        </p>
-
-        <ol>
-            <li>
-                <p>
-                    Pick a topic you know a bit about.
-                    Ask the assistant for five sources on it, with authors,
-                    titles and years.
-                </p>
-            </li>
-            <li>
-                <p>
-                    Look up each one.
-                    Does the paper exist?
-                    Is it by those authors, in that year?
-                </p>
-            </li>
-            <li>
-                <p>
-                    If it exists, find out whether it really says what the
-                    assistant said it says.
-                </p>
-            </li>
-            <li>
-                <p>
-                    Write down how many were real, how many were real but
-                    misdescribed, and how many you couldn't find.
-                </p>
-            </li>
-        </ol>
-
-        <p>
-            Please don't put anyone's personal details into the assistant.
-            If you can't find a source, don't assume that's because you
-            searched badly.
-            Try more than one search tool before you decide it doesn't exist.
-        </p>
-    </section>
-
-    <!-- ============================================================= -->
-    <!-- 5. Exercises                                                   -->
+    <!-- 4. Exercises                                                   -->
     <!-- ============================================================= -->
     <exercises xml:id="exercises-misuse-and-misinterpretation">
         <title>Exercises</title>
 
-        <exercise xml:id="ex-misuse-and-misinterpretation-assignment">
-            <title>Assignment: a real example of misuse</title>
-            <statement>
-                <p>
-                    Choose one real example of AI being used in your sector or country, or
-                    a case study from the course.
-                    It could be the SHA means test from this chapter, COMPAS, the Dutch
-                    childcare scandal, or a Kenyan tool such as Amenya, Chat Care, Angaza
-                    Elimu or FarmerAI.
-                    In no more than 750 words, respond to these questions.
-                    <ol>
-                        <li>
-                            What was the AI system meant to do, and how did it work?
-                        </li>
-                        <li>
-                            What went wrong, or what could go wrong?
-                        </li>
-                        <li>
-                            Was it a failure of the model, of the data, or of how people
-                            interpreted the outputs?
-                        </li>
-                        <li>
-                            What was the human cost of this failure, or what could it be?
-                        </li>
-                        <li>
-                            What role should human oversight play in a system like this?
-                        </li>
-                        <li>
-                            What would you recommend, for safer or more responsible use?
-                        </li>
-                        <li>
-                            Does AI get it wrong? Or do we?
-                        </li>
-                    </ol>
-                </p>
-            </statement>
-        </exercise>
-
-        <exercise xml:id="ex-misuse-and-misinterpretation-1">
-            <title>Pick a sector</title>
-            <statement>
-                <p>
-                    So far we've looked at systems where AI caused harm.
-                    But AI is also being used in Kenya in ways that could help a
-                    lot.
-                    Here are some sectors.
-                    <ul>
-                        <li>
-                            <p>
-                                Health, where apps and bots can help people
-                                understand their symptoms (for example
-                                Amenya), or offer mental health support (for
-                                example Chat Care from the Kenya Red Cross).
-                            </p>
-                        </li>
-                        <li>
-                            <p>
-                                Education, such as Angaza Elimu, a classroom tool
-                                for teachers and students.
-                            </p>
-                        </li>
-                        <li>
-                            <p>
-                                Agriculture, where platforms give farmers advice
-                                on crops, weather, pests and prices (for example
-                                FarmerAI).
-                            </p>
-                        </li>
-                        <li>
-                            <p>
-                                Finance, where AI helps to spot fraud (for
-                                example Safaricom's use of machine learning).
-                            </p>
-                        </li>
-                        <li>
-                            <p>
-                                Conservation, where cameras and drones help to
-                                track endangered animals.
-                            </p>
-                        </li>
-                    </ul>
-                    Choose one, and think about these questions.
-                    <ol>
-                        <li>
-                            How could AI help in this sector, in Kenya?
-                        </li>
-                        <li>
-                            What harm could happen if it isn't used properly?
-                        </li>
-                        <li>
-                            Are there measures in place now to prevent that?
-                            If not in Kenya, what's done elsewhere?
-                        </li>
-                        <li>
-                            Where could things go wrong: in the design of the
-                            algorithm, in the data, or in how people read and
-                            use what it says?
-                        </li>
-                        <li>
-                            What would you suggest to prevent the harm?
-                        </li>
-                    </ol>
-                </p>
-            </statement>
-        </exercise>
-
-        <exercise xml:id="ex-misuse-and-misinterpretation-2">
-            <title>An investigator or a care worker?</title>
-            <statement>
-                <p>
-                    Think about a system that flags households as being at
-                    risk, whether of fraud, of missing school fees or of not
-                    being able to pay a health premium.
-                    Think about these questions.
-                    <ol>
-                        <li>
-                            What would happen to a family if an investigator
-                            arrived?
-                            What if a care worker did?
-                        </li>
-                        <li>
-                            Who decides which of them is sent?
-                            Should that person be the one who built the
-                            system?
-                        </li>
-                        <li>
-                            If the system is wrong about some groups more often
-                            than others, which of the two responses is safer?
-                        </li>
-                    </ol>
-                </p>
-            </statement>
-        </exercise>
-
         <exercise xml:id="ex-misuse-and-misinterpretation-3">
             <title>Who carries the errors?</title>
+
             <statement>
                 <p>
-                    David Khaoya says that officials chose to get the
-                    better-off households right, even if that meant the poor
-                    were overcharged.
+                    David Khaoya says that officials chose to get the better-off
+                    households right, even if that meant the poor were
+                    overcharged<fn>I can see the reasoning, as people who are overcharged are more likely
+to complain than people who are undercharged. But the harm isn't equal.
+For a poor household, being overcharged can mean losing hospital cover,
+and not everyone is able to appeal.</fn>.
                     Every model makes mistakes.
                     Think about these questions.
                     <ol>
                         <li>
-                            If a model had to be wrong about someone, who
-                            should it be wrong about, and why?
+                            If a model had to be wrong about someone, who should
+                            it be wrong about, and why?
                         </li>
+
                         <li>
                             Who should decide, and how would the public know?
                         </li>
+
                         <li>
-                            Would your answer change if the cost of being
-                            wrong was different, say a small bill instead of
-                            being turned away from treatment?
+                            Would your answer change if the cost of being wrong
+                            was different, say a small bill instead of being
+                            turned away from treatment?
                         </li>
                     </ol>
                 </p>
@@ -1416,13 +1550,14 @@
 
         <exercise xml:id="ex-misuse-and-misinterpretation-4">
             <title>Is KES 650 ($4) a lot?</title>
+
             <statement>
                 <p>
-                    SHA says that 92% of informal households are assessed at
-                    KES 850 ($5) a month or less.
-                    Grace, the community health promoter, says that KES 650
-                    can be a tenth of income or more for people below the
-                    poverty line.
+                    SHA says that 92% of informal households are assessed at KES
+                    850 ($5) a month or less.
+                    Grace, the community health promoter, says that KES 650 can
+                    be a tenth of income or more for people below the poverty
+                    line.
                     The premium is 2.75% of the income the formula predicts.
                     What monthly income does a KES 650 premium assume?
                     How can both statements be true?
@@ -1435,6 +1570,7 @@
 
         <exercise xml:id="ex-misuse-and-misinterpretation-5">
             <title>What makes an appeal real?</title>
+
             <statement>
                 <p>
                     Florence's request for a review was turned down by an
@@ -1442,18 +1578,19 @@
                     Think about these questions.
                     <ol>
                         <li>
-                            What would an appeals process need, for you to
-                            trust it?
+                            What would an appeals process need, for you to trust
+                            it?
                         </li>
+
                         <li>
                             Think about the person who might use it.
                             What might stop them?
-                            Think about cost, time, and what they'd need to
-                            know first.
+                            Think about cost, time, and what they'd need to know
+                            first.
                         </li>
+
                         <li>
-                            Who should read the appeals, a person or a
-                            machine?
+                            Who should read the appeals, a person or a machine?
                         </li>
                     </ol>
                 </p>
@@ -1462,34 +1599,68 @@
 
         <exercise xml:id="ex-misuse-and-misinterpretation-6">
             <title>A second layer</title>
+
             <statement>
                 <p>
-                    David says that if the post were a matter of life or
-                    death, you'd keep the human sorters and put the machine on
-                    top.
                     Pick a decision in your own sector that an AI tool could
                     help with.
                     Describe the two layers.
-                    What would the people do, what would the tool do, and
-                    what would they do when they disagree?
+                    What would the people do, what would the tool do, and what
+                    would they do when they disagree?
                 </p>
             </statement>
         </exercise>
 
         <exercise xml:id="ex-misuse-and-misinterpretation-7">
-            <title>What did you find?</title>
-            <statement>
-                <p>
-                    In the Try It, how many of the assistant's sources were real,
-                    and how many said what it claimed?
-                    How did it sound when it was wrong?
-                    Would you have noticed if you hadn't checked?
-                </p>
-            </statement>
+            <title>Checking an AI's Citations</title>
+
+            <p>
+                The assistant can make up sources, and it can misdescribe real
+                ones.
+                This exercise is about checking whether the sources it gives you
+                are real, and whether they say what the assistant says they say.
+                <ol>
+                    <li>
+                        <p>
+                            Pick a topic you know a bit about.
+                            Ask the assistant for five sources on it, with
+                            authors, titles and years.
+                        </p>
+                    </li>
+
+                    <li>
+                        <p>
+                            Look up each one.
+                            Does the paper exist?
+                            Is it by those authors, in that year?
+                        </p>
+                    </li>
+
+                    <li>
+                        <p>
+                            If it exists, find out whether it really says what
+                            the assistant said it says.
+                        </p>
+                    </li>
+
+                    <li>
+                        <p>
+                            Write down how many were real, how many were real
+                            but misdescribed, and how many you couldn't find.
+                        </p>
+                    </li>
+                </ol>
+                Please don't put anyone's personal details into the assistant.
+                If you can't find a source, don't assume that's because you
+                searched badly.
+                Try more than one search tool before you decide it doesn't
+                exist.
+            </p>
         </exercise>
 
         <exercise xml:id="ex-misuse-and-misinterpretation-8">
             <title>A note to SHA</title>
+
             <statement>
                 <p>
                     Imagine you've been asked to advise SHA after the
@@ -1497,40 +1668,157 @@
                     Write a short note, no more than a page, saying what you
                     would change first, and why.
                     Say which of these problems your changes would fix: the
-                    data, the way the score was designed, or the way people
-                    read and used it.
+                    data, the way the score was designed, or the way people read
+                    and used it.
                 </p>
             </statement>
         </exercise>
 
-        <exercise xml:id="ex-misuse-and-misinterpretation-9">
-            <title>Registered or covered?</title>
+        <exercise xml:id="ex-misuse-and-misinterpretation-assignment">
+            <title>A real example of misuse</title>
+
             <statement>
                 <p>
-                    The President said that 33.7 million Kenyans are registered
-                    with SHA.
-                    SHA's own report shows about 4.78 million active
-                    contributors.
+                    Choose one real example of AI being used in your sector or
+                    country, or a case study from the course.
+                    It could be the SHA means test from this chapter, COMPAS,
+                    the Dutch childcare scandal, or a Kenyan tool such as
+                    Amenya, Chat Care, Angaza Elimu, or FarmerAI.
+                    <ol>
+                        <li>
+                            What was the AI system meant to do, and how did it
+                            work?
+                        </li>
+
+                        <li>What went wrong, or what could go wrong?</li>
+                        <li>
+                            Was it a failure of the model, of the data, or of
+                            how people interpreted the outputs?
+                        </li>
+
+                        <li>
+                            What was the human cost of this failure, or what
+                            could it be?
+                        </li>
+
+                        <li>
+                            What role should human oversight play in a system
+                            like this?
+                        </li>
+
+                        <li>
+                            What would you recommend, for safer or more
+                            responsible use?
+                        </li>
+
+                        <li>Does AI get it wrong? Or do we?</li>
+                    </ol>
+                </p>
+            </statement>
+        </exercise>
+
+        <exercise xml:id="ex-misuse-and-misinterpretation-1">
+            <title>Pick a sector</title>
+
+            <statement>
+                <p>
+                    So far we've looked at systems where AI caused harm.
+                    But AI is also being used in Kenya in ways that could help a
+                    lot.
+                    Here are some sectors.
+                    <ul>
+                        <li>
+                            <p>
+                                Health, where apps and bots can help people
+                                understand their symptoms (for example Amenya),
+                                or offer mental health support (for example Chat
+                                Care from the Kenya Red Cross).
+                            </p>
+                        </li>
+
+                        <li>
+                            <p>
+                                Education, such as Angaza Elimu, a classroom
+                                tool for teachers and students.
+                            </p>
+                        </li>
+
+                        <li>
+                            <p>
+                                Agriculture, where platforms give farmers advice
+                                on crops, weather, pests and prices (for example
+                                FarmerAI).
+                            </p>
+                        </li>
+
+                        <li>
+                            <p>
+                                Finance, where AI helps to spot fraud (for
+                                example Safaricom's use of machine learning).
+                            </p>
+                        </li>
+
+                        <li>
+                            <p>
+                                Conservation, where cameras and drones help to
+                                track endangered animals.
+                            </p>
+                        </li>
+                    </ul>
+                    Choose one, and think about these questions.
+                    <ol>
+                        <li>How could AI help in this sector, in Kenya?</li>
+                        <li>
+                            What harm could happen if it isn't used properly?
+                        </li>
+
+                        <li>
+                            Are there measures in place now to prevent that?
+                            If not in Kenya, what's done elsewhere?
+                        </li>
+
+                        <li>
+                            Where could things go wrong: in the design of the
+                            algorithm, in the data, or in how people read and
+                            use what it says?
+                        </li>
+
+                        <li>What would you suggest to prevent the harm?</li>
+                    </ol>
+                </p>
+            </statement>
+        </exercise>
+
+        <exercise xml:id="ex-misuse-and-misinterpretation-2">
+            <title>An investigator or a care worker?</title>
+
+            <statement>
+                <p>
+                    Think about a system that flags households as being at risk,
+                    whether of fraud, of missing school fees or of not being
+                    able to pay a health premium.
                     Think about these questions.
                     <ol>
                         <li>
-                            Why can't we divide one number by the other to find
-                            out how many people have cover?
+                            What would happen to a family if an investigator
+                            arrived?
+                            What if a care worker did?
                         </li>
+
                         <li>
-                            What number would you ask SHA for?
+                            Who decides which of them is sent?
+                            Should that person be the one who built the system?
                         </li>
+
                         <li>
-                            Find a headline number from your own work or
-                            community that could be read in more than one way.
-                            What does it count, and what does it leave out?
+                            If the system is wrong about some groups more often
+                            than others, which of the two responses is safer?
                         </li>
                     </ol>
                 </p>
             </statement>
         </exercise>
     </exercises>
-
     <!-- ============================================================= -->
     <!-- Sources                                                        -->
     <!-- ============================================================= -->
@@ -1538,106 +1826,139 @@
         <title>Sources</title>
 
         <biblio type="raw" xml:id="biblio-lighthouse-2026">
-            Lighthouse Reports (2026). How we investigated Kenya's AI means
-            testing system. 4 May 2026. Methodology for the investigation
-            <q>Hiding behind AI</q>, published with Africa Uncensored and The
-            Guardian.
+            Lighthouse Reports (2026).
+            How we investigated Kenya's AI means testing system.
+            4 May 2026.
+            Methodology for the investigation <q>Hiding behind AI</q>, published
+            with Africa Uncensored and The Guardian.
             <url href="https://www.lighthousereports.com/methodology/how-we-investigated-kenyas-ai-means-testing-system/"/>.
         </biblio>
 
         <biblio type="raw" xml:id="biblio-africacheck-2026">
-            Africa Check (2026). What does it mean to be <q>on SHA</q>? A guide
-            to Kenya's new health system. 25 November 2026. We read the full
-            article. It reports figures from the President's address, SHA's
-            impact report and the Mini DHS, and we haven't opened those.
+            Africa Check (2026).
+            What does it mean to be <q>on SHA</q>?
+            A guide to Kenya's new health system.
+            25 November 2026.
+            We read the full article.
+            It reports figures from the President's address, SHA's impact report
+            and the Mini DHS, and we haven't opened those.
             <url href="https://africacheck.org/fact-checks/blog/what-does-it-mean-be-sha-guide-kenyas-new-health-system"/>.
         </biblio>
 
         <biblio type="raw" xml:id="biblio-au-2026">
-            Africa Uncensored (2026). Error by design: how SHA's AI system is
-            failing Kenyans. May 2026.
+            Africa Uncensored (2026).
+            Error by design: how SHA's AI system is failing Kenyans.
+            May 2026.
             <url href="https://africauncensored.online/blog/2026/05/05/sha-failing-kenyans/"/>.
         </biblio>
 
         <biblio type="raw" xml:id="biblio-ev-2026">
-            Eastleigh Voice (2026). Africa Uncensored maintains SHA dodged key
-            questions on means-testing model. 7 May 2026.
+            Eastleigh Voice (2026).
+            Africa Uncensored maintains SHA dodged key questions on
+            means-testing model.
+            7 May 2026.
             <url href="https://eastleighvoice.co.ke/news/345834/africa-uncensored-maintains-sha-dodged-key-questions-on-meanstesting-model"/>.
         </biblio>
 
         <biblio type="raw" xml:id="biblio-citizen-2026">
-            Nyambura, M. (2026). SHA defends means-testing tool amid scrutiny
-            over healthcare premiums. Citizen Digital, 7 May 2026.
+            Nyambura, M.
+            (2026).
+            SHA defends means-testing tool amid scrutiny over healthcare
+            premiums.
+            Citizen Digital, 7 May 2026.
             <url href="https://citizen.digital/article/sha-defends-means-testing-tool-amid-scrutiny-over-healthcare-premiums-n382203"/>.
         </biblio>
 
         <biblio type="raw" xml:id="biblio-kenyans-2024">
-            Mito, W. (2024). Factors govt will consider to determine 2.75%
-            health insurance deductions for Kenyans in informal sector.
+            Mito, W.
+            (2024).
+            Factors govt will consider to determine 2.75% health insurance
+            deductions for Kenyans in informal sector.
             Kenyans.co.ke, 7 March 2024.
             <url href="https://www.kenyans.co.ke/news/98357-factors-govt-will-consider-determine-275-health-insurance-deductions-kenyans-informal"/>.
         </biblio>
 
         <biblio type="raw" xml:id="biblio-kenyans-2026">
-            Amunga, M. (2026). SHA details how Kenyans can get cover despite
-            struggling to pay premiums. Kenyans.co.ke, 26 October 2026.
+            Amunga, M.
+            (2026).
+            SHA details how Kenyans can get cover despite struggling to pay
+            premiums.
+            Kenyans.co.ke, 26 October 2026.
             <url href="https://kenyans.co.ke/news/128877-sha-details-how-kenyans-can-get-cover-despite-struggling-pay-premiums"/>.
         </biblio>
 
         <biblio type="raw" xml:id="biblio-capital-2026">
-            Wakaya, J. (2026). Court rebukes govt over hurried SHIF rollout,
-            demands quarterly progress reports. Capital FM, March 2026
-            (reprinted by AllAfrica, 25 March 2026).
+            Wakaya, J.
+            (2026).
+            Court rebukes govt over hurried SHIF rollout, demands quarterly
+            progress reports.
+            Capital FM, March 2026 (reprinted by AllAfrica, 25 March 2026).
             <url href="https://allafrica.com/stories/202603250104.html"/>.
         </biblio>
 
         <biblio type="raw" xml:id="biblio-propublica-2016">
-            Angwin, J., Larson, J., Mattu, S. and Kirchner, L. (2016). Machine
-            bias. ProPublica, 23 May 2016.
+            Angwin, J., Larson, J., Mattu, S.
+            and Kirchner, L.
+            (2016).
+            Machine bias.
+            ProPublica, 23 May 2016.
             <url href="https://www.propublica.org/article/machine-bias-risk-assessments-in-criminal-sentencing"/>.
         </biblio>
 
         <biblio type="raw" xml:id="biblio-propublica-method-2016">
-            Angwin, J., Larson, J., Mattu, S. and Kirchner, L. (2016). How we
-            analyzed the COMPAS recidivism algorithm. ProPublica, 23 May 2016.
+            Angwin, J., Larson, J., Mattu, S.
+            and Kirchner, L.
+            (2016).
+            How we analyzed the COMPAS recidivism algorithm.
+            ProPublica, 23 May 2016.
             <url href="https://www.propublica.org/article/how-we-analyzed-the-compas-recidivism-algorithm"/>.
         </biblio>
 
         <biblio type="raw" xml:id="biblio-nlm-2026">
-            Muthoni, D. (2026). Judiciary moves to regulate AI in courts over
-            AI-generated filings. Nairobi Law Monthly, 28 May 2026.
+            Muthoni, D.
+            (2026).
+            Judiciary moves to regulate AI in courts over AI-generated filings.
+            Nairobi Law Monthly, 28 May 2026.
             <url href="https://nairobilawmonthly.com/judiciary-moves-to-regulate-ai-in-courts-over-ai-generated-filings/"/>.
         </biblio>
 
         <biblio type="raw" xml:id="biblio-amnesty-2021">
-            Amnesty International (2021). Xenophobic machines: Discrimination
-            through unregulated use of algorithms in the Dutch childcare
-            benefits scandal. 25 October 2021 (EUR 35/4686/2021). It describes
-            the tax authority's risk classification model, which used
-            nationality as a risk factor, and says families were left with
+            Amnesty International (2021).
+            Xenophobic machines: Discrimination through unregulated use of
+            algorithms in the Dutch childcare benefits scandal.
+            25 October 2021 (EUR 35/4686/2021).
+            It describes the tax authority's risk classification model, which
+            used nationality as a risk factor, and says families were left with
             debt, unemployment, evictions, divorces and broken homes (pages 6
-            and 13). We did not find suicides reported in it.
+            and 13).
+            We did not find suicides reported in it.
             <url href="https://www.amnesty.org/en/documents/eur35/4686/2021/en/"/>.
         </biblio>
 
         <biblio type="raw" xml:id="biblio-dutchnews-2024">
-            DutchNews.nl (2024). Childcare benefit report slams failings which
-            ruined lives. 26 February 2024. On the parliamentary inquiry
-            report Blind voor mens en recht. It says over 1,600 children of
-            affected parents were removed from their homes, and that marriages
-            broke up. No byline is shown.
+            DutchNews.nl (2024).
+            Childcare benefit report slams failings which ruined lives.
+            26 February 2024.
+            On the parliamentary inquiry report Blind voor mens en recht.
+            It says over 1,600 children of affected parents were removed from
+            their homes, and that marriages broke up.
+            No byline is shown.
             <url href="https://www.dutchnews.nl/2024/02/childcare-benefit-report-slams-failings-which-ruined-lives"/>.
         </biblio>
 
         <biblio type="raw" xml:id="biblio-podcast-021">
-            Clements, L. and Stern, D. The IDEMS Podcast, episode 21: Where
-            Things Have Gone Wrong with AI. Release date to be confirmed.
+            Clements, L.
+            and Stern, D.
+            The IDEMS Podcast, episode 21: Where Things Have Gone Wrong with AI.
+            2023.
             <url href="https://www.idems.international/podcast/021-where-things-have-gone-wrong-with-ai/"/>.
         </biblio>
 
         <biblio type="raw" xml:id="biblio-podcast-065">
-            Clements, L. and Stern, D. The IDEMS Podcast, episode 65:
-            Hallucitations. Release date to be confirmed.
+            Clements, L.
+            and Stern, D.
+            The IDEMS Podcast, episode 65: Hallucitations.
+            2023.
             <url href="https://www.idems.international/podcast/065-hallucitations/"/>.
         </biblio>
     </references>

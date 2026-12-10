@@ -18,9 +18,9 @@
     <introduction xml:id="intro-illusion-of-autonomy">
         <p>
             Imagine walking into a shop, picking up what you want, and walking
-            out again.
-            There's no till, no queue and no card to tap.
-            The receipt turns up on your phone.
+            out again without any queues or checkouts (...legally!).
+            The receipt turns up on your phone after you've left the shop, and
+            you're charged automatically.
             When Amazon opened its first shop like this in Seattle in January
             2018, the New York Times called it a store of the future
             (<xref ref="biblio-kuow-2024" text="custom">Denkmann and Cowan, 2024</xref>).
@@ -29,24 +29,23 @@
         <p>
             The idea was that cameras and AI would work out what you'd picked
             up, and charge your account.
-            No people needed.
             Then, in 2024, reports said that wasn't the whole story.
         </p>
 
         <p>
-            This chapter is about the gap between how AI looks and how it
-            works.
+            This chapter is about the gap between how AI <em>looks</em> and how
+            it <em>works</em>.
             A lot of systems look as though they run by themselves.
             Behind many of them there are people labelling data and correcting
-            answers, often a long way away, where nobody can see them.
+            answers, often far enough way that where nobody can see them.
             We saw one version of that in the last chapter.
             Here we look at another, and ask what it means for a system to be
             called <q>autonomous</q> at all.
         </p>
-
         <!-- Draft objectives: revise once the rest of the chapter is written. -->
         <objectives>
             <title>By the end of this chapter you should be able to</title>
+
             <ol>
                 <li>
                     <p>
@@ -54,19 +53,22 @@
                         why it's often misunderstood.
                     </p>
                 </li>
+
                 <li>
                     <p>
-                        Describe how human labour is used to train, monitor and
+                        Describe how human labour is used to train, monitor, and
                         correct AI tools, and give examples of humans in the
                         loop.
                     </p>
                 </li>
+
                 <li>
                     <p>
-                        Reflect on the social, emotional and economic
+                        Reflect on the social, emotional, and economic
                         consequences of hidden human labour.
                     </p>
                 </li>
+
                 <li>
                     <p>
                         Weigh up the ethics of AI systems that look autonomous
@@ -77,7 +79,6 @@
             </ol>
         </objectives>
     </introduction>
-
     <!-- ============================================================= -->
     <!-- 1. Case study                                                  -->
     <!-- ============================================================= -->
@@ -91,9 +92,10 @@
                 Amazon opened its first Amazon Go shop to the public in Seattle
                 on 22 January 2018
                 (<xref ref="biblio-kuow-2024" text="custom">Denkmann and Cowan, 2024</xref>).
-                The idea was simple.
-                Cameras would register what you picked up, and charge it to
-                your account as you left
+                The idea was simple: You scan your phone on the way in, pick up
+                what you want, and leave.
+                Cameras would register what you picked up, and charge it to your
+                account as you left
                 (<xref ref="biblio-kuow-2024" text="custom">Denkmann and Cowan, 2024</xref>).
                 Wikipedia describes it as a mix of computer vision, deep
                 learning and sensors, with cameras in the ceiling and weight
@@ -102,13 +104,15 @@
             </p>
 
             <p>
-                The technology was called Just Walk Out.
-                In 2020, Amazon began offering it to other retailers, and in March 2021 it opened its first Just Walk Out shop in
-                London, an Amazon Fresh
+                The technology was called <em>Just Walk Out</em>.
+                In 2020, Amazon began offering it to other retailers, and in
+                March 2021 it opened its first Just Walk Out shop in London, an
+                Amazon Fresh
                 (<xref ref="biblio-amazon-go-wikipedia" text="custom">Wikipedia, n.d.</xref>).
                 For shoppers, the attraction was obvious, because there were no
-                queues.
-                For Amazon, it was a showpiece for AI.
+                queues <ndash/> and there's the novelty of it too!
+                For Amazon, that was the point as well, because the shops were a
+                showpiece for AI.
             </p>
         </subsection>
 
@@ -121,20 +125,12 @@
                 According to the reporting, a team of about 1,000 workers in
                 India reviewed camera footage to confirm what people had bought
                 (<xref ref="biblio-kuow-2024" text="custom">Denkmann and Cowan, 2024</xref>).
-            </p>
-
-            <p>
-                He also reported that in 2022, about 700 out of every 1,000
-                sales were reviewed by people.
+                In fact in 2022, about 700 out of every 1,000 sales were
+                reviewed by a human.
                 Some of those reviews were only because someone had picked an
                 item up and put it back.
-                Even so, Wayt said there were far more reviews than Amazon
-                would have liked
-                (<xref ref="biblio-kuow-2024" text="custom">Denkmann and Cowan, 2024</xref>).
-            </p>
-
-            <p>
-                There was a clue for customers.
+                Even so, Wayt said there were far more reviews than Amazon would
+                have liked.
                 Sometimes the receipt arrived hours after you'd left the shop.
                 That delay came from a reviewer double-checking the camera
                 footage
@@ -146,8 +142,8 @@
             <title>Amazon's reply</title>
 
             <p>
-                Amazon disputed this.
-                It called the claims <q>misleading and inaccurate</q>.
+                Amazon disputed this, calling it
+                <q>misleading and inaccurate</q>.
                 Its position is that human verification happened after the
                 initial point of sale in the shop, and that the workers were
                 only training the AI so it would become more accurate
@@ -170,9 +166,9 @@
                 <q>no people needed</q>.
                 What they disagree about is how much of that work was happening
                 as you shopped, and how much was training for later.
-                We don't know how much, and we haven't found any account of
-                what these workers were paid, or what their working conditions
-                were like.
+                We don't know how much, and we haven't found any account of what
+                these workers were paid, or what their working conditions were
+                like.
                 So we can't say anything about that here.
             </p>
         </subsection>
@@ -186,9 +182,8 @@
                 tech industry, especially in start-ups that rely on showy
                 technology to win investors.
                 Benjamin Shestakofsky, a sociologist at the University of
-                Pennsylvania who studies how start-ups work, told KUOW that
-                the work is usually outsourced to countries where wages are
-                lower
+                Pennsylvania who studies how start-ups work, told KUOW that the
+                work is usually outsourced to countries where wages are lower
                 (<xref ref="biblio-kuow-2024" text="custom">Denkmann and Cowan, 2024</xref>).
             </p>
 
@@ -212,24 +207,22 @@
                 Amazon confirmed that it was laying off US staff who worked on
                 installing Just Walk Out in new shops, and on supporting it
                 (<xref ref="biblio-kuow-2024" text="custom">Denkmann and Cowan, 2024</xref>).
-                It also announced plans to replace it with Dash Carts, which
-                are smart shopping carts, in its Amazon Fresh shops
+                It also announced plans to replace it with <em>Dash Carts</em>,
+                which are smart shopping carts, in its Amazon Fresh shops
                 (<xref ref="biblio-amazon-go-wikipedia" text="custom">Wikipedia, n.d.</xref>).
             </p>
 
             <p>
-                Then, on 27 January 2026, Amazon announced that it was closing
-                its physical Amazon Go and Amazon Fresh shops.
+                On 27 January 2026, Amazon announced that it was closing its
+                physical Amazon Go and Amazon Fresh shops.
                 It told Axios that this meant 57 Fresh shops and 15 Go shops,
                 most of them closing on 1 February.
-                It said it hadn't yet created a distinctive customer
-                experience with the right economics to grow at scale.
+                It said it hadn't yet created a distinctive customer experience
+                with the right economics to grow at scale.
                 Just Walk Out carries on in other companies' premises, like
                 concession stands at sports stadiums
                 (<xref ref="biblio-axios-2026" text="custom">Axios, 2026</xref>;
                 <xref ref="biblio-techcrunch-amazon-2026" text="custom">TechCrunch, 2026</xref>).
-                We haven't seen anything that says the closures were because of
-                the human review.
             </p>
         </subsection>
 
@@ -237,10 +230,11 @@
             <title>What the case shows</title>
 
             <p>
-                Whatever the number, both sides agree that people were involved, so
-                the story that no people were needed wasn't quite true.
-                People were part of the system. They trained it, and they checked and
-                corrected its work.
+                Whatever the number, both sides agree that people were involved,
+                so the story that <em>no</em> people were needed wasn't quite
+                true.
+                People were part of the system.
+                They trained it, and they checked and corrected its work.
                 That's the human in the loop from Chapter 1.
                 What changes from system to system is whether you can see them.
             </p>
@@ -261,7 +255,6 @@
             </p>
         </subsection>
     </section>
-
     <!-- ============================================================= -->
     <!-- 2. Podcast                                                     -->
     <!-- ============================================================= -->
@@ -271,8 +264,10 @@
         <introduction>
             <p>
                 The ideas in this section come from a conversation between me
-                and David Stern, from the IDEMS Podcast
-                (<xref ref="biblio-podcast-054" text="custom">Clements and Stern, episode 54, n.d.</xref>).
+                and David Stern, from the IDEMS Podcast on the article on
+                <em>Just Walk Out</em><fn>Note that this was recorded in 2024,
+                before Amazon announced that it was closing its physical shops.</fn>
+                (<xref ref="biblio-podcast-054" text="custom">Clements and Stern, episode 54, 2024</xref>).
                 It's about half an hour long.
                 It starts with Amazon's shops, and ends up somewhere else, which
                 is how most of our conversations go.
@@ -281,11 +276,12 @@
             </p>
 
             <figure xml:id="fig-illusion-of-autonomy-podcast">
-                <caption>The IDEMS Podcast, episode 54: Beyond the Hype, The Reality of AI-Powered Shops</caption>
-                <interactive xml:id="int-illusion-of-autonomy-podcast"
-                             iframe="https://www.idems.international/podcast-player/3836/054-beyond-the-hype-the-reality-of-ai-powered-shops.mp3"
-                             width="100%"
-                             aspect="8:1"/>
+                <caption>
+                    The IDEMS Podcast, episode 54: Beyond the Hype, The Reality
+                    of AI-Powered Shops
+                </caption>
+
+                <interactive xml:id="int-illusion-of-autonomy-podcast" iframe="https://www.idems.international/podcast-player/3836/054-beyond-the-hype-the-reality-of-ai-powered-shops.mp3" width="100%" aspect="8:1"/>
             </figure>
         </introduction>
 
@@ -297,19 +293,17 @@
                 them Indian-powered shops.
                 His understanding is that although there was a bit of AI
                 involved, it was mostly about moving the cashiers somewhere
-                else, to a processing unit where people watched videos in
-                India.
-                That has a lot less glitz than <q>AI-powered</q>, and as I
-                said, they weren't going to put it on the poster.
+                else, to a processing unit where people watched videos in India.
+                That has a lot less glitz than <q>AI-powered</q>, and as I said,
+                they weren't going to put it on the poster.
                 (This is his understanding, and as we've seen, Amazon disputes
                 how much of it is true.)
             </p>
 
             <p>
-                David's wider point is that almost all AI relies on a huge,
-                hidden human workforce, who do the coding and help the AI to learn.
-                That's what we saw with the Kenyan workers in the last
-                chapter.
+                Almost all AI relies on a huge, hidden human workforce, who do
+                the coding and help the AI to learn.
+                That's what we saw with the Kenyan workers in the last chapter.
             </p>
         </subsection>
 
@@ -317,21 +311,21 @@
             <title>Phygital: M-Pesa</title>
 
             <p>
-                David's example of technology doing it differently is M-Pesa.
-                Remember, M-Pesa is the mobile money service from Kenya.
-                His argument is that in a high-resource environment, people
-                think of technology as a way to remove humans.
+                Some technology does it differently.
+                For example, take M-Pesa, the mobile money service from Kenya.
+                Arguably, in a high-resource environment, people think of
+                technology as a way to remove humans.
                 In low-resource environments, powerful technology tends to
                 create jobs.
             </p>
 
             <p>
-                His version of the M-Pesa story goes like this.
-                People in cities sent money home to relatives in rural areas,
-                and many carried it back on buses.
+                In Kenya, and elsewhere, it is common for people in cities to
+                send money home to relatives in rural areas.
+                Many people used to carry it back on buses.
                 That was dangerous, and buses were hijacked because they were
                 carrying so much cash.
-                Some people found a different way.
+                So, people found a different way.
                 They bought a phone for their family in the village, and sent
                 credit for it.
                 The family could then charge neighbours to use the phone, so the
@@ -340,22 +334,24 @@
 
             <p>
                 Someone noticed this and formalised it.
-                You could take your phone to an M-Pesa agent, pay a tiny fee,
+                Now, you can take your phone to an M-Pesa agent, pay a tiny fee,
                 and put money into your phone, or take it out again.
-                Pesa is the Swahili word for money, and M is for mobile.
-                David says anywhere you go across Africa now, the shops you see
-                most are M-Pesa shops, where people make a living from offering
-                these services.
-                (This is David's account, and we haven't checked it against
-                other sources.)
+                All across Kenya are M-Pesa agents and shops where people make a
+                living from offering these services.
             </p>
 
-            <p>
-                David uses the word <term>phygital</term> for this, meaning
-                physical as well as digital.
-                A phygital technology builds people into the system in a way
-                that you can see.
-            </p>
+            <definition xml:id="def-phygital">
+                <title>Phygital</title>
+
+                <statement>
+                    <p>
+                        <term>Phygital</term> is a portmanteau of
+                        <em>physical</em> and <em>digital</em>.
+                        A phygital technology builds people into the system in a
+                        way that you can see.
+                    </p>
+                </statement>
+            </definition>
 
             <insight>
                 <p>
@@ -363,58 +359,87 @@
                     human interaction and visible jobs than it removes, or
                     whether it moves them out of sight.
                 </p>
-            </insight>
 
-            <p>
-                By that test, M-Pesa is a good example, and, if the reports are
-                right, a shop where the cashier's job has been moved to a video
-                review team in another country isn't.
-                David gives a smaller example.
-                He had a two-minute chat with a cashier about a lot of
-                anchovies, and it left him feeling happy.
-                He argues that a good phygital idea creates more human
-                interaction than it removes.
-            </p>
+                <p>
+                    By this test, M-Pesa is a good example, and, if the reports
+                    are right, a shop where the cashier's job has been moved to
+                    a video review team in another country isn't.
+                    A good phygital idea creates more human interaction than it
+                    removes.
+                </p>
+            </insight>
         </subsection>
 
         <subsection xml:id="subsec-illusion-of-autonomy-ethics">
             <title>Is it ethical?</title>
 
             <p>
-                David is clear about his view.
-                He thinks employing people to watch videos in India, because
-                it's cheaper than employing cashiers in San Francisco or
-                London, is unethical.
-                He thinks those cashier jobs should be created where the shops
-                are.
+                David is clear about his view in the podcast.
+                He thinks employing people in India to watch videos, because
+                it's cheaper than employing cashiers in San Francisco or London,
+                is unethical.
             </p>
 
             <p>
-                But he doesn't want to be too hard on Amazon.
-                His reasoning is that they were trying to push the boundaries of
-                technology, found out that the technology wasn't where they
-                thought it was, and then stopped.
-                As he puts it, it's not their fault that AI has made promises it
-                couldn't yet keep.
+                That raises three separate questions, and it helps to keep them
+                apart.
+                <ul>
+                    <li>
+                        <p>
+                            Was it wrong to use workers in another country?
+                        </p>
+                    </li>
+
+                    <li>
+                        <p>
+                            Was it wrong to present the shops as automated?
+                        </p>
+                    </li>
+
+                    <li>
+                        <p>
+                            Was it wrong to try and then stop?
+                        </p>
+                    </li>
+                </ul>
             </p>
 
             <p>
-                I asked David what the incentive is for a company to keep
-                people, when people are expensive and software, once it's
-                built, isn't.
-                His answer is that good business isn't about maximising short-term
-                profit. If a company offers good service and is still profitable, it
-                can win out over time.
-                He adds that he doesn't think it will play out well in the short
-                term, because short-term profit is seen as more important than
-                long-term market share.
+                It wasn't wrong to use workers in another country by itself.
+                Working for a global company can be a good job.
+                What matters is whether those workers were paid and treated
+                fairly, and whether anyone knew they were there.
+                We don't know much about either.
+                The reports tell us how many people did the work, but they don't
+                tell us what the workers were paid or what their jobs were like.
             </p>
 
             <p>
-                He's also confident that over a few hundred years we'll be able to
-                build technology that can do what Amazon was trying to do.
-                But he says that the tools we have now are very powerful, and that
-                we don't want a society where humans don't interact.
+                Presenting the shops as automated is a different problem.
+                Shoppers were told that computers were doing the work.
+                But, according to the reports, about 700 out of every 1,000
+                sales in 2022 were reviewed by a person.
+                Amazon disputes that, and says the system is mostly automated.
+                If the reports are right, there's a gap between what shoppers
+                were told and what happened.
+                That's the illusion of autonomy.
+            </p>
+
+            <p>
+                Whether it was wrong to try and then stop is a complex issue.
+                We don't want to be too hard on Amazon here <ndash/> they were
+                trying to push the boundaries of technology, found out the
+                technology wasn't where they thought it was, and then stopped.
+                As David puts it, it's not their fault that AI has made promises
+                it couldn't yet keep.
+            </p>
+
+            <p>
+                Amazon did close its Go and Fresh shops in 2026, though Just
+                Walk Out carries on in other companies' premises.
+                So it did stop in some places but not others.
+                You might disagree with David on any of these.
+                Which of the three troubles you most?
             </p>
         </subsection>
 
@@ -428,6 +453,7 @@
                         label data, check answers and fix mistakes.
                     </p>
                 </li>
+
                 <li>
                     <p>
                         Amazon's Just Walk Out was reported to rely heavily on
@@ -435,18 +461,21 @@
                         Amazon disputes how much.
                     </p>
                 </li>
+
                 <li>
                     <p>
-                        Hiding human work can make a company look more
-                        valuable, and makes the work easier to underpay.
+                        Hiding human work can make a company look more valuable,
+                        and makes the work easier to underpay.
                     </p>
                 </li>
+
                 <li>
                     <p>
                         A phygital technology, like M-Pesa, builds visible jobs
                         and human contact into the system.
                     </p>
                 </li>
+
                 <li>
                     <p>
                         <q>Autonomous</q> is a claim to test, and the questions
@@ -457,64 +486,6 @@
             </ul>
         </subsection>
     </section>
-
-    <!-- ============================================================= -->
-    <!-- 4. Illustrative example                                        -->
-    <!-- ============================================================= -->
-    <section xml:id="sec-illusion-of-autonomy-worked-example">
-        <title>Try It: Who Is Behind the Screen?</title>
-
-        <p>
-            You don't need any programming for this one.
-            You need a phone or a computer, and about thirty minutes.
-            Pick a service that says it's automatic, like a customer-service
-            chatbot, a transcription or translation service, a delivery app or
-            a <q>smart</q> shop.
-            We're going to look for the people.
-        </p>
-
-        <ol>
-            <li>
-                <p>
-                    Read what the company says about itself.
-                    Does it say that people are involved?
-                    Write down the exact words.
-                </p>
-            </li>
-            <li>
-                <p>
-                    Read its terms or privacy policy, and search for words like
-                    <q>human</q>, <q>review</q> and <q>reviewers</q>.
-                    Does it say that people may look at your data?
-                </p>
-            </li>
-            <li>
-                <p>
-                    Search a job site for the company's name.
-                    Does it advertise jobs like data annotator, reviewer or
-                    moderator?
-                    Where are they based?
-                </p>
-            </li>
-            <li>
-                <p>
-                    Put what you found next to how the product describes
-                    itself.
-                    Is there a gap?
-                    How big is it, and does it matter to you as a user?
-                </p>
-            </li>
-        </ol>
-
-        <p>
-            If you can't find anything, that's a result too.
-            It might mean that the people aren't there, or that the company
-            doesn't say.
-            You can't tell which from the outside, and that's the point of
-            this chapter.
-        </p>
-    </section>
-
     <!-- ============================================================= -->
     <!-- 5. Exercises                                                   -->
     <!-- ============================================================= -->
@@ -522,40 +493,48 @@
         <title>Exercises</title>
 
         <exercise xml:id="ex-illusion-of-autonomy-assignment">
-            <title>Assignment: the human labour behind AI</title>
+            <title>The human labour behind AI</title>
+
             <statement>
                 <p>
-                    Choose one of two cases: Amazon's Just Walk Out, from this chapter, or
-                    the Kenyan data workers who helped to make ChatGPT safer, from Chapter 2.
+                    Choose one of two cases: Amazon's Just Walk Out, from this
+                    chapter, or the Kenyan data workers who helped to make
+                    ChatGPT safer, from Chapter 2.
                     In no more than 500 words, respond to these questions.
                     <ol>
                         <li>
-                            Briefly summarise what you learned about the human labour behind
-                            that AI system.
+                            Briefly summarise what you learned about the human
+                            labour behind that AI system.
                         </li>
+
+                        <li>What surprised or disturbed you most?</li>
                         <li>
-                            What surprised or disturbed you most?
+                            What does this case reveal about the limits of AI
+                            autonomy?
                         </li>
+
                         <li>
-                            What does this case reveal about the limits of AI autonomy?
+                            Do you think the company was acting responsibly?
+                            Why or why not?
                         </li>
+
                         <li>
-                            Do you think the company was acting responsibly? Why or why not?
-                        </li>
-                        <li>
-                            What would a more ethical and transparent system look like?
+                            What would a more ethical and transparent system
+                            look like?
                         </li>
                     </ol>
                 </p>
+
                 <p>
-                    The Facebook moderators come up again in Chapter 8, where we ask who is
-                    responsible for them.
+                    The Facebook moderators come up again in Chapter 8, where we
+                    ask who is responsible for them.
                 </p>
             </statement>
         </exercise>
 
         <exercise xml:id="ex-illusion-of-autonomy-1">
             <title>The illusion of autonomy</title>
+
             <statement>
                 <p>
                     AI often looks automated and intelligent, but many systems
@@ -566,19 +545,9 @@
             </statement>
         </exercise>
 
-        <exercise xml:id="ex-illusion-of-autonomy-2">
-            <title>Human in the loop</title>
-            <statement>
-                <p>
-                    In your own words, what is a human in the loop?
-                    Give one example from this chapter, and one from the last
-                    chapter.
-                </p>
-            </statement>
-        </exercise>
-
         <exercise xml:id="ex-illusion-of-autonomy-3">
             <title>Human in the loop, at what cost?</title>
+
             <statement>
                 <p>
                     Think about these questions.
@@ -587,10 +556,12 @@
                             Were you aware that AI systems rely on this kind of
                             human labour?
                         </li>
+
                         <li>
                             Should companies be more open about it?
                             Why, or why not?
                         </li>
+
                         <li>
                             What would you want a company to tell you about the
                             people behind a product that's called <q>AI</q>?
@@ -602,6 +573,7 @@
 
         <exercise xml:id="ex-illusion-of-autonomy-4">
             <title>Whose account do you trust?</title>
+
             <statement>
                 <p>
                     The reporting said about a thousand workers in India
@@ -615,6 +587,7 @@
 
         <exercise xml:id="ex-illusion-of-autonomy-5">
             <title>Power and inequality</title>
+
             <statement>
                 <p>
                     Many of the workers behind AI, in this chapter and the last
@@ -630,6 +603,7 @@
 
         <exercise xml:id="ex-illusion-of-autonomy-6">
             <title>Visible and hidden jobs</title>
+
             <statement>
                 <p>
                     Think of a technology where you live that has created jobs
@@ -642,6 +616,7 @@
 
         <exercise xml:id="ex-illusion-of-autonomy-7">
             <title>An honest label</title>
+
             <statement>
                 <p>
                     Imagine you're writing the label for a product that's
@@ -654,7 +629,6 @@
             </statement>
         </exercise>
     </exercises>
-
     <!-- ============================================================= -->
     <!-- Sources                                                        -->
     <!-- ============================================================= -->
@@ -662,35 +636,43 @@
         <title>Sources</title>
 
         <biblio type="raw" xml:id="biblio-kuow-2024">
-            Denkmann, L. and Cowan, A. (2024). Is Amazon's <q>Just Walk Out</q>
-            technology powered by AI or by hundreds of underpaid workers in
-            India? KUOW, 10 April 2024. Includes comments from Theo Wayt (The
-            Information) and Benjamin Shestakofsky (University of
-            Pennsylvania).
+            Denkmann, L.
+            and Cowan, A.
+            (2024).
+            Is Amazon's <q>Just Walk Out</q> technology powered by AI or by
+            hundreds of underpaid workers in India?
+            KUOW, 10 April 2024.
+            Includes comments from Theo Wayt (The Information) and Benjamin
+            Shestakofsky (University of Pennsylvania).
         </biblio>
 
         <biblio type="raw" xml:id="biblio-amazon-go-wikipedia">
-            Wikipedia. Amazon Go.
-            <url href="https://en.wikipedia.org/wiki/Amazon_Go"/>
-            (accessed 25 November 2026).
+            Wikipedia.
+            Amazon Go.
+            <url href="https://en.wikipedia.org/wiki/Amazon_Go"/> (accessed 25
+            November 2026).
         </biblio>
 
         <biblio type="raw" xml:id="biblio-techcrunch-amazon-2026">
-        TechCrunch (2026). Amazon is closing its physical Amazon Go and
-        Amazon Fresh stores. 27 January 2026.
-        <url href="https://techcrunch.com/2026/01/27/amazon-is-closing-its-physical-amazon-go-and-amazon-fresh-stores"/>.
+            TechCrunch (2026).
+            Amazon is closing its physical Amazon Go and Amazon Fresh stores.
+            27 January 2026.
+            <url href="https://techcrunch.com/2026/01/27/amazon-is-closing-its-physical-amazon-go-and-amazon-fresh-stores"/>.
         </biblio>
-        
+
         <biblio type="raw" xml:id="biblio-axios-2026">
-            Axios (2026). Amazon closing Fresh and Go stores as it expands
-            Whole Foods. 27 January 2026.
+            Axios (2026).
+            Amazon closing Fresh and Go stores as it expands Whole Foods.
+            27 January 2026.
             <url href="https://www.axios.com/2026/01/27/amazon-fresh-stores-closing-whole-foods-expansion"/>.
         </biblio>
 
         <biblio type="raw" xml:id="biblio-podcast-054">
-            Clements, L. and Stern, D. The IDEMS Podcast, episode 54: Beyond the
-            Hype, The Reality of AI-Powered Shops. Release date to be
-            confirmed.
+            Clements, L.
+            and Stern, D.
+            The IDEMS Podcast, episode 54: Beyond the Hype, The Reality of
+            AI-Powered Shops.
+            2024.
             <url href="https://www.idems.international/podcast/054-beyond-the-hype-the-reality-of-ai-powered-shops/"/>.
         </biblio>
     </references>
