@@ -27,13 +27,13 @@
             Nairobi.
             He handed in a four-page essay.
             His lecturer told him it looked like it was written by AI.
-            She pointed to the <q>AI font</q> of the introduction, the body
-            and the conclusion, and to his grammar, which had suddenly become
+            She pointed to the <q>AI font</q> of the introduction, the body and
+            the conclusion, and to his grammar, which had suddenly become
             perfect.
-            She said it had come out as AI-generated, though she didn't
-            say which tool she'd used.
-            Victor sent her his sticky notes, his drafts and photos of
-            himself in the library with the books he'd used.
+            She said it had come out as AI-generated after she ran it through an
+            AI detector.
+            Victor sent her his sticky notes, his drafts and photos of himself
+            in the library with the books he'd used.
             She wasn't convinced
             (<xref ref="biblio-nation-2025" text="custom">Ngari, 2025</xref>).
         </p>
@@ -41,53 +41,55 @@
         <p>
             The article doesn't say how it ended.
             But it raises a question that this chapter is about.
-            If a tool decides that careful, correct writing is <q>too
+            If a tool decides that careful, correct writing is
+            <q>too
             good</q>, who does that hurt most?
         </p>
 
         <p>
-            Bias is when an AI system treats some people, or some kinds of
+            Bias in AI is when an AI system treats some people, or some kinds of
             people, differently from others, in ways that aren't fair.
             It's one of the most talked-about problems in AI, and it's easy to
             miss, because the system looks neutral.
             It's just following the data.
-            This chapter looks at what bias is and the forms it takes, and why the
-            harm so often falls on people who were already left out.
+            This chapter looks at what bias is and the forms it takes, and why
+            the harm so often falls on people who were already left out.
             Chapter 6 then looks at where it comes from.
         </p>
-
         <!-- Draft objectives: revise once the rest of the chapter is written. -->
         <objectives>
             <title>By the end of this chapter you should be able to</title>
+
             <ol>
                 <li>
                     <p>
-                        Define bias, and recognise different types of bias in
-                        AI systems.
+                        Define bias, and recognise different types of bias in AI
+                        systems.
                     </p>
                 </li>
+
                 <li>
                     <p>
-                        Explain how biased data or design choices affect what
-                        an AI system does.
+                        Explain how biased data or design choices affect what an
+                        AI system does.
                     </p>
                 </li>
+
                 <li>
                     <p>
                         Look at a case and trace where the bias came from, and
                         what it caused.
                     </p>
                 </li>
+
                 <li>
                     <p>
-                        Suggest ethical steps to reduce bias in future AI
-                        tools.
+                        Suggest ethical steps to reduce bias in future AI tools.
                     </p>
                 </li>
             </ol>
         </objectives>
     </introduction>
-
     <!-- ============================================================= -->
     <!-- 1. Case study                                                  -->
     <!-- ============================================================= -->
@@ -98,7 +100,6 @@
             <title>Students accused</title>
 
             <p>
-                Victor isn't the only one.
                 In September 2025 the Daily Nation reported on students at
                 several Kenyan universities who had been accused of using AI
                 (<xref ref="biblio-nation-2025" text="custom">Ngari, 2025</xref>).
@@ -106,8 +107,8 @@
 
             <p>
                 Ian Thuku, who is 20 and studies graphic design at KCA
-                University, was accused of using AI on the 10-mark write-up
-                of an assignment.
+                University, was accused of using AI on the 10-mark write-up of
+                an assignment.
                 His lecturer thought the abbreviations he'd used looked like AI.
                 The lecturer then ran his paper through a detector called
                 GPTZero, and it came out as 0% AI, which is when the lecturer
@@ -124,11 +125,11 @@
             </p>
 
             <p>
-                A lecturer at Rongo University, Dr James Mwita, told the
-                paper what he looks for.
+                A lecturer at Rongo University, Dr James Mwita, told the paper
+                what he looks for.
                 It's Western examples in a Kenyan setting, leftover template
-                wording like <q>insert the name of the business</q>, and
-                phrases like <q>delve into</q>.
+                wording like <q>insert the name of the business</q>, and phrases
+                like <q>delve into</q>.
                 He says that detecting AI is a different beast from checking for
                 plagiarism, and he doesn't want a ban.
                 Instead he sets a take-home task, and then includes a similar
@@ -138,7 +139,6 @@
             <p>
                 So some lecturers are using detectors, and sometimes just their
                 instinct, to decide who wrote what.
-                How reliable is that?
             </p>
         </subsection>
 
@@ -146,8 +146,8 @@
             <title>How a detector decides</title>
 
             <p>
-                Many of these tools rely, at least in part, on how predictable
-                a piece of writing is.
+                Many of these tools rely, at least in part, on how predictable a
+                piece of writing is.
                 The measure is called <term>perplexity</term>.
                 It's a score for how surprised a language model is by your
                 words.
@@ -159,9 +159,32 @@
             <p>
                 That works if people always write in surprising ways and
                 machines never do.
-                But plenty of people write in plain, predictable ways, especially
-                when they're being careful.
+                But plenty of people write in plain, predictable ways,
+                especially when they're being careful.
             </p>
+
+            <figure xml:id="fig-ai-and-bias-linkedin-post">
+                <caption>
+                    One writer's plan to stop AI copying them.
+                    Source: Ken Cheng, LinkedIn.
+                </caption>
+
+                <image source="images/ch5_linked_in_post.png" width="70%">
+                    <description>
+                        <p>
+                            Screenshot of a LinkedIn post by Ken Cheng.
+                            It jokes that AI will never write like him, because
+                            he now puts random words into every post to confuse
+                            language models.
+                            Phrases such as <q>waffle iron 40% off</q> and
+                            <q>Strawberry mango Forklift</q> interrupt his
+                            sentences.
+                            He suggests that all writers and artists do the
+                            same.
+                        </p>
+                    </description>
+                </image>
+            </figure>
         </subsection>
 
         <subsection xml:id="subsec-ai-and-bias-stanford">
@@ -170,21 +193,39 @@
             <p>
                 In 2023, a team at Stanford tested seven AI detectors on 91
                 essays that had been written for the TOEFL, an English test
-                taken by people who don't have English as their first
-                language.
+                taken by people who don't have English as their first language.
                 The essays were taken from a Chinese educational forum.
                 They were all written by people, and before 2021
                 (<xref ref="biblio-liang-2023" text="custom">Liang et al., 2023</xref>).
-            </p>
+                <ul>
+                    <li>
+                        <p>
+                            On average, the detectors said that 61% of them were
+                            written by AI.
+                        </p>
+                    </li>
 
-            <p>
-                On average, the detectors said that 61% of them were written
-                by AI.
-                All seven agreed on about a fifth, 18 of the 91.
-                At least one detector flagged 89 of the 91, which is nearly
-                98%.
-                When the team tried the same detectors on 88 essays by US
-                eighth-graders, the results were close to perfect.
+                    <li>
+                        <p>
+                            All seven agreed on about a fifth, 18 of the 91.
+                        </p>
+                    </li>
+
+                    <li>
+                        <p>
+                            At least one detector flagged 89 of the 91, which is
+                            nearly 98%.
+                        </p>
+                    </li>
+
+                    <li>
+                        <p>
+                            When the team tried the same detectors on 88 essays
+                            by US eighth-graders, the results were close to
+                            perfect.
+                        </p>
+                    </li>
+                </ul>
             </p>
 
             <p>
@@ -192,8 +233,8 @@
                 The essays that all seven detectors flagged had lower
                 perplexity, which means more predictable word choices.
                 They tried two tests to check.
-                First, they asked ChatGPT to improve the word choices in
-                the TOEFL essays.
+                First, they asked ChatGPT to improve the word choices in the
+                TOEFL essays.
                 The share flagged as AI dropped from 61% to 12%.
                 Second, they asked ChatGPT to simplify the US eighth-graders'
                 essays.
@@ -203,8 +244,8 @@
             <insight>
                 <p>
                     Think about what that second test shows.
-                    The detectors couldn't tell who wrote the text. They reacted to how
-                    simple it was.
+                    The detectors couldn't tell who wrote the text.
+                    They reacted to how simple it was.
                 </p>
             </insight>
 
@@ -222,25 +263,43 @@
             <title>What the study doesn't show</title>
 
             <p>
-                We should be careful here.
                 The Stanford team didn't test Kenyan writers.
                 They don't report what first languages the essay writers had.
-                English is an official language in Kenya, and many Kenyan students
-                have used it at school for most of their lives.
-                So we can't say that the same thing happens to them, or by
-                how much.
+                English is an official language in Kenya, and many Kenyan
+                students have used it at school for most of their lives.
+                So we can't say that the same thing happens to them, or by how
+                much.
             </p>
 
+            <insight>
+                <title>A personal observation</title>
+
+                <p>
+                    I'm from England, and English is my first language.
+                    I've worked internationally since before the big ChatGPT
+                    boom.
+                    In my experience, many Kenyans write more formally than
+                    people in the UK, often with real care and thought behind
+                    their words.
+                    To someone used to a casual style, that can look
+                    AI-generated <ndash/> but this mistake is the reader's, not
+                    the writer's.
+                    This makes me worry that a detector tested on other writers
+                    could make the same mistake.
+                </p>
+            </insight>
+
             <p>
-                The Nation's stories show detectors being used as proof, and
-                being questioned.
-                They don't show that Kenyan writers are flagged more often
-                than others.
+                The Nation's stories show detectors being used as proof and
+                being
+                questioned<fn>used as <term>proof</term>. Sound familiar? Like our COMPAS case, the credit loans (e.g., Tala), SHA, the Dutch scandal, and so forth!</fn>.
+                They don't show that Kenyan writers are flagged more often than
+                others.
                 That would need a test, and as far as we found, nobody has
                 published one.
-                Turnitin says it was trained on
-                writing by English speakers in the US and abroad, and by
-                multilingual students, so it shouldn't show this bias.
+                Turnitin says it was trained on writing by English speakers in
+                the US and abroad, and by multilingual students, so it shouldn't
+                show this bias.
                 Its own research hadn't been published when The Markup asked,
                 and Turnitin wasn't one of the seven detectors that Stanford
                 tested
@@ -252,15 +311,25 @@
             <title>What some institutions did</title>
 
             <p>
-                In 2023, the University of Pittsburgh's teaching centre told staff
-                it didn't support using any AI detectors, and the university
-                switched off Turnitin's AI indicator, because false positives risk
+                In 2023, the University of Pittsburgh's teaching centre told
+                staff it didn't support using any AI detectors, and the
+                university switched off Turnitin's AI indicator, because
+                incorrectly flagging students as AI
+                users<fn>this is called a false positive</fn> could risk
                 students losing trust and confidence.
+                (<xref ref="biblio-pitt-2023" text="custom">University of Pittsburgh, 2023</xref>).
+            </p>
+
+            <p>
                 OpenAI shut down its own AI-text detector at the end of July
                 that year, because of low accuracy
                 (<xref ref="biblio-markup-2023" text="custom">Mathewson, 2023</xref>).
-                In 2025, the University of Cape Town announced that it would
-                switch off Turnitin's AI detection
+            </p>
+
+            <p>
+                Other universities have also announced in 2025 that they would
+                switch off AI detection tools (e.g., the University of Cape Town
+                have switched off Turnitin's AI detection).
                 (<xref ref="biblio-maverick-2025" text="custom">McKenna and Kramm, 2025</xref>).
             </p>
         </subsection>
@@ -276,6 +345,7 @@
 
             <table xml:id="tbl-ai-and-bias-trace">
                 <title>Where the bias could come in</title>
+
                 <tabular>
                     <row header="yes">
                         <cell>Where</cell>
@@ -284,27 +354,33 @@
 
                     <row>
                         <cell>The data</cell>
-                        <cell>The detector has to learn what human writing looks
-                        like.
-                        If that writing mostly comes from one kind of writer,
-                        other kinds can look strange.
-                        We can't see how most detectors were trained, so we
-                        can't say whether this happened.</cell>
+                        <cell>
+                            The detector has to learn what human writing looks
+                            like.
+                            If that writing mostly comes from one kind of
+                            writer, other kinds can look strange.
+                            We can't see how most detectors were trained, so we
+                            can't say whether this happened.
+                        </cell>
                     </row>
 
                     <row>
                         <cell>The design</cell>
-                        <cell>Perplexity is built on a guess that predictable
-                        writing means a machine.
-                        The Stanford tests suggest that this guess is wrong
-                        for some people.</cell>
+                        <cell>
+                            Perplexity is built on a guess that predictable
+                            writing means a machine.
+                            The Stanford tests suggest that this guess is wrong
+                            for some people.
+                        </cell>
                     </row>
 
                     <row>
                         <cell>How it's used</cell>
-                        <cell>A score is treated as proof, and the student has
-                        to prove they're innocent.
-                        We saw the same mistake in Chapter 4.</cell>
+                        <cell>
+                            A score is treated as proof, and the student has to
+                            prove they're innocent.
+                            We saw the same mistake in Chapter 4.
+                        </cell>
                     </row>
                 </tabular>
             </table>
@@ -313,8 +389,8 @@
                 Who is harmed?
                 In the Stanford study, it's writers who use plainer, more
                 careful English.
-                In the Nation's stories, it's students who say that they did their
-                own work, and who then have to spend time proving it.
+                In the Nation's stories, it's students who say that they did
+                their own work, and who then have to spend time proving it.
                 That time costs them, and so does the worry.
             </p>
 
@@ -327,40 +403,51 @@
         <subsection xml:id="subsec-ai-and-bias-lessons">
             <title>What the case shows</title>
 
-            <ul>
-                <li>
-                    <p>
-                        A tool can pick up on something that isn't what it
-                        claims to measure.
-                        These detectors were measuring how predictable the
-                        writing is, and calling it <q>AI</q>.
-                    </p>
-                </li>
-                <li>
-                    <p>
-                        Bias can hide in a number.
-                        A tool can be right most of the time, and still be wrong
-                        far more often for one group.
-                    </p>
-                </li>
-                <li>
-                    <p>
-                        The people who get flagged aren't always the ones who
-                        did something wrong.
-                        And people who really do use AI can avoid being flagged.
-                    </p>
-                </li>
-                <li>
-                    <p>
-                        Before we say a tool is biased against a group, we
-                        have to test it on that group.
-                        For Kenyan writers, that test is still missing.
-                    </p>
-                </li>
-            </ul>
+            <p>
+                <ul>
+                    <li>
+                        <p>
+                            A tool can pick up on something that isn't what it
+                            claims to measure.
+                            These detectors were measuring how predictable the
+                            writing is, and calling it <q>AI</q>.
+                        </p>
+                    </li>
+
+                    <li>
+                        <p>
+                            Bias can hide in a number.
+                            A tool can be right most of the time, and still be
+                            wrong far more often for one group, or culture, or
+                            race.
+                        </p>
+                    </li>
+
+                    <li>
+                        <p>
+                            The people who get flagged aren't always the ones
+                            who did something wrong.
+                            And people who really do use AI can avoid being
+                            flagged.
+                            (Another point to this is, is using generative AI
+                            actually bad?
+                            We should measure understanding <ellipsis/> more on
+                            that later!)
+                        </p>
+                    </li>
+
+                    <li>
+                        <p>
+                            Before we say a tool is biased against a group, we
+                            have to test it on that group.
+                            For Kenyan writers, that test is still
+                            missing<fn>I think. And as of writing: December 2026</fn>.
+                        </p>
+                    </li>
+                </ul>
+            </p>
         </subsection>
     </section>
-
     <!-- ============================================================= -->
     <!-- 2. Videos: types of bias                                       -->
     <!-- ============================================================= -->
@@ -369,7 +456,9 @@
 
         <introduction xml:id="intro-ai-and-bias-types">
             <p>
-                Watch this short video first.
+                Watch this short video first <ndash/> if you can't then no
+                worries as <xref ref="subsec-ai-and-bias-video-points"/>
+                outlines the key points.
                 It's only a couple of minutes long, and it gives names to three
                 ways that bias gets into a system
                 (<xref ref="biblio-bias-video" text="custom">3 types of bias in AI, n.d.</xref>).
@@ -385,16 +474,59 @@
             <title>What the video says</title>
 
             <p>
-                The video starts with a game.
-                You close your eyes and picture a shoe.
+                Close your eyes and picture a shoe.
                 Each of us pictures a different shoe, and we may not know why.
                 If you then teach a computer to recognise a shoe, you might pass
                 your own bias on to it.
             </p>
 
+            <assemblage xml:id="assemblage-">
+                <title>What's your shoe?</title>
+
+                <p>
+                    The shoe I picture is a brown leather shoe.
+                    <fn>Funnily enough, as I wrote this, the predictive text wanted to
+                say that it was a sneaker.
+                I'm British, and I'd call that a trainer!</fn>
+                </p>
+
+                <p>
+                    We might get different answers to this in Kenya and in the
+                    UK.
+                    We see different shoes and have different influences.
+                    So what would an AI tool picture?
+                    If it learned mostly from Western photos and writing, its
+                    idea of a shoe might look more Western.
+                    That matters because a tool like that could be worse at
+                    recognising the shoes people actually wear where you live,
+                    and treat them as unusual.
+                </p>
+
+                <p>
+                    I'm genuinely intrigued: what was your shoe?
+                    <url href="https://docs.google.com/forms/d/e/1FAIpQLScN79BdCi_12goOXop2hEFfyvd5_8n8gUBpuN7gAlGlgXWzOw/viewform?usp=publish-editor">Tell me here</url>.
+                    Then try asking an AI tool to picture one.
+                    It may draw on your earlier conversations, so try it logged
+                    out or with a different account too, and see if the shoe
+                    changes.
+                </p>
+
+                <p>
+                    I tried this, and ha!
+                    ChatGPT gave me a running trainer (of a specific brand
+                    <ndash/> which is quite an obscure brand too).
+                    I must have told it about my running and this particular
+                    brand in another chat.
+                    I then tried on another account, where it doesn't know about
+                    <q>me</q>, and that gave me a trainer too, but an unbranded
+                    one this time.
+                    Neither was my brown leather shoe.
+                </p>
+            </assemblage>
+
             <p>
-                Machine learning means that computers find patterns in
-                data, instead of people writing out every step.
+                Machine learning means that computers find patterns in data,
+                instead of people writing out every step.
                 It's easy to think that means there's no human bias in it.
                 The video's answer is that being based on data doesn't make
                 something neutral.
@@ -408,6 +540,7 @@
 
             <definition xml:id="def-ai-and-bias-interaction">
                 <title>Interaction bias</title>
+
                 <statement>
                     <p>
                         Bias that comes from the way people use a system.
@@ -421,6 +554,7 @@
 
             <definition xml:id="def-ai-and-bias-latent">
                 <title>Latent bias</title>
+
                 <statement>
                     <p>
                         Bias that's hidden in the data, because of how things
@@ -433,6 +567,7 @@
 
             <definition xml:id="def-ai-and-bias-selection">
                 <title>Selection bias</title>
+
                 <statement>
                     <p>
                         Bias that comes from which data you choose.
@@ -441,13 +576,26 @@
                         whether they come from the internet or your own photo
                         library.
                     </p>
+
+                    <p>
+                        An example of this is in 2018, when Joy Buolamwini and
+                        Timnit Gebru tested three commercial systems that guess
+                        a person's gender from a photo.
+                        They found the datasets that AI is trained on are mostly
+                        composed of lighter-skinned subjects.
+                        For lighter-skinned men, they were wrong at most 0.8% of
+                        the time.
+                        For darker-skinned women, they were wrong up to 34.7% of
+                        the time
+                        (<xref ref="biblio-buolamwini-2018" text="custom">Buolamwini and Gebru, 2018</xref>).
+                    </p>
                 </statement>
             </definition>
 
             <p>
                 The video ends by saying that there's no magic bullet, but that
                 it starts with being aware of it.
-                Can you see any of these three in the detector case?
+                Can you see any of these three in the AI-detector case?
                 <xref ref="ex-ai-and-bias-1"/> asks you to think it through.
             </p>
         </subsection>
@@ -458,13 +606,16 @@
             <p>
                 The next three videos are a short series from the UCLA Institute
                 for Technology, Law and Policy.
-                Together they explain what algorithms are, how they can fail, and
-                what can be done about it
+                Together they explain what algorithms are, how they can fail,
+                and what can be done about it
                 (<xref ref="biblio-ucla" text="custom">UCLA Institute for Technology, Law and Policy, n.d.</xref>).
             </p>
 
             <figure xml:id="fig-ai-and-bias-video-ucla-1">
-                <caption>AI and Bias: What are algorithms and how do they work?</caption>
+                <caption>
+                    AI and Bias: What are algorithms and how do they work?
+                </caption>
+
                 <video xml:id="vid-ai-and-bias-ucla-1" youtube="8tfKdxo8Rj8" width="100%"/>
             </figure>
 
@@ -479,8 +630,8 @@
             </figure>
 
             <p>
-                The second looks at the limits of algorithms, and at how they can
-                fail and give biased or inaccurate results.
+                The second looks at the limits of algorithms, and at how they
+                can fail and give biased or inaccurate results.
             </p>
 
             <figure xml:id="fig-ai-and-bias-video-ucla-3">
@@ -493,7 +644,6 @@
             </p>
         </subsection>
     </section>
-
     <!-- ============================================================= -->
     <!-- 3. Podcast 49: words under suspicion                           -->
     <!-- ============================================================= -->
@@ -504,18 +654,19 @@
             <p>
                 The ideas in this section come from a conversation between me
                 and David Stern, from the IDEMS Podcast
-                (<xref ref="biblio-podcast-049" text="custom">Clements and Stern, episode 49, n.d.</xref>).
+                (<xref ref="biblio-podcast-049" text="custom">Clements and Stern, episode 49, 2023</xref>).
                 It's about half an hour long.
                 It starts with a single word, and it's available at
                 <url href="https://www.idems.international/podcast/049-artificial-words-the-unseen-bias-of-ai-in-everyday-language/">idems.international</url>.
             </p>
 
             <figure xml:id="fig-ai-and-bias-podcast-049">
-                <caption>The IDEMS Podcast, episode 49: Artificial Words, The Unseen Bias of AI in Everyday Language</caption>
-                <interactive xml:id="int-ai-and-bias-podcast-049"
-                             iframe="https://www.idems.international/podcast-player/3795/049-artificial-words-the-unseen-bias-of-ai-in-everyday-language.mp3"
-                             width="100%"
-                             aspect="8:1"/>
+                <caption>
+                    The IDEMS Podcast, episode 49: Artificial Words, The Unseen
+                    Bias of AI in Everyday Language
+                </caption>
+
+                <interactive xml:id="int-ai-and-bias-podcast-049" iframe="https://www.idems.international/podcast-player/3795/049-artificial-words-the-unseen-bias-of-ai-in-everyday-language.mp3" width="100%" aspect="8:1"/>
             </figure>
         </introduction>
 
@@ -523,33 +674,108 @@
             <title>The word <q>delve</q></title>
 
             <p>
-                In early April 2024, some people said that they would
-                automatically ignore any email that contained words like
-                <q>delve</q>, because it was a sign that ChatGPT had written it.
-                Plenty of people were upset.
-                David says that people in Nigeria answered by posting
-                WhatsApp screenshots of themselves using the word in ordinary
-                conversations.
+                In early April 2024, a post went viral after an author said that
+                they would automatically ignore any email that contained words
+                like <q>delve</q>, because it was a sign that ChatGPT had
+                written it (<xref ref="fig-ai-and-bias-delve-burgeoning"/>-
+                <xref ref="fig-ai-and-bias-delve-replies"/>).
+                Understandingly, people were upset, and the post was widely
+                shared <ndash/> particularly with Nigerian readers, who said
+                that <q>delve</q> is a normal word in Nigerian English.
                 In the episode I read out some of the feedback, which said that
                 Nigerian English is a standalone dialect.
             </p>
 
+            <figure xml:id="fig-ai-and-bias-delve-burgeoning">
+                <caption>
+                    The post about <q>delve</q>, and one reply.
+                    Posts on X, April 2024, with names hidden.
+                </caption>
+
+                <image source="images/ch5_delve_chat_1.png" width="70%">
+                    <description>
+                        <p>
+                            Screenshot of two posts on X.
+                            In the first, someone says they received a cold
+                            email about a project, and then noticed that it used
+                            the word <q>delve</q>.
+                            The reply says that Nigerians use words such as
+                            <q>burgeoning</q> and <q>discombobulated</q>, and
+                            worries that educated Nigerians are losing jobs and
+                            grades because they love words.
+                            It quotes an earlier post claiming that people only
+                            use such words in writing, to sound clever.
+                        </p>
+                    </description>
+                </image>
+            </figure>
+
+            <figure xml:id="fig-ai-and-bias-delve-peradventure">
+                <caption>
+                    Everyday words in Nigerian English.
+                    Posts on X, April 2024.
+                </caption>
+
+                <image source="images/ch5_delve_chat_2.png" width="70%">
+                    <description>
+                        <p>
+                            Screenshot of three posts on X.
+                            One says that their parents used <q>perambulate</q>
+                            and <q>gallivant</q> when telling them off for being
+                            out late.
+                            Another jokes that Nigerians say <q>peradventure</q>
+                            on any ordinary Wednesday.
+                            It quotes a post listing more words, such as
+                            <q>embark</q> and <q>crucial</q>.
+                            The third remembers being surprised that people who
+                            weren't Nigerian found the word <q>catarrh</q>, for
+                            a runny nose, fancy.
+                        </p>
+                    </description>
+                </image>
+            </figure>
+
+            <figure xml:id="fig-ai-and-bias-delve-replies">
+                <caption>
+                    Two views on <q>delve</q>.
+                    Posts on X, April 2024, with names hidden.
+                </caption>
+
+                <image source="images/ch5_delve_chat_3.png" width="70%">
+                    <description>
+                        <p>
+                            Screenshot of three posts on X.
+                            The first says to consider a writer's education,
+                            because many Nigerians and others who studied under
+                            the British system use <q>delve</q>.
+                            The second says they used the word in stories at
+                            primary school, and that linking it to AI is
+                            preposterous.
+                            The third takes the other side: it lists words such
+                            as <q>delve</q> and <q>robust</q> as signs of
+                            ChatGPT, and says the writer will reject anything
+                            that uses them.
+                        </p>
+                    </description>
+                </image>
+            </figure>
+
             <p>
-                David has two objections.
-                First, even if the sender did use ChatGPT to put their ideas
-                into words, he says that's fine.
-                Second, using a single word to say that ChatGPT wrote something
-                is, in his word, insane.
+                There are two points here.
+                First, even if the sender did use generative AI to put their
+                ideas into words, what's the harm?
+                Second, using a single word to say that generative AI wrote
+                something is, in David's words (from the podcast),
+                <q>insane</q>.
                 A tool may use <q>delve</q> more often than the people in one
                 person's circle do.
                 That doesn't mean others outside that circle don't.
             </p>
 
             <p>
-                He also says that the signs of AI writing may only be signs of
-                someone who isn't the norm in your context.
-                And that trying to catch AI by its wording is a battle that
-                people will lose.
+                The signs of AI writing may only be signs of someone who isn't
+                the norm in your context.
+                Trying to catch AI by its wording is a battle we will lose.
             </p>
         </subsection>
 
@@ -557,7 +783,7 @@
             <title>Bias and discrimination</title>
 
             <p>
-                David makes a distinction that I find useful.
+                David makes a distinction in this podcast that I find useful.
             </p>
 
             <insight>
@@ -570,18 +796,18 @@
             <p>
                 That's why it matters who uses the tool, and how.
                 A detector that's slightly off becomes discrimination when
-                someone treats its result as proof.
-                David thinks that there are already lawsuits about this, and
-                says he was reading about it recently.
+                someone treats its result as <term>proof</term>.
+                At the time of recording, in 2024, there were already lawsuits
+                about this.
             </p>
 
             <p>
-                He describes the worst of it like this.
                 People who use AI skilfully can avoid being flagged.
-                People who don't use it at all can get flagged anyway.
-                He calls that discrimination in its utmost form.
-                He describes someone who was asked to write their work there
-                and then, and was still identified as ChatGPT-written.
+                People who don't use it at all can get flagged anyway, which is
+                hugely unfair, and discrimination.
+                There's been cases of students who have written their work, by
+                hand, supervised, and <em>still</em> identified as written by
+                generative AI.
             </p>
         </subsection>
 
@@ -590,60 +816,61 @@
 
             <p>
                 I'll admit that the word <q>crucial</q> sets off my own alarm.
-                I listed other words that I now think of as ChatGPT words, like
-                <q>robust</q>, <q>foster</q>, <q>empower</q> and <q>harness</q>.
-                And I'd bet that all of those words are in a responsible AI
-                course proposal that David and I wrote before ChatGPT existed.
+                And others.
+                In fact, some words I used to use, I now actively avoid in my
+                writing so that I don't get flagged as AI (<q>empower</q>,
+                <q>quietly</q>, etc).
             </p>
 
             <p>
-                David also tells us that he's dyslexic, and that a tool like
-                ChatGPT would have helped him a lot when he was growing up.
-                He doesn't think it's a problem if someone uses it for a first
-                draft, as long as they're happy that it represents their
-                ideas.
+                David is dyslexic, and tools like generative AI would have
+                helped him a lot when he was growing up.
+                Is it a problem if someone uses it for a first draft, as long as
+                they're happy that it represents their ideas?
             </p>
 
             <p>
-                At the end of the episode I said that it had shown me my own
-                unconscious bias, and that I'd try to stop it turning into
-                discrimination.
-                David says we can all be guilty of it without realising.
-                His hope is that being aware of it leads to more tolerance.
+                This episode showed me my own unconscious bias.
+                We can all be guilty of it without realising, but hopefully
+                being aware of it leads to more tolerance.
             </p>
         </subsection>
 
         <subsection xml:id="subsec-ai-and-bias-words-summary">
             <title>Summary</title>
 
-            <ul>
-                <li>
-                    <p>
-                        Using certain words as evidence of AI treats a style of
-                        writing as a sign of cheating.
-                    </p>
-                </li>
-                <li>
-                    <p>
-                        Bias is in the tool, and discrimination is what people
-                        do with it.
-                    </p>
-                </li>
-                <li>
-                    <p>
-                        The harm can fall on people who don't use AI at all.
-                    </p>
-                </li>
-                <li>
-                    <p>
-                        We all have unconscious biases, and the first thing to do is notice
-                        them.
-                    </p>
-                </li>
-            </ul>
+            <p>
+                <ul>
+                    <li>
+                        <p>
+                            Using certain words as evidence of AI treats a style
+                            of writing as a sign of cheating.
+                        </p>
+                    </li>
+
+                    <li>
+                        <p>
+                            Bias is in the tool, and discrimination is what
+                            people do with it.
+                        </p>
+                    </li>
+
+                    <li>
+                        <p>
+                            The harm can fall on people who don't use AI at all.
+                        </p>
+                    </li>
+
+                    <li>
+                        <p>
+                            We all have unconscious biases, and the first thing
+                            to do is notice them.
+                        </p>
+                    </li>
+                </ul>
+            </p>
         </subsection>
     </section>
-
     <!-- ============================================================= -->
     <!-- 4. Podcast 35: pictures of farmers                             -->
     <!-- ============================================================= -->
@@ -655,27 +882,36 @@
                 Bias isn't only in text.
                 This section comes from another conversation with David, about
                 something that happened to me
-                (<xref ref="biblio-podcast-035" text="custom">Clements and Stern, episode 35, n.d.</xref>).
+                (<xref ref="biblio-podcast-035" text="custom">Clements and Stern, episode 35, 2024</xref>).
                 It's about half an hour long, and it's available at
                 <url href="https://www.idems.international/podcast/035-generating-ai-images-do-ai-implementations-suppress-diversity/">idems.international</url>.
             </p>
 
             <figure xml:id="fig-ai-and-bias-podcast-035">
-                <caption>The IDEMS Podcast, episode 35: Generating AI Images, Do AI Implementations Suppress Diversity?</caption>
-                <interactive xml:id="int-ai-and-bias-podcast-035"
-                             iframe="https://www.idems.international/podcast-player/3512/035-generating-ai-images-do-ai-implementations-suppress-diversity.mp3"
-                             width="100%"
-                             aspect="8:1"/>
+                <caption>
+                    The IDEMS Podcast, episode 35: Generating AI Images, Do AI
+                    Implementations Suppress Diversity?
+                </caption>
+
+                <interactive xml:id="int-ai-and-bias-podcast-035" iframe="https://www.idems.international/podcast-player/3512/035-generating-ai-images-do-ai-implementations-suppress-diversity.mp3" width="100%" aspect="8:1"/>
             </figure>
         </introduction>
 
         <subsection xml:id="subsec-ai-and-bias-icons">
             <title>An icon for fertiliser</title>
 
+            <note>
+                <p>
+                    Note that this was in 2024, and I hope things have come a
+                    lot way since then!
+                </p>
+            </note>
+
             <p>
-                I was making icons for a course about farming in Africa.
-                I asked an AI image tool for a picture to show fertiliser,
-                and it gave me a white hand.
+                In 2024, I was making icons for a course about farming in
+                Africa.
+                I asked an AI image tool for a picture to show fertiliser, and
+                it gave me a white hand holding it.
                 That was wrong for the course.
                 I spent at least an hour trying to fix it.
             </p>
@@ -686,40 +922,85 @@
                 the background.
                 When I asked for a Black farmer, I got a silhouette.
                 In the end I recoloured the hand myself.
+                It was frustrating <ndash/> the first image was
+                <em>perfectly</em> fine, except for the skin colour.
             </p>
 
             <p>
-                David says the first picture is the one you'd just take if you
-                didn't care about context, and that's why it matters.
-                He calls it racial discrimination baked into these AI models.
-                He also says that regions like the Sahel, which includes
-                Niger, Burkina Faso and Mali, are often left out of the data
-                altogether.
-                That's his understanding, and it's about where the data
-                comes from.
-                His example is apps that identify pests and diseases.
-                They work where they were trained, but he says nobody has the
+                The first picture is the one you'd just take if you didn't care
+                about context, and that's why it matters.
+                It is racial discrimination baked into these AI models, and
+                regions like the Sahel, includes Niger, Burkina Faso and Mali,
+                are often left out of the data altogether.
+                It's about where the training data comes from <ndash/> and this
+                is exemplified well in <xref ref="fig-ai-and-bias-world-map"/>.
+            </p>
+
+            <p>
+                Take our shoe example from earlier.
+                I'd be willing to bet that if we had 200 hand-drawn pictures of
+                shoes from different countries, we could sort most of them into
+                a few groups.
+                Some wouldn't fit any group, but we might find that people from
+                similar cultures tend to draw similar shoes.
+            </p>
+
+            <p>
+                There are apps that identify pests and diseases.
+                They work where they were trained, but nobody has (or had!) the
                 image bank to train them on the plants and pests of the Sahel.
             </p>
+
+            <figure xml:id="fig-ai-and-bias-world-map">
+                <caption>
+                    The world according to the datasets that AI research uses.
+                    Research: Koch et al.
+                    (2021).
+                    Map: Mozilla, Internet Health Report 2022.
+                </caption>
+
+                <image source="images/ch5_world_according_to_ai.jpg" width="80%">
+                    <description>
+                        <p>
+                            World map in which each country is stretched or
+                            shrunk according to how often datasets from it are
+                            used.
+                            The United States is enormous, with 26,910 usages,
+                            the most of any country.
+                            Much of Europe and parts of Asia are also large.
+                            Africa and much of South America are squeezed into
+                            thin shapes, mostly shaded grey, which means that no
+                            datasets from those countries were used.
+                        </p>
+                    </description>
+                </image>
+            </figure>
         </subsection>
 
         <subsection xml:id="subsec-ai-and-bias-average">
             <title>The average that fits nobody</title>
 
             <p>
-                David also makes a point about averages.
-                These models tend to give you something close to the average, and
+                AI models tend to give you something close to the average, and
                 the average doesn't represent anyone.
-                His example is a pilot's seat designed from averaged body
-                measurements, which then fits nobody.
-                (He told it from memory, and he doesn't know which air force
-                it was.)
             </p>
 
             <p>
-                So the data pulls towards the middle.
-                He says that this drags society back towards the average, just when
-                society has been moving towards embracing diversity.
+                Around 1950, the US Air Force were averaging 17 crashes a day.
+                They felt the issue was with their pilots controlling the
+                planes, and they wanted to know why.
+                In 1950, a researcher called Gilbert Daniels studied 4,063
+                pilots, looking at 10 body measurements.
+                <em>No pilots</em> fell in the average range for all ten.
+                <em>None</em>.
+                Of over 4000 pilots.
+                (<xref ref="biblio-hough-2015" text="custom">Hough, 2015</xref>).
+            </p>
+
+            <p>
+                The data pulls towards the middle, which drags society back
+                towards the average <ndash/> just when society has been moving
+                towards embracing diversity.
             </p>
         </subsection>
 
@@ -727,28 +1008,23 @@
             <title>What can be done?</title>
 
             <p>
-                David's view is that AI is totally neutral, and that how it's
-                implemented decides whether it supports diversity or
-                suppresses it.
-                He says that the market incentives aren't there for companies to
-                build diversity in.
-                And he says that <q>it's the algorithm</q> as a defence is
+                AI is totally neutral, and how it's implemented decides whether
+                it supports diversity or suppresses it.
+                The market incentives aren't there for companies to build
+                diversity in, and <q>it's the algorithm</q> as a defence is
                 totally false.
             </p>
 
             <p>
-                For ordinary users, his advice is practical.
-                Just noticing the bias is the first step.
-                Then write a simple document on how to avoid it, and share it
-                as an open resource.
+                For ordinary users, when generating images, noticing the bias is
+                the first step.
                 Asking for a particular gender is an intermediary solution, not
                 a fix for society.
-                And he says that what he trusts in this work is that there's a
-                human in the loop who takes responsibility.
+                When using generative AI, it's important to have humans in the
+                loop to take responsibility.
             </p>
         </subsection>
     </section>
-
     <!-- ============================================================= -->
     <!-- 5. Language                                                    -->
     <!-- ============================================================= -->
@@ -756,8 +1032,8 @@
         <title>Does It Work as Well in Swahili?</title>
 
         <p>
-            In Chapter 2 we met the Kenyan workers who helped to make
-            ChatGPT's safety filter.
+            In Chapter 2 we met the Kenyan workers who helped to make ChatGPT's
+            safety filter.
             On the Wall Street Journal's podcast, the journalist Karen Hao was
             asked whether one of those workers, Alex, could use ChatGPT in
             Swahili.
@@ -774,37 +1050,36 @@
 
         <p>
             Is it true?
-            It's a claim we can test, and the research gives a mixed answer.
+            I don't know, I don't speak Swahili!
         </p>
 
         <p>
-            In 2023, researchers tested ChatGPT and GPT-4 with unsafe
-            requests in ten languages, including Swahili, which they
-            counted as low-resource.
-            They found that the low-resource languages were about three
-            times as likely to produce harmful content as the high-resource
-            ones.
-            On average, for ChatGPT it was 15% against 4%, and for GPT-4 it
-            was 10% against 4%.
+            In 2023, researchers tested ChatGPT and GPT-4 with unsafe requests
+            in ten languages, including Swahili, which they counted as
+            low-resource.
+            They found that the low-resource languages were about three times as
+            likely to produce harmful content as the high-resource ones.
+            On average, for ChatGPT it was 15% against 4%, and for GPT-4 it was
+            10% against 4%.
             English was below 1% for both
             (<xref ref="biblio-deng-2024" text="custom">Deng et al., 2024</xref>).
         </p>
 
         <p>
-            But more recent work doesn't quite agree.
+            Fortunately, more recent work doesn't quite agree.
             A 2026 paper tested 61 configurations of models from five big
             families.
             It found that 22 of them were more vulnerable in English than in
             low-resource languages, so the pattern depends on the model
             (<xref ref="biblio-zhang-2026" text="custom">Zhang et al., 2026</xref>).
-            Another 2026 paper tested Kiswahili and other African
-            languages.
+            Another 2026 paper tested Kiswahili and other African languages.
             It found that for Kiswahili, in long, multi-turn conversations,
             harmful responses came back between about 42% and 71% of the time,
             depending on the model, compared with about 53% to 84% for English.
             The authors also say that the lower rates for isiXhosa and isiZulu
             may reflect poor machine translation, not stronger safeguards
             (<xref ref="biblio-marx-2026" text="custom">Marx and Dunaiski, 2026</xref>).
+            Still, the harm from 2024 to 2026 is unacceptable.
         </p>
 
         <p>
@@ -815,100 +1090,97 @@
             Those studies also tested harmful requests.
             They don't test the other things Karen Hao mentioned, like more
             misinformation or confusing answers.
-            So it's fair to say that whether a tool is as safe in Swahili
-            as in English depends on the model, the year and the test.
-            It's hard to measure, so try testing it yourself.
+            So it's fair to say that whether a tool is as safe in Swahili as in
+            English depends on the model, the year and the test.
         </p>
     </section>
-
     <!-- ============================================================= -->
-    <!-- 6. Illustrative example                                        -->
-    <!-- ============================================================= -->
-    <section xml:id="sec-ai-and-bias-worked-example">
-        <title>Try It: Testing an AI Detector</title>
-
-        <p>
-            Let's see for ourselves.
-            You'll need a free AI-text detector (GPTZero is one) and an AI
-            assistant.
-            Use your own writing only.
-        </p>
-
-        <ol>
-            <li>
-                <p>
-                    Find three pieces of your own writing that you wrote before
-                    2022, such as an old essay, a report or a long email.
-                    That's before tools like ChatGPT were widely used, so you
-                    know that you wrote them.
-                </p>
-            </li>
-            <li>
-                <p>
-                    Paste each one into the detector, and write down the score.
-                </p>
-            </li>
-            <li>
-                <p>
-                    Ask an AI assistant to improve the word choices in one of
-                    them, and run the new version through the detector.
-                    Then ask it to simplify the same piece, and run that.
-                </p>
-            </li>
-            <li>
-                <p>
-                    Compare the scores.
-                    What does the detector seem to react to?
-                </p>
-            </li>
-        </ol>
-
-        <p>
-            Please don't paste anyone else's work, or anything private, into
-            these tools.
-            And remember that a detector's score is not proof of anything.
-        </p>
-    </section>
-
-    <!-- ============================================================= -->
-    <!-- 7. Exercises                                                   -->
+    <!-- 6. Exercises                                                  -->
     <!-- ============================================================= -->
     <exercises xml:id="exercises-ai-and-bias">
         <title>Exercises</title>
 
+        <exercise xml:id="sec-ai-and-bias-worked-example">
+            <title>Testing an AI Detector</title>
+
+            <p>
+                For this exercise, you'll need a free AI-text detector (e.g.,
+                GPTZero) and an AI assistant.
+                Use your own writing only.
+                <ol>
+                    <li>
+                        <p>
+                            Find three pieces of your own writing that you wrote
+                            before 2022, such as an old essay, a report or a
+                            long email.
+                            That's before tools like ChatGPT were widely used,
+                            so you know that you wrote them.
+                        </p>
+                    </li>
+
+                    <li>
+                        <p>
+                            Paste each one into the detector, and write down the
+                            score.
+                        </p>
+                    </li>
+
+                    <li>
+                        <p>
+                            Ask an AI assistant to improve the word choices in
+                            one of them, and run the new version through the
+                            detector.
+                            Then ask it to simplify the same piece, and run
+                            that.
+                        </p>
+                    </li>
+
+                    <li>
+                        <p>
+                            Compare the scores.
+                            What does the detector seem to react to?
+                        </p>
+                    </li>
+                </ol>
+                Please don't paste anyone else's work, or anything private, into
+                these tools.
+                And remember that a detector's score is not proof of anything.
+            </p>
+        </exercise>
+
         <exercise xml:id="ex-ai-and-bias-assignment">
-            <title>Assignment: a system to find students who need support</title>
+            <title>A system to find students who need support</title>
+
             <statement>
                 <p>
-                    You're designing an AI system to help to identify students who may
-                    need academic support.
-                    In no more than 500 words, respond to these questions.
+                    Imagine that you're designing an AI system to help to
+                    identify students who may need academic support.
                     <ol>
+                        <li>What kinds of data would you want to include?</li>
+                        <li>What kinds of data might introduce bias?</li>
                         <li>
-                            What kinds of data would you want to include?
-                        </li>
-                        <li>
-                            What kinds of data might introduce bias?
-                        </li>
-                        <li>
-                            What steps would you take to make sure that the system is fair and ethical?
+                            What steps would you take to make sure that the
+                            system is fair and ethical?
                         </li>
                     </ol>
                 </p>
+
                 <p>
-                    Chapter 6 looks at how the data you choose can mislead, so you may want
-                    to come back to this answer after reading it.
+                    Chapter 6 looks at how the data you choose can mislead, so
+                    you may want to come back to this answer after reading it.
                 </p>
             </statement>
         </exercise>
 
         <exercise xml:id="ex-ai-and-bias-1">
             <title>Investigate a case</title>
+
             <statement>
                 <p>
                     Choose one case from the course so far.
-                    You could pick COMPAS, the birdsong app, Amazon Go, the Dutch
-                    childcare scandal, the SHA means test, or the AI detectors.
+                    You could pick COMPAS, the birdsong app, Amazon Go, the
+                    Dutch childcare scandal, the SHA means test, or the AI
+                    detectors.
                     You can also bring one of your own.
                     Think about these questions.
                     <ol>
@@ -916,16 +1188,19 @@
                             Which types of bias from the video (interaction,
                             latent or selection) do you think are present?
                         </li>
+
                         <li>
                             Give one way that bias could enter the system.
                             Is it from the data, the design of the algorithm, or
                             how people read the results?
                         </li>
+
                         <li>
                             Who was harmed?
-                            Was the bias in the data, the design, or the way
-                            decisions were made?
+                            (or who could be harmed?) Was the bias in the data,
+                            the design, or the way decisions were made?
                         </li>
+
                         <li>
                             What could have been done differently to reduce the
                             harm?
@@ -935,46 +1210,9 @@
             </statement>
         </exercise>
 
-        <exercise xml:id="ex-ai-and-bias-2">
-            <title>A small bias with a big effect</title>
-            <statement>
-                <p>
-                    Can you think of a case where a small bias in one step had a
-                    big impact later?
-                    What was the step, and how did the effect grow?
-                </p>
-            </statement>
-        </exercise>
-
-        <exercise xml:id="ex-ai-and-bias-3">
-            <title>Name the type</title>
-            <statement>
-                <p>
-                    For each example, say whether it's closest to interaction
-                    bias, latent bias or selection bias, and why.
-                    <ol>
-                        <li>
-                            An app that identifies crop diseases was trained on
-                            photos from farms in Europe, and it's used in
-                            Kenya.
-                        </li>
-                        <li>
-                            A hiring tool is trained on the CVs of the people a
-                            company hired over the last twenty years, and the
-                            company mostly hired men.
-                        </li>
-                        <li>
-                            A chatbot learns from the messages that users send
-                            it, and a group of users deliberately sends it
-                            insults.
-                        </li>
-                    </ol>
-                </p>
-            </statement>
-        </exercise>
-
         <exercise xml:id="ex-ai-and-bias-4">
             <title>Predictable writing</title>
+
             <statement>
                 <p>
                     The Stanford detectors flagged careful, plain English as
@@ -983,14 +1221,16 @@
                     Think about these questions.
                     <ol>
                         <li>
-                            What does that tell you about what the detectors
-                            are really measuring?
+                            What does that tell you about what the detectors are
+                            really measuring?
                         </li>
+
                         <li>
                             Who would be tempted to use AI just to avoid being
                             flagged?
                             What does that do to the idea of cheating?
                         </li>
+
                         <li>
                             What would you want to see before a university used
                             a detector to judge a student?
@@ -1000,23 +1240,9 @@
             </statement>
         </exercise>
 
-        <exercise xml:id="ex-ai-and-bias-5">
-            <title>Whose English is normal?</title>
-            <statement>
-                <p>
-                    In the podcast, I read out feedback saying that Nigerian English is a
-                    standalone dialect.
-                    Think of the English you read and write, in Kenya or where
-                    you live.
-                    Which words or phrases might a tool trained mostly on
-                    American or British writing treat as odd?
-                    What could go wrong if it did?
-                </p>
-            </statement>
-        </exercise>
-
         <exercise xml:id="ex-ai-and-bias-6">
             <title>Bias or discrimination?</title>
+
             <statement>
                 <p>
                     David says that bias is in the algorithm, and discrimination
@@ -1028,59 +1254,25 @@
             </statement>
         </exercise>
 
-        <exercise xml:id="ex-ai-and-bias-7">
-            <title>A policy for your university</title>
-            <statement>
-                <p>
-                    The University of Cape Town announced that it would switch off AI detection, and
-                    Dr Mwita in Kenya prefers in-class assessments to a ban.
-                    Imagine you've been asked to write a short policy for your
-                    own university on AI detectors.
-                    What would it say?
-                    What would a student do if they were accused, and who would
-                    decide?
-                </p>
-            </statement>
-        </exercise>
-
         <exercise xml:id="ex-ai-and-bias-8">
             <title>Test an image tool</title>
+
             <statement>
                 <p>
-                    Ask an AI image tool for a picture of a farmer, a doctor, a
-                    cleaner and a scientist.
+                    On an account that doesn't know <q>you</q>, ask for an AI
+                    image tool for a picture of a farmer, a doctor, a cleaner
+                    and a scientist.
                     Then try again with <q>in Kenya</q> added.
                     Think about these questions.
                     <ol>
-                        <li>
-                            Who did the tool draw each time?
-                        </li>
-                        <li>
-                            What changed when you added more detail?
-                        </li>
-                        <li>
-                            Why do you think it behaved this way?
-                        </li>
+                        <li>Who did the tool draw each time?</li>
+                        <li>What changed when you added more detail?</li>
+                        <li>Why do you think it behaved this way?</li>
                     </ol>
                 </p>
             </statement>
         </exercise>
-
-        <exercise xml:id="ex-ai-and-bias-9">
-            <title>Is it as safe in Swahili?</title>
-            <statement>
-                <p>
-                    The research on whether chatbots are less safe in Swahili
-                    is mixed.
-                    Why is it so hard to measure?
-                    Suppose you wanted to test it.
-                    What would you need, who would you ask to help, and what
-                    would you do about harmful answers you found?
-                </p>
-            </statement>
-        </exercise>
     </exercises>
-
     <!-- ============================================================= -->
     <!-- Sources                                                        -->
     <!-- ============================================================= -->
@@ -1088,74 +1280,133 @@
         <title>Sources</title>
 
         <biblio type="raw" xml:id="biblio-nation-2025">
-            Ngari, J. (2025). A new headache for honest students: proving they
-            did not use AI. Daily Nation, 5 September 2025.
+            Ngari, J.
+            (2025).
+            A new headache for honest students: proving they did not use AI.
+            Daily Nation, 5 September 2025.
             <url href="https://nation.africa/kenya/ai-in-our-lives/a-new-headache-for-honest-students-proving-they-did-not-use-ai-5182384"/>.
         </biblio>
 
         <biblio type="raw" xml:id="biblio-liang-2023">
-            Liang, W., Yuksekgonul, M., Mao, Y., Wu, E. and Zou, J. (2023). GPT
-            detectors are biased against non-native English writers. arXiv
-            preprint 2304.02819. Published in Patterns (Cell Press), 2023.
+            Liang, W., Yuksekgonul, M., Mao, Y., Wu, E.
+            and Zou, J.
+            (2023).
+            GPT detectors are biased against non-native English writers.
+            arXiv preprint 2304.02819.
+            Published in Patterns (Cell Press), 2023.
             <url href="https://arxiv.org/abs/2304.02819"/>.
         </biblio>
 
         <biblio type="raw" xml:id="biblio-markup-2023">
-            Mathewson, T. G. (2023). AI detection tools falsely accuse
-            international students of cheating. The Markup, 14 August 2023.
+            Mathewson, T.
+            G.
+            (2023).
+            AI detection tools falsely accuse international students of
+            cheating.
+            The Markup, 14 August 2023.
             <url href="https://themarkup.org/machine-learning/2023/08/14/ai-detection-tools-falsely-accuse-international-students-of-cheating"/>.
         </biblio>
 
         <biblio type="raw" xml:id="biblio-maverick-2025">
-            McKenna, S. and Kramm, N. (2025). Turning off AI detection software
-            is the right call for SA universities. Daily Maverick, 25 July 2025.
+            McKenna, S.
+            and Kramm, N.
+            (2025).
+            Turning off AI detection software is the right call for SA
+            universities.
+            Daily Maverick, 25 July 2025.
             <url href="https://www.dailymaverick.co.za/article/2025-07-25-turning-off-ai-detection-software-the-right-call-for-sa-universities/"/>.
         </biblio>
 
         <biblio type="raw" xml:id="biblio-bias-video">
-            3 types of bias in AI | Machine learning (n.d.). Video, YouTube.
-            The channel is not shown on the page we could read.
+            Google (n.d.).
+            3 types of bias in AI | Machine learning.
+            Video, YouTube.
             <url href="https://www.youtube.com/watch?v=59bMh59JQDo"/>.
         </biblio>
 
         <biblio type="raw" xml:id="biblio-ucla">
-            UCLA Institute for Technology, Law and Policy (n.d.). AI and Bias.
+            UCLA Institute for Technology, Law and Policy (n.d.).
+            AI and Bias.
             Video series, YouTube.
             <url href="https://itlp.law.ucla.edu/itlp-projects/"/>.
         </biblio>
 
         <biblio type="raw" xml:id="biblio-deng-2024">
-            Deng, Y., Zhang, W., Pan, S. J. and Bing, L. (2024). Multilingual
-            jailbreak challenges in large language models. arXiv preprint
-            2310.06474. Lists ICLR 2024 as its venue.
+            Deng, Y., Zhang, W., Pan, S.
+            J.
+            and Bing, L.
+            (2024).
+            Multilingual jailbreak challenges in large language models.
+            arXiv preprint 2310.06474.
+            Lists ICLR 2024 as its venue.
             <url href="https://arxiv.org/abs/2310.06474"/>.
         </biblio>
 
         <biblio type="raw" xml:id="biblio-zhang-2026">
-            Zhang, M., Patel, A., Truong, S. T. and Koyejo, S. (2026). Why do
-            safety guardrails degrade across languages? arXiv preprint
-            2605.17173.
+            Zhang, M., Patel, A., Truong, S.
+            T.
+            and Koyejo, S.
+            (2026).
+            Why do safety guardrails degrade across languages?
+            arXiv preprint 2605.17173.
             <url href="https://arxiv.org/abs/2605.17173"/>.
         </biblio>
 
         <biblio type="raw" xml:id="biblio-marx-2026">
-            Marx, D. and Dunaiski, M. (2026). Multilingual jailbreaking of LLMs
-            using low-resource languages. arXiv preprint 2605.18239.
+            Marx, D.
+            and Dunaiski, M.
+            (2026).
+            Multilingual jailbreaking of LLMs using low-resource languages.
+            arXiv preprint 2605.18239.
             <url href="https://arxiv.org/abs/2605.18239"/>.
         </biblio>
 
         <biblio type="raw" xml:id="biblio-podcast-049">
-            Clements, L. and Stern, D. The IDEMS Podcast, episode 49: Artificial
-            Words, The Unseen Bias of AI in Everyday Language. Release date to
-            be confirmed.
+            Clements, L.
+            and Stern, D.
+            The IDEMS Podcast, episode 49: Artificial Words, The Unseen Bias of
+            AI in Everyday Language.
+            2023.
             <url href="https://www.idems.international/podcast/049-artificial-words-the-unseen-bias-of-ai-in-everyday-language/"/>.
         </biblio>
 
         <biblio type="raw" xml:id="biblio-podcast-035">
-            Clements, L. and Stern, D. The IDEMS Podcast, episode 35: Generating
-            AI Images, Do AI Implementations Suppress Diversity? Release date to
-            be confirmed.
+            Clements, L.
+            and Stern, D.
+            The IDEMS Podcast, episode 35: Generating AI Images, Do AI
+            Implementations Suppress Diversity?
+            2023.
             <url href="https://www.idems.international/podcast/035-generating-ai-images-do-ai-implementations-suppress-diversity/"/>.
+        </biblio>
+
+        <biblio type="raw" xml:id="biblio-buolamwini-2018">
+            Buolamwini, J.
+            and Gebru, T.
+            (2018).
+            Gender shades: intersectional accuracy disparities in commercial
+            gender classification.
+            Proceedings of Machine Learning Research, 81, 77-91.
+            <url href="https://proceedings.mlr.press/v81/buolamwini18a.html"/>.
+        </biblio>
+
+        <biblio type="raw" xml:id="biblio-koch-2021">
+            Koch, B., Denton, E., Hanna, A.
+            and Foster, J.
+            G.
+            (2021).
+            Reduced, reused and recycled: the life of a dataset in machine
+            learning research.
+            NeurIPS Datasets and Benchmarks.
+            <url href="https://arxiv.org/abs/2112.01716"/>.
+        </biblio>
+
+        <biblio type="raw" xml:id="biblio-hough-2015">
+            Hough, L.
+            (2015).
+            Beyond average.
+            Harvard Ed.
+            Magazine, 24 August 2015.
+            <url href="https://www.gse.harvard.edu/ideas/ed-magazine/15/08/beyond-average"/>.
         </biblio>
     </references>
 </chapter>
