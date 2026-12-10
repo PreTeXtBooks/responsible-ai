@@ -1905,6 +1905,13 @@ and not everyone is able to appeal.</fn>.
             <url href="https://www.propublica.org/article/machine-bias-risk-assessments-in-criminal-sentencing"/>.
         </biblio>
 
+        <biblio type="raw" xml:id="biblio-propublica-data-2016">
+            ProPublica (2016).
+            COMPAS analysis: compas-scores-two-years.csv.
+            Data set on GitHub.
+            <url href="https://github.com/propublica/compas-analysis/blob/master/compas-scores-two-years.csv"/>.
+        </biblio>
+
         <biblio type="raw" xml:id="biblio-propublica-method-2016">
             Angwin, J., Larson, J., Mattu, S.
             and Kirchner, L.
