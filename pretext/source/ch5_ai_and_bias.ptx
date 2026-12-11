@@ -316,7 +316,7 @@
                 university switched off Turnitin's AI indicator, because
                 incorrectly flagging students as AI
                 users<fn>this is called a false positive</fn> could risk
-                students losing trust and confidence.
+                students losing trust and confidence
                 (<xref ref="biblio-pitt-2023" text="custom">University of Pittsburgh, 2023</xref>).
             </p>
 
@@ -1295,6 +1295,13 @@
             arXiv preprint 2304.02819.
             Published in Patterns (Cell Press), 2023.
             <url href="https://arxiv.org/abs/2304.02819"/>.
+        </biblio>
+
+        <biblio type="raw" xml:id="biblio-pitt-2023">
+            University of Pittsburgh (2023).
+            Teaching Center doesn't endorse any generative AI detection tools.
+            University Times, 22 June 2023.
+            <url href="https://www.utimes.pitt.edu/node/6340"/>.
         </biblio>
 
         <biblio type="raw" xml:id="biblio-markup-2023">
