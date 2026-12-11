@@ -252,6 +252,23 @@
                 (<xref ref="biblio-lighthouse-2026" text="custom">Lighthouse Reports, 2026</xref>).
             </p>
 
+            <definition xml:id="def-misuse-and-misinterpretation-weights">
+                <title>Weights</title>
+
+                <statement>
+                    <p>
+                        A <term>weight</term> is a number that says how much
+                        each answer counts, and in which direction.
+                        Imagine a very simple formula where a tiled roof adds a
+                        lot to a household's estimated income, and owning a
+                        radio adds only a little.
+                        The roof has a bigger weight than the radio.
+                        Without the weights, we know what SHA asks, but not how
+                        much each answer changes what a household pays.
+                    </p>
+                </statement>
+            </definition>
+
             <p>
                 The model uses 43 pieces of information about a household.
                 They cover the household (its size, the mix of men, women,
